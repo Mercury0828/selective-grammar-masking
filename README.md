@@ -49,7 +49,9 @@ were written by `experiments/dump_gsm8k.py` from the Hugging Face dataset `opena
 | J-0329, J-1523 | the same on Phi-3-mini-4k-instruct, with the tokenizer's end token and with the model's end set |
 | J-0330, J-0488, J-0707 | reasoning model Qwen3-8B with and without thinking mode, and the grid of caps on free steps |
 | J-0331, J-0332 | calibrated certificate and its stress test |
-| J-0333, J-0336, J-0337 | text-to-SQL and JSON outputs |
+| J-1642 | text-to-SQL outputs, gate statistics in float32 (the reported run) |
+| J-0333 | first text-to-SQL run, gate statistics in float16 (the entropy is not a number, so the entropy gate never masks) |
+| J-0336, J-0337 | JSON outputs |
 | J-0334, J-0335 | switch signals for answer-only masking (alignment mass against entropy) and the per-region decomposition |
 | J-0490, J-0708, J-1343, J-1367 | first versions and pilots of the tracking task |
 | J-1368 | tracking task, Qwen2.5-14B-Instruct, arrow format |

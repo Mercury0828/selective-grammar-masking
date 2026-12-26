@@ -93,25 +93,34 @@ def decode(model, tok, prompt, policy, xgr, compiled, device, tau=0.0, signal="k
     past, cur, eos = None, ids, tok.eos_token_id
     out_ids, n_mask, n_tok = [], 0, 0
     n_silent = 0                                                 # masked steps with a singleton legal set:
+    first = None
     matcher = None; bm = None                                    # certified-replayable from the grammar alone
     if policy in ("always_gcd", "gate"):
         matcher = xgr.GrammarMatcher(compiled); bm = xgr.allocate_token_bitmask(1, model.config.vocab_size)
     for step in range(max_new):
         lg = model(input_ids=cur, past_key_values=past, use_cache=True)
-        past = lg.past_key_values; logits = lg.logits[:, -1, :]
+        past = lg.past_key_values; logits = lg.logits[:, -1, :].float()   # every gate signal in float32
         if matcher is not None:
             matcher.fill_next_token_bitmask(bm); allowed = allowed_vec(bm, model.config.vocab_size, device)
             do_mask = True
             if policy == "gate":
-                p = torch.softmax(logits, dim=-1)[0]
+                if not bool(torch.isfinite(logits).all()):
+                    raise FloatingPointError("non-finite logits")
+                top = int(torch.argmax(logits[0]))               # the greedy token of the free step
+                lp = torch.log_softmax(logits, dim=-1)[0]; p = lp.exp()
+                sig = None
                 if signal == "argmax":                           # P3b: mask iff the top token is illegal
-                    do_mask = not bool(allowed[int(torch.argmax(p))])
+                    do_mask = not bool(allowed[top])
                 elif signal == "kl":
-                    sig = float(1.0 - p[allowed].sum())          # outside-grammar mass
+                    sig = float(p[~allowed].sum())               # outside-grammar mass
                     do_mask = sig >= tau
                 else:
-                    sig = float(-(p * torch.log(p + 1e-12)).sum())
+                    sig = float(-(p * lp).sum())                 # entropy in nats, stable form (no 0*log 0)
                     do_mask = sig >= tau
+                if sig is not None and not math.isfinite(sig):
+                    raise FloatingPointError("non-finite gate signal")
+                if step == 0:                                    # first-step diagnostics
+                    first = {"signal": sig, "top_token_legal": bool(allowed[top]), "masked": bool(do_mask)}
             if do_mask:
                 logits = logits.clone(); logits.masked_fill_(~allowed.unsqueeze(0), float("-inf")); n_mask += 1
                 if int(allowed.sum()) == 1:
@@ -127,7 +136,7 @@ def decode(model, tok, prompt, policy, xgr, compiled, device, tau=0.0, signal="k
                 break
         cur = torch.tensor([[nxt]], device=device)
         cosio.tick()
-    return tok.decode(out_ids), n_mask / max(n_tok, 1), n_tok, n_silent
+    return tok.decode(out_ids), n_mask / max(n_tok, 1), n_tok, n_silent, first
 
 def main():
     ap = argparse.ArgumentParser()
@@ -143,7 +152,7 @@ def main():
     print(f"[SQL] model={a.model} n={len(data)} device={device}", flush=True)
     sweep = {"kl": [0.05, 0.2, 0.5, 0.9], "entropy": [0.01, 0.05, 0.1, 0.3], "argmax": [0.0]}
     signals = a.signals.split(",")
-    store = cosio.Store({"script": "run_sql", "model": a.model, "revision": a.revision, "n": len(data),
+    store = cosio.Store({"script": "run_sql", "decode_version": 2, "model": a.model, "revision": a.revision, "n": len(data),
                          "signals": signals}, total=len(data) * (2 + sum(len(sweep[s]) for s in signals)))
     tok = cosio.load_tokenizer(a.model, a.revision)
     model = cosio.load_model(a.model, a.revision, device, gpu_direct=a.gpu_direct_load)
@@ -155,13 +164,14 @@ def main():
             tokenize=False, add_generation_prompt=True)
     def evalp(policy, tau=0.0, signal="kl"):
         gv = ex = interv = 0; ex_extract = 0; toks = silent = 0; sv = 0
-        per_ok = []; per_extract_ok = []; errs = 0
+        per_ok = []; per_extract_ok = []; errs = 0; texts = []; firsts = []
         for i, d in enumerate(data):
             key = f"{policy}/{signal}/{tau}/{i}" if policy == "gate" else f"{policy}/{i}"
             r = store.unit(key, lambda: decode(model, tok, chat(d["q"]), policy, xgr, compiled, device, tau, signal))
             if r is None:                                   # recorded; scored as invalid and wrong
-                errs += 1; per_ok.append(0); per_extract_ok.append(0); continue
-            text, mr, nt, ns = r
+                errs += 1; per_ok.append(0); per_extract_ok.append(0); texts.append(None); firsts.append(None); continue
+            text, mr, nt, ns, fst = r
+            texts.append(text); firsts.append(fst)
             sql = text.strip()
             gv += int(grammar_valid(sql, xgr, compiled, tok)); ex += int(sql == d["gold"]); interv += mr
             ex_extract += int(extract_sql(text) == d["gold"]); toks += nt; silent += ns
@@ -172,7 +182,8 @@ def main():
                 "strict_valid": sv/N,
                 "exact_extract": ex_extract/N, "mean_tokens": toks/Nm, "mean_silent": silent/Nm,
                 "mean_charged_budget": (toks - silent)/Nm + 1,   # charged = span - certified-silent, +1 halt
-                "errors": errs, "per_ok": per_ok, "per_extract_ok": per_extract_ok}
+                "errors": errs, "per_ok": per_ok, "per_extract_ok": per_extract_ok,
+                "texts": texts, "first_step": firsts}
     res = {"model": a.model, "revision": a.revision, "n": len(data), "refs": {}, "e4": []}
     t0 = time.time()
     for pol in ("unconstrained", "always_gcd"):
