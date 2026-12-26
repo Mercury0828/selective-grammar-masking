@@ -1,0 +1,83 @@
+{
+  "P3a_cap512": {
+    "unconstrained": {
+      "acc": 0.9266666666666666,
+      "acc_ci": [
+        0.8734642061213284,
+        0.9585611850234913
+      ],
+      "validity": 0.98,
+      "errors": 0,
+      "natural_rate": 0.98,
+      "cap_rate": 0.02,
+      "acc_natural": 0.9455782312925171,
+      "n_natural": 147,
+      "acc_cap": 0.0,
+      "mean_tokens": 217.80666666666667,
+      "mean_b": 218.80666666666667,
+      "intervention_rate": 0.0
+    },
+    "gate": {
+      "acc": 0.9266666666666666,
+      "acc_ci": [
+        0.8734642061213284,
+        0.9585611850234913
+      ],
+      "validity": 1.0,
+      "errors": 0,
+      "natural_rate": 1.0,
+      "cap_rate": 0.0,
+      "acc_natural": 0.9266666666666666,
+      "n_natural": 150,
+      "acc_cap": 0.0,
+      "mean_tokens": 213.53333333333333,
+      "mean_b": 214.53333333333333,
+      "intervention_rate": 0.019457019360425872
+    },
+    "gate_vs_unconstrained": {
+      "disc": [
+        0,
+        0
+      ],
+      "p": 1.0
+    },
+    "gate512_vs_gate160": {
+      "disc": [
+        95,
+        0
+      ],
+      "p": 5.048709793414476e-29
+    }
+  },
+  "P3b_sql_argmax": {
+    "argmax": {
+      "exact": 0.65,
+      "grammar_valid": 0.0,
+      "strict_valid": 1.0,
+      "intervention": 0.3201515151515152,
+      "mean_tokens": 9.383333333333333,
+      "mean_charged_budget": 9.966666666666667,
+      "exact_extract": 0.65
+    },
+    "always_gcd": {
+      "exact": 0.65,
+      "grammar_valid": 0.0,
+      "strict_valid": 1.0,
+      "intervention": 1.0,
+      "mean_tokens": 9.383333333333333,
+      "mean_charged_budget": 9.283333333333333
+    },
+    "same_outcome_vs_always": 60,
+    "n": 60,
+    "repro_vs_v4": {
+      "always_exact": [
+        0.65,
+        0.65
+      ],
+      "uncon_exact_extract": [
+        0.6166666666666667,
+        0.6166666666666667
+      ]
+    }
+  }
+}

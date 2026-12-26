@@ -1,0 +1,43 @@
+{
+  "analysis_p1.json": {
+    "equal_to_frozen": true,
+    "first_differences": []
+  },
+  "analysis_p1_freecount.json": {
+    "equal_to_frozen": true,
+    "first_differences": []
+  },
+  "analysis_p1_repair.json": {
+    "equal_to_frozen": true,
+    "first_differences": []
+  },
+  "analysis_p2.json": {
+    "equal_to_frozen": true,
+    "first_differences": []
+  },
+  "analysis_p3.json": {
+    "equal_to_frozen": true,
+    "first_differences": []
+  },
+  "results_e2_cap512.json": {
+    "equal_to_frozen": true,
+    "first_differences": []
+  },
+  "results_e2_v2.json": {
+    "equal_to_frozen": true,
+    "first_differences": []
+  },
+  "results_p1.json": {
+    "equal_to_frozen": true,
+    "first_differences": []
+  },
+  "results_p1_repair.json": {
+    "equal_to_frozen": true,
+    "first_differences": []
+  },
+  "results_p2.json": {
+    "equal_to_frozen": true,
+    "first_differences": []
+  },
+  "all_equal": true
+}

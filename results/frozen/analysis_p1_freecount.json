@@ -1,0 +1,15 @@
+{
+  "note": "post hoc",
+  "acc_vs_b": 0.6754986254918859,
+  "acc_vs_free_count": 0.5342443229922111,
+  "acc_vs_free_count_ci": [
+    0.403945997227476,
+    0.6608527226255688
+  ],
+  "b_minus_free_count": 0.14125430249967474,
+  "b_minus_free_count_ci": [
+    -0.03351176412602497,
+    0.2138218154429064
+  ],
+  "boot_undefined": 0
+}

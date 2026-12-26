@@ -127,4 +127,5 @@ res = subprocess.run([pdflatex, "-interaction=nonstopmode", "-halt-on-error", "f
 print("pdflatex rc", res.returncode)
 if res.returncode:
     print(res.stdout[-3000:])
+    sys.exit("pdflatex failed on paper_cl/figs/fig_p1.tex")
 print("F", [k for k, _ in F], "S", [k for k, _ in S], "panel b k", KS)
