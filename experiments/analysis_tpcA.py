@@ -38,7 +38,7 @@ PHI3 = ("microsoft/Phi-3-mini-4k-instruct", "f39ac1d28e925b323eae81227eaba4464ca
 E2_MODELS = {(QWEN, 160): "qwen160", (QWEN, 512): "qwen512", (PHI3, 160): "phi3160"}
 
 
-# Source jobs of --part existing and their result-file counts (the inputs of compute/jobs/analysis-tpca-existing.yaml).
+# Source jobs of --part existing and their result-file counts (the inputs of run J-0591).
 SOURCES = {"J-0325": 18, "J-0326": 3, "J-0327": 3, "J-0328": 2, "J-0329": 3, "J-0331": 1}
 
 
@@ -49,7 +49,7 @@ def nn(v):
 
 def load(inputs):
     P1, P1R, E2, E3 = {}, {}, {}, None
-    # $COS_INPUTS is shared by all of the project's jobs on a server (compute-os M-1477), so read only the result
+    # $COS_INPUTS is shared by all of the project's jobs on a server, so read only the result
     # files of the source jobs this analysis declares, and require every declared shard.
     files = []
     for src, n_exp in SOURCES.items():

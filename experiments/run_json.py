@@ -1,7 +1,6 @@
 """
 run_json.py -- structured-output 2nd benchmark (JSON extraction) via xgrammar. Validates xgrammar-in-decode-loop
 and gives the core comparison: unconstrained (often invalid JSON) vs always-GCD (100% valid by construction).
-Gate (selective) + real E4 ablation come next (run_json_gate.py).
 
 Task: extract {"name": str, "age": int, "city": str} from a one-line bio. Synthetic prompts (no datasets import).
 Metrics: json_valid (parses + has the 3 keys), field_accuracy (all 3 fields correct), mean_tokens.

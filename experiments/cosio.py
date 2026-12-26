@@ -1,5 +1,5 @@
 """
-cosio.py -- compute-os glue shared by the experiment scripts (Phase P, 2026-12-21).
+cosio.py -- job-runner glue shared by the experiment scripts (2026-12-21).
 
 What it adds to the unchanged decode code of each script:
   * pinned model loading: tokenizer and weights from `--revision` (no floating `main`);
@@ -7,11 +7,11 @@ What it adds to the unchanged decode code of each script:
     the per-token decode loops; checkpoints when cos-kit says one is due; clean exit when compute-os asks to stop;
   * outputs under $COS_OUT (the job's out/) with model id + revision + library versions, and with no absolute path
     and no host name;
-  * scoring rule fixed in CL_TRANSFER_PROGRESS.md before any recomputed result existed: a unit whose decode raises is
+  * scoring rule fixed before any recomputed result existed: a unit whose decode raises is
     recorded as an error and scored as wrong (never dropped, never retried on resume).
 
 Outside compute-os (no COS_JOB_ID) everything still works: out/ -> ./out_local, ckpt -> ./ckpt_local (cos-kit default).
-Local runs are only for seconds-long smoke tests of the code itself (COMPUTE-OS v1.2), never for numbers.
+Every reported number comes from a run of the job runner; its record is in runs/.
 """
 import json
 import os
@@ -29,7 +29,7 @@ from cos_kit import job  # noqa: E402
 _ACTIVE = None   # the Store currently running, for tick()
 RESOLVED = {}    # model id -> commit hash actually loaded (recorded in every output)
 
-# Registered immutable revisions (CL_TRANSFER_PROGRESS.md, "Pinned model revisions"). Qwen: the revisions that
+# Registered immutable revisions. Qwen: the revisions that
 # produced the old numbers. Phi-3: the old revision is not recoverable; main resolved on 2026-12-21 and pinned here.
 PINNED = {
     "Qwen/Qwen2.5-7B-Instruct": "a09a35458c702b33eeacc393d103063234e8bc28",

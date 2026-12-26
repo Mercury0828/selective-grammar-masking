@@ -74,7 +74,7 @@ SQL_VALID_RE = _re.compile(
 
 def sql_valid(text):
     """Strict whole-output validity: the entire output matches the GBNF language (character-level regex mirror
-    of SQL_GBNF; review fix — the old re-tokenization checker was broken and is not used)."""
+    of SQL_GBNF; an earlier re-tokenization checker is not used)."""
     return bool(SQL_VALID_RE.match(text.strip()))
 
 def extract_sql(text):

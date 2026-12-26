@@ -1,0 +1,99 @@
+\documentclass[border=0pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{times}
+\usepackage{inconsolata}
+\usepackage{textcomp}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage[table]{xcolor}
+\usepackage{tikz}
+% colours: blue = certified silent filler, amber = a choice the mask leaves, grey = shared context
+\definecolor{silfill}{HTML}{E8F2FA}\definecolor{silline}{HTML}{27648B}
+\definecolor{chfill}{HTML}{FFF0D9}\definecolor{chline}{HTML}{985600}
+\definecolor{prefill}{HTML}{F3F4F5}\definecolor{preline}{HTML}{73777B}
+\definecolor{maintext}{HTML}{202124}\definecolor{subtext}{HTML}{50555A}
+\definecolor{sepline}{HTML}{85898D}\definecolor{tabline}{HTML}{45494D}\definecolor{markdark}{HTML}{34383C}
+\newcommand{\fA}{\fontsize{9}{10.8}\selectfont}
+\newcommand{\fB}{\fontsize{8}{9.6}\selectfont}
+\newcommand{\fC}{\fontsize{7.5}{9}\selectfont}
+\newcommand{\mtt}[1]{{\fA\ttfamily #1}}
+\newcommand{\elli}{{\fA\rmfamily\hspace{1.4mm}\ldots\hspace{1.4mm}}}
+% policy codes (line type) and declaration codes (shape)
+\newcommand{\pfree}{\tikz[baseline=-0.6ex]\draw[subtext,line width=0.5pt,dash pattern=on 2pt off 1.5pt] (0,0) -- (5mm,0);}
+\newcommand{\pmask}{\tikz[baseline=-0.6ex]\draw[subtext,line width=0.5pt] (0,0) -- (5mm,0);}
+\newcommand{\dch}[1][markdark]{\tikz[baseline=-0.6ex]\fill[#1] (-0.775mm,-0.775mm) rectangle (0.775mm,0.775mm);}
+\newcommand{\dsil}[1][silline]{\tikz[baseline=-0.6ex]\draw[#1,line width=0.55pt] (0,0) circle (0.9mm);}
+\newcommand{\ok}{\tikz[baseline=-0.3ex]\draw[maintext,line width=0.85pt] (0,0.9mm) -- (0.8mm,0) -- (2.2mm,2.0mm);}
+\newcommand{\no}{\tikz[baseline=-0.3ex]{\draw[maintext,line width=0.85pt] (0,0) -- (1.8mm,1.8mm);
+  \draw[maintext,line width=0.85pt] (0,1.8mm) -- (1.8mm,0);}}
+\begin{document}
+\begin{tikzpicture}[x=1mm,y=-1mm,every node/.style={inner sep=0pt,outer sep=0pt,text=maintext}]
+% frame of the figure (invisible) fixes the width at 134.5 mm
+\path (0,0) rectangle (134.5,79.5);
+% ---- problem
+\node[anchor=north west,text width=110mm,align=left] at (0,0.8)
+  {\fB Ed has 2 dogs, 3 cats and twice as many fish as cats and dogs combined.\\How many pets does Ed have in total?};
+\node[anchor=base east] at (134.5,7.2) {\fB Gold answer: 15};
+% ---- common header (centres of the three regions: 36, 80.5, 122.75)
+\foreach \cx/\nm/\rg in {36/Shared prefix/steps 1--128, 80.5/Designated positions/steps 129--160,
+                          122.75/Answer/steps 161--163}{
+  \node[anchor=base] at (\cx,13.2) {\fB \nm};
+  \node[anchor=base,text=subtext] at (\cx,16.6) {\fC\color{subtext}\rg};
+}
+% ---- one strip: #1 top y, #2 fill, #3 line, #4 upper text, #5 generated text, #6 answer, #7 mark
+\newcommand{\strip}[7]{%
+  \fill[prefill] (22,#1) rectangle (50,#1+10);
+  \fill[#2] (50,#1) rectangle (111,#1+10);
+  \draw[preline,line width=0.45pt] (22,#1) -- (134.5,#1) (22,#1+10) -- (134.5,#1+10);
+  \draw[preline,line width=0.45pt] (22,#1) -- (22,#1+10) (134.5,#1) -- (134.5,#1+10);
+  \draw[sepline,line width=0.35pt] (111,#1) -- (111,#1+10);
+  \draw[#3,line width=0.55pt] (50,#1) rectangle (111,#1+10);
+  \node[anchor=base west] at (24,#1+7.8) {\elli\mtt{- Total}};
+  \node[anchor=base west] at (52,#1+3.6) {\fC\color{subtext}#4};
+  \node[anchor=base west] at (52,#1+7.8) {\mtt{#5}};
+  \node[anchor=base] at (122.75,#1+3.6) {\fC\color{subtext}digits + EOS};
+  \node[anchor=base] at (122.75,#1+8.0) {{\fA\bfseries #6}\enspace #7};
+}
+% ---- policy and declaration rows: #1 top y of the policy row, #2 middle declaration code
+\newcommand{\coderows}[2]{%
+  \node[anchor=base west] at (0,#1+3.0) {\fB Policy};
+  \node[anchor=base west] at (0,#1+7.0) {\fB Declaration};
+  \node[anchor=base] at (36,#1+3.0) {\fB\pfree\ free};
+  \node[anchor=base] at (80.5,#1+3.0) {\fB\pmask\ masked};
+  \node[anchor=base] at (122.75,#1+3.0) {\fB\pmask\ masked};
+  \node[anchor=base] at (36,#1+7.0) {\fB\dch\ charged};
+  \node[anchor=base] at (80.5,#1+7.0) {\fB #2};
+  \node[anchor=base] at (122.75,#1+7.0) {\fB\dch\ charged};
+}
+% filler run
+\node[anchor=base west] at (0,21.6) {\fA Filler};
+\node[anchor=base west] at (0,25.6) {\fA$\mathit{\Phi}$\raisebox{-0.35ex}{\fC 128}};
+\strip{17.5}{silfill}{silline}{1 allowed token \textperiodcentered\ predicted by the schedule}%
+  {\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\elli}{20}{\no}
+\coderows{27.5}{\dsil\ predicted and confirmed: silent}
+% expression run
+\node[anchor=base west] at (0,43.1) {\fA Expression};
+\node[anchor=base west] at (0,47.1) {\fA\textit{R}\raisebox{-0.35ex}{\fC 128}};
+\strip{39}{chfill}{chline}{1,000 allowed tokens \textperiodcentered\ the model chooses}%
+  {\ =\ (2\ +\ 3\ +\ 10)\ =\ 15\elli}{15}{\ok}
+\coderows{49}{\dch[chline]\ no prediction: charged}
+% ---- accounting line
+\node[anchor=base west] at (0,61.6) {\fC\textbf{Both runs:} 163 tokens, 35 masked steps};
+\node[anchor=base east] at (134.5,61.6) {\fC\textbf{Measured budget} = tokens \textminus\ silent steps + 1 for stopping};
+% ---- table
+\node[anchor=north west] at (0,64.5) {\fB\setlength{\tabcolsep}{0pt}\renewcommand{\arraystretch}{1.08}%
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{23mm}*{4}{>{\centering\arraybackslash}p{18mm}}%
+  >{\centering\arraybackslash}p{19.75mm}>{\centering\arraybackslash}p{19.75mm}@{}}
+\arrayrulecolor{tabline}\specialrule{0.55pt}{0pt}{1.5pt}
+ & \multicolumn{4}{c}{\fC This example} & \multicolumn{2}{c}{\fC GSM8K accuracy} \\
+\cmidrule[0.35pt](r{2mm}){2-5}\cmidrule[0.35pt](l{2mm}){6-7}
+{\fC Variant} & {\fC Free prefix} & {\fC Designated steps} & {\fC Status} & {\fC Measured budget} & {\fC Train (150)} &
+  {\fC Test (150)} \\
+\specialrule{0.35pt}{1pt}{1.5pt}
+Filler & 128 & 32 & \dsil\ silent & \textbf{132} & 0.120 & 0.127 \\
+Expression & 128 & 32 & \dch[chline]\ charged & \textbf{164} & 0.207 & 0.220 \\
+Free prefix & 160 & -- & free, charged & \textbf{164} & 0.293 & 0.273 \\
+\specialrule{0.55pt}{1.5pt}{0pt}
+\end{tabular}};
+\end{tikzpicture}
+\end{document}

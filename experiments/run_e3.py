@@ -5,7 +5,6 @@ policy's next-token distributions over the realized span (nonzero where the answ
 calibrate tau_hat_eps on n_cal exchangeable examples; check empirical coverage P(s <= tau_hat) ~ 1-eps on a
 disjoint test split. Also a TV variant (bounded). Real prompts from GSM8K (arithmetic reasoning -> integer).
 
-Pre-flight (e3_probe.py): peak ~15.25 GB / 24 GB, ~1.5 s/example -> ~600 ex ~ 15 min. Safe.
 
 Usage: python run_e3.py --n_cal 300 --n_test 300
 
@@ -91,7 +90,7 @@ def main():
     N = args.n_cal + args.n_test
     print(f"[E3] model={args.model} device={device} N={N} (cal {args.n_cal} / test {args.n_test})")
     # 🔴 load prompts (and import `datasets` if gsm8k) BEFORE the CUDA model — importing datasets AFTER the model
-    # is loaded on GPU segfaults on Windows (datasets/torch DLL conflict). See DESIGN_DECISIONS D15.
+    # is loaded on GPU segfaults on Windows (datasets/torch DLL conflict).
     prompts, src = load_prompts(N, args.source)
     print(f"  prompts: {len(prompts)} from {src}")
     sig = {"script": "run_e3", "model": args.model, "revision": args.revision, "source": src,

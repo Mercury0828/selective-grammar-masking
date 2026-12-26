@@ -1,5 +1,5 @@
 """
-e3_stress.py -- intervention stress test for the conformal certificate (review P1.5).
+e3_stress.py -- intervention stress test for the conformal certificate.
 Question: if the gate WRONGLY intrudes into the free region (masks reasoning steps it promised to leave free),
 does the certified pathwise score actually detect it?
 
