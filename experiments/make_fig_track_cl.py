@@ -77,6 +77,10 @@ tex = r"""\documentclass[border=2pt]{standalone}
 """
 os.makedirs("paper_cl/figs", exist_ok=True)
 open("paper_cl/figs/fig_track.tex", "w", encoding="utf8").write(tex)
+if os.path.exists("paper_cl/figs/fig_track.pdf"):
+    os.remove("paper_cl/figs/fig_track.pdf")
 subprocess.run(["pdflatex", "-interaction=nonstopmode", "-halt-on-error", "fig_track.tex"], cwd="paper_cl/figs",
                check=True, stdout=subprocess.DEVNULL)
+if not os.path.exists("paper_cl/figs/fig_track.pdf") or os.path.getsize("paper_cl/figs/fig_track.pdf") == 0:
+    raise SystemExit("pdflatex wrote no paper_cl/figs/fig_track.pdf")
 print("wrote paper_cl/figs/fig_track.pdf")

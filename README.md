@@ -63,8 +63,10 @@ python experiments/dump_gsm8k.py --num 600 --qa     # experiments/gsm8k_qa.json
 
 A regenerated slice should have the sha256 of the shipped one: `gsm8k_qa.json`
 `470656fda7afba4962d8ab666626e0b6bea7d4c45d493b95dc28f3ff3d670d5f`, `gsm8k_prompts.json`
-`d9f5c30f7a957c42d526c6f00655e5270654c7f29f87df1212ff266041e86dbb`. The GSM8K decoding runs of the budget family,
-the reasoning model and their analyses record the sha256 of the problem list they decoded (`data_sha256`).
+`d9f5c30f7a957c42d526c6f00655e5270654c7f29f87df1212ff266041e86dbb`; the `datasets` version and dataset revision that
+wrote them were not recorded, and the two hashes decide whether a regenerated slice is the same. The GSM8K decoding
+runs of the budget family and the reasoning model record the sha256 of the problem list they decoded
+(`data_sha256`), and the merged result files keep it.
 
 Figures: pdflatex with the packages `standalone`, `tikz`, `pgfplots`, `newtxtext`, `newtxmath`, `times`,
 `inconsolata`, `textcomp`, `booktabs`, `array`, `colortbl` and `xcolor`. From the repository root:
@@ -137,7 +139,7 @@ with thinking on and 259 with thinking off).
 | `quick-*` | short runs that checked the code or sized the jobs |
 
 The short runs supply no primary estimate. J-0481 and J-0504 decoded two GSM8K test problems to check the code (the
-article says so in its setup), J-1327 sized the tracking task on 30 units that the full run J-1343 decodes again, and
+article says so in its setup), J-1327 sized the tracking task on 30 units that the third pilot J-1343 decodes again, and
 J-1364 sized the arrow format.
 
 Two jobs ended with an error. J-0481 ended with `checkpoint has a different run signature; refusing to mix results`

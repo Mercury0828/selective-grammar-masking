@@ -122,10 +122,14 @@ for k, v in rep.items():
 os.makedirs("paper_cl/figs", exist_ok=True)
 open("paper_cl/figs/fig_p1.tex", "w", encoding="utf-8").write(tex)
 pdflatex = sys.argv[1] if len(sys.argv) > 1 else "pdflatex"
+if os.path.exists("paper_cl/figs/fig_p1.pdf"):
+    os.remove("paper_cl/figs/fig_p1.pdf")
 res = subprocess.run([pdflatex, "-interaction=nonstopmode", "-halt-on-error", "fig_p1.tex"], cwd="paper_cl/figs",
                      stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True)
 print("pdflatex rc", res.returncode)
 if res.returncode:
     print(res.stdout[-3000:])
     sys.exit("pdflatex failed on paper_cl/figs/fig_p1.tex")
+if not os.path.exists("paper_cl/figs/fig_p1.pdf") or os.path.getsize("paper_cl/figs/fig_p1.pdf") == 0:
+    sys.exit("pdflatex wrote no paper_cl/figs/fig_p1.pdf")
 print("F", [k for k, _ in F], "S", [k for k, _ in S], "panel b k", KS)
