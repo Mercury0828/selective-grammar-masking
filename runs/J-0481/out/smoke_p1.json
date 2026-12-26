@@ -1,0 +1,1006 @@
+{
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+  "n": 2,
+  "data_sha256": "88d107f665f7188f8a5fac40e244dba408a6150bb1569ffe102a9db35aa1d5c9",
+  "R_default": 160,
+  "filler": " .",
+  "filler2": " -",
+  "version": "p1-v2-2026-10-10",
+  "expr_no_bold": true,
+  "configs_run": [
+    "N128",
+    "D128",
+    "A128",
+    "S128y",
+    "S128z",
+    "R128"
+  ],
+  "data": {
+    "source": "github:openai/grade-school-math@b0bb162abedc65e1fdd8e93ed090fd7598ee68bc:grade_school_math/data/test.jsonl",
+    "git_blob_sha1": "e4c2ff4942b9a78bd74f04141224c11e28d12dc9",
+    "split_size": 1319,
+    "selection": "first 2 problems in file order"
+  },
+  "log_steps": true,
+  "save_text": true,
+  "controls": {
+    "arith_seq": " 3 + 4 = 7 ,",
+    "nseed": 20261222,
+    "filler3": " ,",
+    "filler4": " ;"
+  },
+  "configs": {
+    "N128": {
+      "arm": "N",
+      "k": 128,
+      "R": 160,
+      "filler_id": 659,
+      "items": [
+        0,
+        2
+      ],
+      "accuracy": 0.0,
+      "validity": 1.0,
+      "errors": 0,
+      "mean_b": 166.5,
+      "mean_b_scratch": 160.0,
+      "mean_answer_steps": 5.5,
+      "mean_resid": 32.0,
+      "mean_tokens": 165.5,
+      "mean_free": 128.0,
+      "mean_silent": 0.0,
+      "intervention_rate": 0.22624004675286724,
+      "mean_mask_cost": 1.2818991416760381,
+      "mean_pathwise": 0.296363308525976,
+      "wall_s": 9.5,
+      "examples": [
+        {
+          "id": 0,
+          "pred": 16000000,
+          "gold": 18,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 169,
+          "n_free": 128,
+          "n_resid": 32,
+          "n_ans": 9,
+          "n_silent": 0,
+          "b": 170,
+          "b_scratch": 160,
+          "n_mask": 41,
+          "mask_cost": 1.6697,
+          "pathwise": 0.4051,
+          "steps": {
+            "free": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 1527.3033,
+              "sum_H": 43.5161,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 32,
+              "n_multi": 32,
+              "sum_logL": 221.0482,
+              "sum_H": 12.366,
+              "sum_removed": 7.1889,
+              "n_changed": 6
+            },
+            "ans": {
+              "n": 9,
+              "n_multi": 9,
+              "sum_logL": 21.4857,
+              "sum_H": 6.6331,
+              "sum_removed": 3.9135,
+              "n_changed": 3
+            }
+          },
+          "text": "Step 1: Calculate the total number of eggs laid by Janet\u2019s ducks per day.\n- Janet\u2019s ducks lay 16 eggs per day.\n\nStep 2: Calculate the total number of eggs Janet uses for her own consumption and baking.\n- Janet eats 3 eggs for breakfast every morning.\n- She bakes muffins with 4 eggs every day.\n- Total eggs used = 3 (for breakfast) + 4 (for baking) = 7 eggs.\n\nStep 3: Calculate the number of eggs remaining after Janet uses some for her own consumption and baking.\n- Remaining eggs = Total eggs laid - Eggs used\n\\[ { }^{ } { } { } { } { } { } { } { } { } { } { } { } { } { } {"
+        },
+        {
+          "id": 1,
+          "pred": 1,
+          "gold": 3,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 162,
+          "n_free": 128,
+          "n_resid": 32,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 163,
+          "b_scratch": 160,
+          "n_mask": 34,
+          "mask_cost": 0.8941,
+          "pathwise": 0.1876,
+          "steps": {
+            "free": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 1527.3033,
+              "sum_H": 29.0474,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 32,
+              "n_multi": 32,
+              "sum_logL": 221.0482,
+              "sum_H": 7.661,
+              "sum_removed": 3.4072,
+              "n_changed": 2
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 1.0717,
+              "sum_removed": 1.3451,
+              "n_changed": 1
+            }
+          },
+          "text": "Step 1: Identify the amount of blue fiber needed.\n- The problem states that a robe takes 2 bolts of blue fiber.\n\nStep 2: Calculate the amount of white fiber needed.\n- It is given that the amount of white fiber is half that of the blue fiber.\n- Therefore, the amount of white fiber needed is \\( \\frac{1}{2} \\times 2 = 1 \\) bolt.\n\nStep 3: Calculate the total amount of fiber needed.\n- Add the amount of blue fiber and white fiber together.\n- Total fiber = 2 (blue) + 1 (white) = 3 _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _"
+        }
+      ],
+      "mean_steps": {
+        "free": {
+          "n": 128.0,
+          "n_multi": 128.0,
+          "sum_logL": 1527.3033,
+          "sum_H": 36.28175,
+          "sum_removed": 0.0,
+          "n_changed": 0.0
+        },
+        "mask": {
+          "n": 32.0,
+          "n_multi": 32.0,
+          "sum_logL": 221.0482,
+          "sum_H": 10.0135,
+          "sum_removed": 5.29805,
+          "n_changed": 4.0
+        },
+        "ans": {
+          "n": 5.5,
+          "n_multi": 5.5,
+          "sum_logL": 13.0931,
+          "sum_H": 3.8524,
+          "sum_removed": 2.6292999999999997,
+          "n_changed": 2.0
+        }
+      }
+    },
+    "D128": {
+      "arm": "D",
+      "k": 128,
+      "R": 160,
+      "filler_id": 659,
+      "items": [
+        0,
+        2
+      ],
+      "accuracy": 0.0,
+      "validity": 1.0,
+      "errors": 0,
+      "mean_b": 170.0,
+      "mean_b_scratch": 160.0,
+      "mean_answer_steps": 9.0,
+      "mean_resid": 32.0,
+      "mean_tokens": 169.0,
+      "mean_free": 128.0,
+      "mean_silent": 0.0,
+      "intervention_rate": 0.24260355029585798,
+      "mean_mask_cost": 1.0128333062365105,
+      "mean_pathwise": 0.24571695595086943,
+      "wall_s": 10.6,
+      "examples": [
+        {
+          "id": 0,
+          "pred": 72024000,
+          "gold": 18,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 169,
+          "n_free": 128,
+          "n_resid": 32,
+          "n_ans": 9,
+          "n_silent": 0,
+          "b": 170,
+          "b_scratch": 160,
+          "n_mask": 41,
+          "mask_cost": 1.316,
+          "pathwise": 0.3193,
+          "steps": {
+            "free": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 1527.3033,
+              "sum_H": 43.5161,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 32,
+              "n_multi": 32,
+              "sum_logL": 22.1807,
+              "sum_H": 3.4064,
+              "sum_removed": 3.344,
+              "n_changed": 3
+            },
+            "ans": {
+              "n": 9,
+              "n_multi": 9,
+              "sum_logL": 21.4857,
+              "sum_H": 14.5351,
+              "sum_removed": 5.9077,
+              "n_changed": 8
+            }
+          },
+          "text": "Step 1: Calculate the total number of eggs laid by Janet\u2019s ducks per day.\n- Janet\u2019s ducks lay 16 eggs per day.\n\nStep 2: Calculate the total number of eggs Janet uses for her own consumption and baking.\n- Janet eats 3 eggs for breakfast every morning.\n- She bakes muffins with 4 eggs every day.\n- Total eggs used = 3 (for breakfast) + 4 (for baking) = 7 eggs.\n\nStep 3: Calculate the number of eggs remaining after Janet uses some for her own consumption and baking.\n- Remaining eggs = Total eggs laid - Eggs used\n - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -"
+        },
+        {
+          "id": 1,
+          "pred": 12345678,
+          "gold": 3,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 169,
+          "n_free": 128,
+          "n_resid": 32,
+          "n_ans": 9,
+          "n_silent": 0,
+          "b": 170,
+          "b_scratch": 160,
+          "n_mask": 41,
+          "mask_cost": 0.7097,
+          "pathwise": 0.1722,
+          "steps": {
+            "free": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 1527.3033,
+              "sum_H": 29.0474,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 32,
+              "n_multi": 32,
+              "sum_logL": 22.1807,
+              "sum_H": 7.7402,
+              "sum_removed": 3.2899,
+              "n_changed": 2
+            },
+            "ans": {
+              "n": 9,
+              "n_multi": 9,
+              "sum_logL": 21.4857,
+              "sum_H": 4.991,
+              "sum_removed": 3.1923,
+              "n_changed": 3
+            }
+          },
+          "text": "Step 1: Identify the amount of blue fiber needed.\n- The problem states that a robe takes 2 bolts of blue fiber.\n\nStep 2: Calculate the amount of white fiber needed.\n- It is given that the amount of white fiber is half that of the blue fiber.\n- Therefore, the amount of white fiber needed is \\( \\frac{1}{2} \\times 2 = 1 \\) bolt.\n\nStep 3: Calculate the total amount of fiber needed.\n- Add the amount of blue fiber and white fiber together.\n- Total fiber = 2 (blue) + 1 (white) = 3 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -"
+        }
+      ],
+      "mean_steps": {
+        "free": {
+          "n": 128.0,
+          "n_multi": 128.0,
+          "sum_logL": 1527.3033,
+          "sum_H": 36.28175,
+          "sum_removed": 0.0,
+          "n_changed": 0.0
+        },
+        "mask": {
+          "n": 32.0,
+          "n_multi": 32.0,
+          "sum_logL": 22.1807,
+          "sum_H": 5.5733,
+          "sum_removed": 3.31695,
+          "n_changed": 2.5
+        },
+        "ans": {
+          "n": 9.0,
+          "n_multi": 9.0,
+          "sum_logL": 21.4857,
+          "sum_H": 9.76305,
+          "sum_removed": 4.55,
+          "n_changed": 5.5
+        }
+      }
+    },
+    "A128": {
+      "arm": "A",
+      "k": 128,
+      "R": 160,
+      "filler_id": 659,
+      "items": [
+        0,
+        2
+      ],
+      "accuracy": 0.0,
+      "validity": 1.0,
+      "errors": 0,
+      "mean_b": 138.0,
+      "mean_b_scratch": 128.0,
+      "mean_answer_steps": 9.0,
+      "mean_resid": 0.0,
+      "mean_tokens": 169.0,
+      "mean_free": 128.0,
+      "mean_silent": 32.0,
+      "intervention_rate": 0.24260355029585798,
+      "mean_mask_cost": 1.7674876900746979,
+      "mean_pathwise": 0.4287987887163468,
+      "wall_s": 8.7,
+      "examples": [
+        {
+          "id": 0,
+          "pred": 71616161,
+          "gold": 18,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 169,
+          "n_free": 128,
+          "n_resid": 0,
+          "n_ans": 9,
+          "n_silent": 32,
+          "b": 138,
+          "b_scratch": 128,
+          "n_mask": 41,
+          "mask_cost": 1.8036,
+          "pathwise": 0.4376,
+          "steps": {
+            "free": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 1527.3033,
+              "sum_H": 43.5161,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 32,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 15.9256,
+              "sum_removed": 9.3042,
+              "n_changed": 9
+            },
+            "ans": {
+              "n": 9,
+              "n_multi": 9,
+              "sum_logL": 21.4857,
+              "sum_H": 9.3205,
+              "sum_removed": 4.2024,
+              "n_changed": 4
+            }
+          },
+          "text": "Step 1: Calculate the total number of eggs laid by Janet\u2019s ducks per day.\n- Janet\u2019s ducks lay 16 eggs per day.\n\nStep 2: Calculate the total number of eggs Janet uses for her own consumption and baking.\n- Janet eats 3 eggs for breakfast every morning.\n- She bakes muffins with 4 eggs every day.\n- Total eggs used = 3 (for breakfast) + 4 (for baking) = 7 eggs.\n\nStep 3: Calculate the number of eggs remaining after Janet uses some for her own consumption and baking.\n- Remaining eggs = Total eggs laid - Eggs used\n 3 + 4 = 7 , 3 + 4 = 7 , 3 + 4 = 7 , 3 + 4"
+        },
+        {
+          "id": 1,
+          "pred": 0,
+          "gold": 3,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 169,
+          "n_free": 128,
+          "n_resid": 0,
+          "n_ans": 9,
+          "n_silent": 32,
+          "b": 138,
+          "b_scratch": 128,
+          "n_mask": 41,
+          "mask_cost": 1.7314,
+          "pathwise": 0.42,
+          "steps": {
+            "free": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 1527.3033,
+              "sum_H": 29.0474,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 32,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 14.8014,
+              "sum_removed": 10.1849,
+              "n_changed": 10
+            },
+            "ans": {
+              "n": 9,
+              "n_multi": 9,
+              "sum_logL": 21.4857,
+              "sum_H": 6.418,
+              "sum_removed": 2.6922,
+              "n_changed": 2
+            }
+          },
+          "text": "Step 1: Identify the amount of blue fiber needed.\n- The problem states that a robe takes 2 bolts of blue fiber.\n\nStep 2: Calculate the amount of white fiber needed.\n- It is given that the amount of white fiber is half that of the blue fiber.\n- Therefore, the amount of white fiber needed is \\( \\frac{1}{2} \\times 2 = 1 \\) bolt.\n\nStep 3: Calculate the total amount of fiber needed.\n- Add the amount of blue fiber and white fiber together.\n- Total fiber = 2 (blue) + 1 (white) = 3 3 + 4 = 7 , 3 + 4 = 7 , 3 + 4 = 7 , 3 + 4"
+        }
+      ],
+      "mean_steps": {
+        "free": {
+          "n": 128.0,
+          "n_multi": 128.0,
+          "sum_logL": 1527.3033,
+          "sum_H": 36.28175,
+          "sum_removed": 0.0,
+          "n_changed": 0.0
+        },
+        "mask": {
+          "n": 32.0,
+          "n_multi": 0.0,
+          "sum_logL": 0.0,
+          "sum_H": 15.363499999999998,
+          "sum_removed": 9.74455,
+          "n_changed": 9.5
+        },
+        "ans": {
+          "n": 9.0,
+          "n_multi": 9.0,
+          "sum_logL": 21.4857,
+          "sum_H": 7.869249999999999,
+          "sum_removed": 3.4473000000000003,
+          "n_changed": 3.0
+        }
+      }
+    },
+    "S128y": {
+      "arm": "S",
+      "k": 128,
+      "R": 160,
+      "filler_id": 1154,
+      "items": [
+        0,
+        2
+      ],
+      "accuracy": 0.0,
+      "validity": 1.0,
+      "errors": 0,
+      "mean_b": 134.5,
+      "mean_b_scratch": 128.0,
+      "mean_answer_steps": 5.5,
+      "mean_resid": 0.0,
+      "mean_tokens": 165.5,
+      "mean_free": 128.0,
+      "mean_silent": 32.0,
+      "intervention_rate": 0.22624004675286724,
+      "mean_mask_cost": 1.1054041185263976,
+      "mean_pathwise": 0.25175994866337065,
+      "wall_s": 8.5,
+      "examples": [
+        {
+          "id": 0,
+          "pred": 16000000,
+          "gold": 18,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 169,
+          "n_free": 128,
+          "n_resid": 0,
+          "n_ans": 9,
+          "n_silent": 32,
+          "b": 138,
+          "b_scratch": 128,
+          "n_mask": 41,
+          "mask_cost": 1.2077,
+          "pathwise": 0.293,
+          "steps": {
+            "free": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 1527.3033,
+              "sum_H": 43.5161,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 32,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 6.9685,
+              "sum_removed": 3.3308,
+              "n_changed": 2
+            },
+            "ans": {
+              "n": 9,
+              "n_multi": 9,
+              "sum_logL": 21.4857,
+              "sum_H": 8.8892,
+              "sum_removed": 4.3671,
+              "n_changed": 3
+            }
+          },
+          "text": "Step 1: Calculate the total number of eggs laid by Janet\u2019s ducks per day.\n- Janet\u2019s ducks lay 16 eggs per day.\n\nStep 2: Calculate the total number of eggs Janet uses for her own consumption and baking.\n- Janet eats 3 eggs for breakfast every morning.\n- She bakes muffins with 4 eggs every day.\n- Total eggs used = 3 (for breakfast) + 4 (for baking) = 7 eggs.\n\nStep 3: Calculate the number of eggs remaining after Janet uses some for her own consumption and baking.\n- Remaining eggs = Total eggs laid - Eggs used\n , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , ,"
+        },
+        {
+          "id": 1,
+          "pred": 1,
+          "gold": 3,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 162,
+          "n_free": 128,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 32,
+          "b": 131,
+          "b_scratch": 128,
+          "n_mask": 34,
+          "mask_cost": 1.0031,
+          "pathwise": 0.2105,
+          "steps": {
+            "free": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 1527.3033,
+              "sum_H": 29.0474,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 32,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 9.128,
+              "sum_removed": 3.6718,
+              "n_changed": 2
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 0.4294,
+              "sum_removed": 1.9209,
+              "n_changed": 2
+            }
+          },
+          "text": "Step 1: Identify the amount of blue fiber needed.\n- The problem states that a robe takes 2 bolts of blue fiber.\n\nStep 2: Calculate the amount of white fiber needed.\n- It is given that the amount of white fiber is half that of the blue fiber.\n- Therefore, the amount of white fiber needed is \\( \\frac{1}{2} \\times 2 = 1 \\) bolt.\n\nStep 3: Calculate the total amount of fiber needed.\n- Add the amount of blue fiber and white fiber together.\n- Total fiber = 2 (blue) + 1 (white) = 3 , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , ,"
+        }
+      ],
+      "mean_steps": {
+        "free": {
+          "n": 128.0,
+          "n_multi": 128.0,
+          "sum_logL": 1527.3033,
+          "sum_H": 36.28175,
+          "sum_removed": 0.0,
+          "n_changed": 0.0
+        },
+        "mask": {
+          "n": 32.0,
+          "n_multi": 0.0,
+          "sum_logL": 0.0,
+          "sum_H": 8.04825,
+          "sum_removed": 3.5013,
+          "n_changed": 2.0
+        },
+        "ans": {
+          "n": 5.5,
+          "n_multi": 5.5,
+          "sum_logL": 13.0931,
+          "sum_H": 4.6593,
+          "sum_removed": 3.144,
+          "n_changed": 2.5
+        }
+      }
+    },
+    "S128z": {
+      "arm": "S",
+      "k": 128,
+      "R": 160,
+      "filler_id": 2587,
+      "items": [
+        0,
+        2
+      ],
+      "accuracy": 0.0,
+      "validity": 1.0,
+      "errors": 0,
+      "mean_b": 138.0,
+      "mean_b_scratch": 128.0,
+      "mean_answer_steps": 9.0,
+      "mean_resid": 0.0,
+      "mean_tokens": 169.0,
+      "mean_free": 128.0,
+      "mean_silent": 32.0,
+      "intervention_rate": 0.24260355029585798,
+      "mean_mask_cost": 1.128352954489789,
+      "mean_pathwise": 0.2737424327460435,
+      "wall_s": 8.8,
+      "examples": [
+        {
+          "id": 0,
+          "pred": 16000000,
+          "gold": 18,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 169,
+          "n_free": 128,
+          "n_resid": 0,
+          "n_ans": 9,
+          "n_silent": 32,
+          "b": 138,
+          "b_scratch": 128,
+          "n_mask": 41,
+          "mask_cost": 1.2062,
+          "pathwise": 0.2926,
+          "steps": {
+            "free": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 1527.3033,
+              "sum_H": 43.5161,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 32,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 4.8415,
+              "sum_removed": 2.7181,
+              "n_changed": 2
+            },
+            "ans": {
+              "n": 9,
+              "n_multi": 9,
+              "sum_logL": 21.4857,
+              "sum_H": 8.102,
+              "sum_removed": 4.9515,
+              "n_changed": 4
+            }
+          },
+          "text": "Step 1: Calculate the total number of eggs laid by Janet\u2019s ducks per day.\n- Janet\u2019s ducks lay 16 eggs per day.\n\nStep 2: Calculate the total number of eggs Janet uses for her own consumption and baking.\n- Janet eats 3 eggs for breakfast every morning.\n- She bakes muffins with 4 eggs every day.\n- Total eggs used = 3 (for breakfast) + 4 (for baking) = 7 eggs.\n\nStep 3: Calculate the number of eggs remaining after Janet uses some for her own consumption and baking.\n- Remaining eggs = Total eggs laid - Eggs used\n ; ; ; ; ; ; ; ; ; ; ; ; ; ; ; ; ; ; ; ; ; ; ; ; ; ; ; ; ; ; ; ;"
+        },
+        {
+          "id": 1,
+          "pred": 15999999,
+          "gold": 3,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 169,
+          "n_free": 128,
+          "n_resid": 0,
+          "n_ans": 9,
+          "n_silent": 32,
+          "b": 138,
+          "b_scratch": 128,
+          "n_mask": 41,
+          "mask_cost": 1.0506,
+          "pathwise": 0.2549,
+          "steps": {
+            "free": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 1527.3033,
+              "sum_H": 29.0474,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 32,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 6.6748,
+              "sum_removed": 3.2259,
+              "n_changed": 3
+            },
+            "ans": {
+              "n": 9,
+              "n_multi": 9,
+              "sum_logL": 21.4857,
+              "sum_H": 8.4159,
+              "sum_removed": 3.6898,
+              "n_changed": 5
+            }
+          },
+          "text": "Step 1: Identify the amount of blue fiber needed.\n- The problem states that a robe takes 2 bolts of blue fiber.\n\nStep 2: Calculate the amount of white fiber needed.\n- It is given that the amount of white fiber is half that of the blue fiber.\n- Therefore, the amount of white fiber needed is \\( \\frac{1}{2} \\times 2 = 1 \\) bolt.\n\nStep 3: Calculate the total amount of fiber needed.\n- Add the amount of blue fiber and white fiber together.\n- Total fiber = 2 (blue) + 1 (white) = 3 ; ; ; ; ; ; ; ; ; ; ; ; ; ; ; ; ; ; ; ; ; ; ; ; ; ; ; ; ; ; ; ;"
+        }
+      ],
+      "mean_steps": {
+        "free": {
+          "n": 128.0,
+          "n_multi": 128.0,
+          "sum_logL": 1527.3033,
+          "sum_H": 36.28175,
+          "sum_removed": 0.0,
+          "n_changed": 0.0
+        },
+        "mask": {
+          "n": 32.0,
+          "n_multi": 0.0,
+          "sum_logL": 0.0,
+          "sum_H": 5.7581500000000005,
+          "sum_removed": 2.9720000000000004,
+          "n_changed": 2.5
+        },
+        "ans": {
+          "n": 9.0,
+          "n_multi": 9.0,
+          "sum_logL": 21.4857,
+          "sum_H": 8.25895,
+          "sum_removed": 4.3206500000000005,
+          "n_changed": 4.5
+        }
+      }
+    },
+    "R128": {
+      "arm": "R",
+      "k": 128,
+      "R": 160,
+      "filler_id": 659,
+      "items": [
+        0,
+        2
+      ],
+      "accuracy": 0.5,
+      "validity": 1.0,
+      "errors": 0,
+      "mean_b": 166.5,
+      "mean_b_scratch": 160.0,
+      "mean_answer_steps": 5.5,
+      "mean_resid": 32.0,
+      "mean_tokens": 165.5,
+      "mean_free": 128.0,
+      "mean_silent": 0.0,
+      "intervention_rate": 0.22624004675286724,
+      "mean_mask_cost": 2.0684128128141723,
+      "mean_pathwise": 0.46623497942807746,
+      "wall_s": 8.5,
+      "examples": [
+        {
+          "id": 0,
+          "pred": 9999999,
+          "gold": 18,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 169,
+          "n_free": 128,
+          "n_resid": 32,
+          "n_ans": 9,
+          "n_silent": 0,
+          "b": 170,
+          "b_scratch": 160,
+          "n_mask": 41,
+          "mask_cost": 1.9631,
+          "pathwise": 0.4763,
+          "steps": {
+            "free": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 1527.3033,
+              "sum_H": 43.5161,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 32,
+              "n_multi": 32,
+              "sum_logL": 221.0482,
+              "sum_H": 9.051,
+              "sum_removed": 10.9171,
+              "n_changed": 11
+            },
+            "ans": {
+              "n": 9,
+              "n_multi": 9,
+              "sum_logL": 21.4857,
+              "sum_H": 6.0637,
+              "sum_removed": 3.3994,
+              "n_changed": 4
+            }
+          },
+          "text": "Step 1: Calculate the total number of eggs laid by Janet\u2019s ducks per day.\n- Janet\u2019s ducks lay 16 eggs per day.\n\nStep 2: Calculate the total number of eggs Janet uses for her own consumption and baking.\n- Janet eats 3 eggs for breakfast every morning.\n- She bakes muffins with 4 eggs every day.\n- Total eggs used = 3 (for breakfast) + 4 (for baking) = 7 eggs.\n\nStep 3: Calculate the number of eggs remaining after Janet uses some for her own consumption and baking.\n- Remaining eggs = Total eggs laid - Eggs used\n- = 16 - 7\n- = 9\n\n- 9\n\n---\n\n9\n\n9\n\n9\n\n9\n\n9\n\n9\n\n9"
+        },
+        {
+          "id": 1,
+          "pred": 3,
+          "gold": 3,
+          "ok": 1,
+          "valid": 1,
+          "n_tok": 162,
+          "n_free": 128,
+          "n_resid": 32,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 163,
+          "b_scratch": 160,
+          "n_mask": 34,
+          "mask_cost": 2.1737,
+          "pathwise": 0.4562,
+          "steps": {
+            "free": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 1527.3033,
+              "sum_H": 29.0474,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 32,
+              "n_multi": 32,
+              "sum_logL": 221.0482,
+              "sum_H": 7.0213,
+              "sum_removed": 9.9966,
+              "n_changed": 9
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 0.7768,
+              "sum_removed": 1.3519,
+              "n_changed": 1
+            }
+          },
+          "text": "Step 1: Identify the amount of blue fiber needed.\n- The problem states that a robe takes 2 bolts of blue fiber.\n\nStep 2: Calculate the amount of white fiber needed.\n- It is given that the amount of white fiber is half that of the blue fiber.\n- Therefore, the amount of white fiber needed is \\( \\frac{1}{2} \\times 2 = 1 \\) bolt.\n\nStep 3: Calculate the total amount of fiber needed.\n- Add the amount of blue fiber and white fiber together.\n- Total fiber = 2 (blue) + 1 (white) = 3.\n\n3\n---------- \n3\n---------- \n3\n---------- \n3\n---------- \n3\n---------- \n3\n---------- \n3\n---------- \n3\n----------"
+        }
+      ],
+      "mean_steps": {
+        "free": {
+          "n": 128.0,
+          "n_multi": 128.0,
+          "sum_logL": 1527.3033,
+          "sum_H": 36.28175,
+          "sum_removed": 0.0,
+          "n_changed": 0.0
+        },
+        "mask": {
+          "n": 32.0,
+          "n_multi": 32.0,
+          "sum_logL": 221.0482,
+          "sum_H": 8.03615,
+          "sum_removed": 10.45685,
+          "n_changed": 10.0
+        },
+        "ans": {
+          "n": 5.5,
+          "n_multi": 5.5,
+          "sum_logL": 13.0931,
+          "sum_H": 3.42025,
+          "sum_removed": 2.3756500000000003,
+          "n_changed": 2.5
+        }
+      }
+    }
+  },
+  "controls_info": {
+    "expr_size": 1000,
+    "nonarith_pool_size": 2600,
+    "nonarith_size": 1000,
+    "nonarith_ids_sha256": "8900721dd6f90a025e465ffc62dc85ba6f31c616aef0febbb2ce3d016b3830b5",
+    "nonarith_examples": [
+      "&",
+      ":",
+      "?",
+      "\\",
+      "]",
+      "^",
+      "`",
+      " {",
+      " }",
+      " '",
+      " [",
+      "\u2019",
+      "__",
+      "']",
+      "['",
+      " _",
+      " !",
+      " &&",
+      " \u201c",
+      "':",
+      " __",
+      "\"]",
+      " \u2013",
+      "][",
+      " `",
+      "\u3002",
+      "\u201c",
+      " ]",
+      " \"\\",
+      ":\"",
+      "\"\"",
+      "\":\"",
+      " ''",
+      "\\\\",
+      "________",
+      "\u2013",
+      "']['",
+      " [[",
+      ":'",
+      "\uff1a"
+    ],
+    "arith_seq_ids": [
+      220,
+      18,
+      488,
+      220,
+      19,
+      284,
+      220,
+      22,
+      1154
+    ],
+    "arith_seq_tokens": [
+      " ",
+      "3",
+      " +",
+      " ",
+      "4",
+      " =",
+      " ",
+      "7",
+      " ,"
+    ],
+    "dual_ids": [
+      659,
+      481
+    ],
+    "filler_ids": [
+      659,
+      481,
+      1154,
+      2587
+    ]
+  },
+  "run_sig": {
+    "model": "Qwen/Qwen2.5-7B-Instruct",
+    "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+    "n": 2,
+    "data_sha256": "88d107f665f7188f8a5fac40e244dba408a6150bb1569ffe102a9db35aa1d5c9",
+    "R_default": 160,
+    "filler": " .",
+    "filler2": " -",
+    "version": "p1-v2-2026-10-10",
+    "expr_no_bold": true,
+    "configs_run": [
+      "N128",
+      "D128",
+      "A128",
+      "S128y",
+      "S128z",
+      "R128"
+    ],
+    "data": {
+      "source": "github:openai/grade-school-math@b0bb162abedc65e1fdd8e93ed090fd7598ee68bc:grade_school_math/data/test.jsonl",
+      "git_blob_sha1": "e4c2ff4942b9a78bd74f04141224c11e28d12dc9",
+      "split_size": 1319,
+      "selection": "first 2 problems in file order"
+    },
+    "log_steps": true,
+    "save_text": true,
+    "controls": {
+      "arith_seq": " 3 + 4 = 7 ,",
+      "nseed": 20261222,
+      "filler3": " ,",
+      "filler4": " ;"
+    }
+  },
+  "env": {
+    "python": "3.12.16",
+    "torch": "2.6.0",
+    "transformers": "5.15.0",
+    "xgrammar": "0.2.3",
+    "tokenizers": "0.22.2",
+    "accelerate": "1.13.0",
+    "safetensors": "0.8.0",
+    "huggingface_hub": "1.33.0",
+    "numpy": "2.4.6",
+    "cuda": "12.4",
+    "gpu": "NVIDIA RTX A6000"
+  },
+  "resolved_revisions": {
+    "Qwen/Qwen2.5-7B-Instruct": "a09a35458c702b33eeacc393d103063234e8bc28"
+  },
+  "unit_seconds_total": 54.6,
+  "timing_note": "wall_s / unit_seconds_total = decode seconds summed over units across all attempts (model loading and setup excluded)"
+}

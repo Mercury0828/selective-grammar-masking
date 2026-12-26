@@ -1,0 +1,54 @@
+{
+  "model": "microsoft/Phi-3-mini-4k-instruct",
+  "revision": "f39ac1d28e925b323eae81227eaba4464caced4e",
+  "n": 40,
+  "task": "json-extract",
+  "policies": {
+    "unconstrained": {
+      "json_valid": 0.0,
+      "field_accuracy": 1.0,
+      "mean_tokens": 64.0,
+      "errors": 0,
+      "extract_valid": 1.0,
+      "mean_silent": 0.0,
+      "mean_charged_budget": 65.0
+    },
+    "always_gcd": {
+      "json_valid": 1.0,
+      "field_accuracy": 1.0,
+      "mean_tokens": 27.8,
+      "errors": 0,
+      "extract_valid": 1.0,
+      "mean_silent": 1.0,
+      "mean_charged_budget": 27.8
+    }
+  },
+  "run_sig": {
+    "script": "run_json",
+    "model": "microsoft/Phi-3-mini-4k-instruct",
+    "revision": "f39ac1d28e925b323eae81227eaba4464caced4e",
+    "n": 40,
+    "policies": [
+      "unconstrained",
+      "always_gcd"
+    ]
+  },
+  "env": {
+    "python": "3.11.18",
+    "torch": "2.6.0",
+    "transformers": "5.15.0",
+    "xgrammar": "0.2.3",
+    "tokenizers": "0.22.2",
+    "accelerate": "1.13.0",
+    "safetensors": "0.8.0",
+    "huggingface_hub": "1.33.0",
+    "numpy": "2.4.6",
+    "cuda": "12.4",
+    "gpu": "NVIDIA RTX A6000"
+  },
+  "resolved_revisions": {
+    "microsoft/Phi-3-mini-4k-instruct": "f39ac1d28e925b323eae81227eaba4464caced4e"
+  },
+  "unit_seconds_total": 91.0,
+  "timing_note": "wall_s / unit_seconds_total = decode seconds summed over units across all attempts (model loading and setup excluded)"
+}

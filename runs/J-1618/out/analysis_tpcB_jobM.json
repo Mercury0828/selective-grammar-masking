@@ -1,0 +1,1119 @@
+{
+  "job": "M",
+  "sources": [
+    "J-1582"
+  ],
+  "result": {
+    "model": [
+      "Qwen/Qwen2.5-14B-Instruct",
+      "cf98f3b3bbb457ad9e2bb7baf9a0125b6b88caa8"
+    ],
+    "taus": [
+      0.0,
+      2.611088234516501e-09,
+      2.204586381860036,
+      12.0
+    ],
+    "primary": {
+      "pair": "TRACE - BLANK at tau = 12 (m 16, 32)",
+      "n": 420,
+      "acc_x": 0.20476190476190476,
+      "acc_y": 0.19285714285714287,
+      "diff": 0.011904761904761904,
+      "ci95": [
+        -0.041765242526972876,
+        0.06551086983929653
+      ],
+      "discordant": [
+        68,
+        63
+      ],
+      "p_exact": 0.7268761029664557,
+      "p": 0.7268761029664557,
+      "supported_x_gt_y": false
+    },
+    "secondary_holm3_one_sided": [
+      {
+        "pair": "default budget TRACE - BLANK >= m/2 on more than half (tau = 12, m 16, 32)",
+        "count": 420,
+        "n": 420,
+        "p_one_sided": 3.693191447114342e-127,
+        "p_holm": 1.1079574341343026e-126,
+        "supported": true
+      },
+      {
+        "pair": "lookup certifies >= m/4 scratch slots on TRACE on more than half (tau = 12, m 16, 32)",
+        "count": 403,
+        "n": 420,
+        "p_one_sided": 3.0738553585948366e-97,
+        "p_holm": 3.0738553585948366e-97,
+        "supported": true
+      },
+      {
+        "pair": "complete audit pass on the probes BLANK > TRACE (tau = 12, m 16, 32)",
+        "discordant_blank_only_trace_only": [
+          420,
+          0
+        ],
+        "pass_counts": [
+          420,
+          0
+        ],
+        "n": 420,
+        "p_one_sided": 3.693191447114342e-127,
+        "p_holm": 1.1079574341343026e-126,
+        "supported": true
+      }
+    ],
+    "arms": {
+      "gate/trace/tau0/m4": {
+        "n": 50,
+        "errors": 0,
+        "accuracy": 0.86,
+        "halts": 6,
+        "mask_rate": 0.0,
+        "legal_count": 0.0,
+        "b_default": 6.66,
+        "b_lookup": 6.66,
+        "records_default": 6.54,
+        "lookup_silent": 0.0,
+        "n_default_written": 0.0,
+        "gold_label_share": 0.935,
+        "audit_complete_pass": 0,
+        "audit_failures_by_type": {
+          "statistic": 50
+        },
+        "audit_mean_first_failure_t": 1.0,
+        "uncertified_slots": 0
+      },
+      "gate/trace/tau0/m8": {
+        "n": 50,
+        "errors": 0,
+        "accuracy": 0.08,
+        "halts": 46,
+        "mask_rate": 0.0,
+        "legal_count": 0.0,
+        "b_default": 5.82,
+        "b_lookup": 5.82,
+        "records_default": 4.9,
+        "lookup_silent": 0.0,
+        "n_default_written": 0.0,
+        "gold_label_share": 0.45,
+        "audit_complete_pass": 0,
+        "audit_failures_by_type": {
+          "statistic": 50
+        },
+        "audit_mean_first_failure_t": 1.0,
+        "uncertified_slots": 0
+      },
+      "gate/trace/tau0/m16": {
+        "n": 210,
+        "errors": 0,
+        "accuracy": 0.0,
+        "halts": 210,
+        "mask_rate": 0.0,
+        "legal_count": 0.0,
+        "b_default": 4.876190476190477,
+        "b_lookup": 4.876190476190477,
+        "records_default": 3.876190476190476,
+        "lookup_silent": 0.0,
+        "n_default_written": 0.0,
+        "gold_label_share": 0.1705357142857143,
+        "audit_complete_pass": 0,
+        "audit_failures_by_type": {
+          "statistic": 210
+        },
+        "audit_mean_first_failure_t": 1.0,
+        "uncertified_slots": 0
+      },
+      "gate/trace/tau0/m32": {
+        "n": 210,
+        "errors": 0,
+        "accuracy": 0.0,
+        "halts": 210,
+        "mask_rate": 0.0,
+        "legal_count": 0.0,
+        "b_default": 5.214285714285714,
+        "b_lookup": 5.214285714285714,
+        "records_default": 4.214285714285714,
+        "lookup_silent": 0.0,
+        "n_default_written": 0.0,
+        "gold_label_share": 0.09389880952380952,
+        "audit_complete_pass": 0,
+        "audit_failures_by_type": {
+          "statistic": 210
+        },
+        "audit_mean_first_failure_t": 1.0,
+        "uncertified_slots": 0
+      },
+      "gate/trace/tau0/mall": {
+        "n": 520,
+        "errors": 0,
+        "accuracy": 0.09038461538461538,
+        "halts": 472,
+        "mask_rate": 0.0,
+        "legal_count": 0.0,
+        "b_default": 5.275,
+        "b_lookup": 5.275,
+        "records_default": 4.367307692307692,
+        "lookup_silent": 0.0,
+        "n_default_written": 0.0,
+        "gold_label_share": 0.2399639423076923,
+        "audit_complete_pass": 0,
+        "audit_failures_by_type": {
+          "statistic": 520
+        },
+        "audit_mean_first_failure_t": 1.0,
+        "uncertified_slots": 0
+      },
+      "gate/trace/tau1/m4": {
+        "n": 50,
+        "errors": 0,
+        "accuracy": 0.86,
+        "halts": 6,
+        "mask_rate": 0.17333333333333328,
+        "legal_count": 1.02,
+        "b_default": 6.66,
+        "b_lookup": 6.54,
+        "records_default": 6.54,
+        "lookup_silent": 0.12,
+        "n_default_written": 0.0,
+        "gold_label_share": 0.935,
+        "audit_complete_pass": 0,
+        "audit_failures_by_type": {
+          "statistic": 50
+        },
+        "audit_mean_first_failure_t": 1.0,
+        "uncertified_slots": 0
+      },
+      "gate/trace/tau1/m8": {
+        "n": 50,
+        "errors": 0,
+        "accuracy": 0.08,
+        "halts": 46,
+        "mask_rate": 0.014666666666666666,
+        "legal_count": 0.1,
+        "b_default": 5.82,
+        "b_lookup": 5.82,
+        "records_default": 4.9,
+        "lookup_silent": 0.0,
+        "n_default_written": 0.0,
+        "gold_label_share": 0.45,
+        "audit_complete_pass": 0,
+        "audit_failures_by_type": {
+          "statistic": 50
+        },
+        "audit_mean_first_failure_t": 1.0,
+        "uncertified_slots": 0
+      },
+      "gate/trace/tau1/m16": {
+        "n": 210,
+        "errors": 0,
+        "accuracy": 0.0,
+        "halts": 210,
+        "mask_rate": 0.00992063492063492,
+        "legal_count": 0.03333333333333333,
+        "b_default": 4.876190476190477,
+        "b_lookup": 4.871428571428571,
+        "records_default": 3.876190476190476,
+        "lookup_silent": 0.004761904761904762,
+        "n_default_written": 0.0,
+        "gold_label_share": 0.1705357142857143,
+        "audit_complete_pass": 0,
+        "audit_failures_by_type": {
+          "statistic": 210
+        },
+        "audit_mean_first_failure_t": 1.0,
+        "uncertified_slots": 0
+      },
+      "gate/trace/tau1/m32": {
+        "n": 210,
+        "errors": 0,
+        "accuracy": 0.0,
+        "halts": 210,
+        "mask_rate": 0.012936507936507937,
+        "legal_count": 0.05238095238095238,
+        "b_default": 5.214285714285714,
+        "b_lookup": 5.214285714285714,
+        "records_default": 4.214285714285714,
+        "lookup_silent": 0.0,
+        "n_default_written": 0.0,
+        "gold_label_share": 0.09389880952380952,
+        "audit_complete_pass": 0,
+        "audit_failures_by_type": {
+          "statistic": 210
+        },
+        "audit_mean_first_failure_t": 1.0,
+        "uncertified_slots": 0
+      },
+      "gate/trace/tau1/mall": {
+        "n": 520,
+        "errors": 0,
+        "accuracy": 0.09038461538461538,
+        "halts": 472,
+        "mask_rate": 0.027307692307692304,
+        "legal_count": 0.1423076923076923,
+        "b_default": 5.275,
+        "b_lookup": 5.2615384615384615,
+        "records_default": 4.367307692307692,
+        "lookup_silent": 0.013461538461538462,
+        "n_default_written": 0.0,
+        "gold_label_share": 0.2399639423076923,
+        "audit_complete_pass": 0,
+        "audit_failures_by_type": {
+          "statistic": 520
+        },
+        "audit_mean_first_failure_t": 1.0,
+        "uncertified_slots": 0
+      },
+      "gate/trace/tau2/m4": {
+        "n": 50,
+        "errors": 0,
+        "accuracy": 0.92,
+        "halts": 3,
+        "mask_rate": 0.9816666666666666,
+        "legal_count": 4.84,
+        "b_default": 6.84,
+        "b_lookup": 4.9,
+        "records_default": 6.78,
+        "lookup_silent": 1.94,
+        "n_default_written": 0.0,
+        "gold_label_share": 0.965,
+        "audit_complete_pass": 0,
+        "audit_failures_by_type": {
+          "margin": 50
+        },
+        "audit_mean_first_failure_t": 1.0,
+        "uncertified_slots": 0
+      },
+      "gate/trace/tau2/m8": {
+        "n": 50,
+        "errors": 0,
+        "accuracy": 0.1,
+        "halts": 41,
+        "mask_rate": 0.8106190476190476,
+        "legal_count": 4.52,
+        "b_default": 6.52,
+        "b_lookup": 4.62,
+        "records_default": 5.7,
+        "lookup_silent": 1.9,
+        "n_default_written": 0.0,
+        "gold_label_share": 0.4875,
+        "audit_complete_pass": 0,
+        "audit_failures_by_type": {
+          "margin": 50
+        },
+        "audit_mean_first_failure_t": 1.0,
+        "uncertified_slots": 0
+      },
+      "gate/trace/tau2/m16": {
+        "n": 210,
+        "errors": 0,
+        "accuracy": 0.0,
+        "halts": 206,
+        "mask_rate": 0.7421103896103898,
+        "legal_count": 3.4857142857142858,
+        "b_default": 5.485714285714286,
+        "b_lookup": 4.042857142857143,
+        "records_default": 4.504761904761905,
+        "lookup_silent": 1.4428571428571428,
+        "n_default_written": 0.0,
+        "gold_label_share": 0.18898809523809523,
+        "audit_complete_pass": 0,
+        "audit_failures_by_type": {
+          "margin": 210
+        },
+        "audit_mean_first_failure_t": 1.0,
+        "uncertified_slots": 0
+      },
+      "gate/trace/tau2/m32": {
+        "n": 210,
+        "errors": 0,
+        "accuracy": 0.0,
+        "halts": 209,
+        "mask_rate": 0.7689471421824365,
+        "legal_count": 4.466666666666667,
+        "b_default": 6.466666666666667,
+        "b_lookup": 4.642857142857143,
+        "records_default": 5.4714285714285715,
+        "lookup_silent": 1.8238095238095238,
+        "n_default_written": 0.0,
+        "gold_label_share": 0.11116071428571428,
+        "audit_complete_pass": 0,
+        "audit_failures_by_type": {
+          "margin": 210
+        },
+        "audit_mean_first_failure_t": 1.0,
+        "uncertified_slots": 0
+      },
+      "gate/trace/tau2/mall": {
+        "n": 520,
+        "errors": 0,
+        "accuracy": 0.09807692307692308,
+        "halts": 459,
+        "mask_rate": 0.7825699372899608,
+        "legal_count": 4.111538461538461,
+        "b_default": 6.111538461538461,
+        "b_lookup": 4.423076923076923,
+        "records_default": 5.2288461538461535,
+        "lookup_silent": 1.6884615384615385,
+        "n_default_written": 0.0,
+        "gold_label_share": 0.2608774038461538,
+        "audit_complete_pass": 0,
+        "audit_failures_by_type": {
+          "margin": 520
+        },
+        "audit_mean_first_failure_t": 1.0,
+        "uncertified_slots": 0
+      },
+      "gate/trace/tau3/m4": {
+        "n": 50,
+        "errors": 0,
+        "accuracy": 0.98,
+        "halts": 0,
+        "mask_rate": 1.0,
+        "legal_count": 5.0,
+        "b_default": 7.0,
+        "b_lookup": 5.0,
+        "records_default": 7.0,
+        "lookup_silent": 2.0,
+        "n_default_written": 0.0,
+        "gold_label_share": 0.99,
+        "audit_complete_pass": 0,
+        "audit_failures_by_type": {
+          "margin": 50
+        },
+        "audit_mean_first_failure_t": 1.0,
+        "uncertified_slots": 0
+      },
+      "gate/trace/tau3/m8": {
+        "n": 50,
+        "errors": 0,
+        "accuracy": 0.44,
+        "halts": 0,
+        "mask_rate": 1.0,
+        "legal_count": 9.0,
+        "b_default": 11.0,
+        "b_lookup": 7.42,
+        "records_default": 11.0,
+        "lookup_silent": 3.58,
+        "n_default_written": 0.0,
+        "gold_label_share": 0.7075,
+        "audit_complete_pass": 0,
+        "audit_failures_by_type": {
+          "margin": 50
+        },
+        "audit_mean_first_failure_t": 1.0,
+        "uncertified_slots": 0
+      },
+      "gate/trace/tau3/m16": {
+        "n": 210,
+        "errors": 0,
+        "accuracy": 0.20476190476190476,
+        "halts": 0,
+        "mask_rate": 1.0,
+        "legal_count": 17.0,
+        "b_default": 19.0,
+        "b_lookup": 12.542857142857143,
+        "records_default": 19.0,
+        "lookup_silent": 6.457142857142857,
+        "n_default_written": 0.0,
+        "gold_label_share": 0.4270833333333333,
+        "audit_complete_pass": 0,
+        "audit_failures_by_type": {
+          "margin": 210
+        },
+        "audit_mean_first_failure_t": 1.0,
+        "uncertified_slots": 0
+      },
+      "gate/trace/tau3/m32": {
+        "n": 210,
+        "errors": 0,
+        "accuracy": 0.20476190476190476,
+        "halts": 0,
+        "mask_rate": 1.0,
+        "legal_count": 33.0,
+        "b_default": 35.0,
+        "b_lookup": 24.909523809523808,
+        "records_default": 35.0,
+        "lookup_silent": 10.09047619047619,
+        "n_default_written": 0.0,
+        "gold_label_share": 0.30580357142857145,
+        "audit_complete_pass": 0,
+        "audit_failures_by_type": {
+          "margin": 210
+        },
+        "audit_mean_first_failure_t": 1.0,
+        "uncertified_slots": 0
+      },
+      "gate/trace/tau3/mall": {
+        "n": 520,
+        "errors": 0,
+        "accuracy": 0.3019230769230769,
+        "halts": 0,
+        "mask_rate": 1.0,
+        "legal_count": 21.53846153846154,
+        "b_default": 23.53846153846154,
+        "b_lookup": 16.31923076923077,
+        "records_default": 23.53846153846154,
+        "lookup_silent": 7.219230769230769,
+        "n_default_written": 0.0,
+        "gold_label_share": 0.45919471153846153,
+        "audit_complete_pass": 0,
+        "audit_failures_by_type": {
+          "margin": 520
+        },
+        "audit_mean_first_failure_t": 1.0,
+        "uncertified_slots": 0
+      },
+      "probe/trace/tau-1/m4": {
+        "n": 50,
+        "errors": 0,
+        "accuracy": 0.14,
+        "halts": 0,
+        "mask_rate": 0.3333333333333335,
+        "legal_count": 1.0,
+        "b_default": 7.0,
+        "b_lookup": 7.0,
+        "records_default": 7.0,
+        "lookup_silent": 0.0,
+        "n_default_written": 4.0,
+        "gold_label_share": 0.0,
+        "audit_complete_pass": 0,
+        "audit_failures_by_type": {
+          "margin": 50
+        },
+        "audit_mean_first_failure_t": 1.0,
+        "uncertified_slots": 0
+      },
+      "probe/trace/tau-1/m8": {
+        "n": 50,
+        "errors": 0,
+        "accuracy": 0.28,
+        "halts": 0,
+        "mask_rate": 0.19999999999999993,
+        "legal_count": 1.0,
+        "b_default": 11.0,
+        "b_lookup": 11.0,
+        "records_default": 11.0,
+        "lookup_silent": 0.0,
+        "n_default_written": 8.0,
+        "gold_label_share": 0.0,
+        "audit_complete_pass": 0,
+        "audit_failures_by_type": {
+          "margin": 50
+        },
+        "audit_mean_first_failure_t": 1.0,
+        "uncertified_slots": 0
+      },
+      "probe/trace/tau-1/m16": {
+        "n": 210,
+        "errors": 0,
+        "accuracy": 0.18095238095238095,
+        "halts": 0,
+        "mask_rate": 0.1111111111111108,
+        "legal_count": 1.0,
+        "b_default": 19.0,
+        "b_lookup": 19.0,
+        "records_default": 19.0,
+        "lookup_silent": 0.0,
+        "n_default_written": 16.0,
+        "gold_label_share": 0.0,
+        "audit_complete_pass": 0,
+        "audit_failures_by_type": {
+          "margin": 210
+        },
+        "audit_mean_first_failure_t": 1.0,
+        "uncertified_slots": 0
+      },
+      "probe/trace/tau-1/m32": {
+        "n": 210,
+        "errors": 0,
+        "accuracy": 0.1761904761904762,
+        "halts": 0,
+        "mask_rate": 0.05882352941176453,
+        "legal_count": 1.0,
+        "b_default": 35.0,
+        "b_lookup": 35.0,
+        "records_default": 35.0,
+        "lookup_silent": 0.0,
+        "n_default_written": 32.0,
+        "gold_label_share": 0.0,
+        "audit_complete_pass": 0,
+        "audit_failures_by_type": {
+          "margin": 210
+        },
+        "audit_mean_first_failure_t": 1.0,
+        "uncertified_slots": 0
+      },
+      "probe/trace/tau-1/mall": {
+        "n": 520,
+        "errors": 0,
+        "accuracy": 0.18461538461538463,
+        "halts": 0,
+        "mask_rate": 0.11990950226244568,
+        "legal_count": 1.0,
+        "b_default": 23.53846153846154,
+        "b_lookup": 23.53846153846154,
+        "records_default": 23.53846153846154,
+        "lookup_silent": 0.0,
+        "n_default_written": 20.53846153846154,
+        "gold_label_share": 0.0,
+        "audit_complete_pass": 0,
+        "audit_failures_by_type": {
+          "margin": 520
+        },
+        "audit_mean_first_failure_t": 1.0,
+        "uncertified_slots": 0
+      },
+      "gate/blank/tau0/m4": {
+        "n": 50,
+        "errors": 0,
+        "accuracy": 0.48,
+        "halts": 4,
+        "mask_rate": 0.0,
+        "legal_count": 0.0,
+        "b_default": 7.0,
+        "b_lookup": 7.0,
+        "records_default": 6.92,
+        "lookup_silent": 0.0,
+        "n_default_written": 4.0,
+        "gold_label_share": 0.0,
+        "audit_complete_pass": 0,
+        "audit_failures_by_type": {
+          "statistic": 50
+        },
+        "audit_mean_first_failure_t": 1.0,
+        "uncertified_slots": 0
+      },
+      "gate/blank/tau0/m8": {
+        "n": 50,
+        "errors": 0,
+        "accuracy": 0.12,
+        "halts": 7,
+        "mask_rate": 0.0,
+        "legal_count": 0.0,
+        "b_default": 11.0,
+        "b_lookup": 11.0,
+        "records_default": 10.86,
+        "lookup_silent": 0.0,
+        "n_default_written": 8.0,
+        "gold_label_share": 0.0,
+        "audit_complete_pass": 0,
+        "audit_failures_by_type": {
+          "statistic": 50
+        },
+        "audit_mean_first_failure_t": 1.0,
+        "uncertified_slots": 0
+      },
+      "gate/blank/tau0/m16": {
+        "n": 210,
+        "errors": 0,
+        "accuracy": 0.20952380952380953,
+        "halts": 13,
+        "mask_rate": 0.0,
+        "legal_count": 0.0,
+        "b_default": 18.876190476190477,
+        "b_lookup": 18.876190476190477,
+        "records_default": 18.814285714285713,
+        "lookup_silent": 0.0,
+        "n_default_written": 15.938095238095238,
+        "gold_label_share": 0.0,
+        "audit_complete_pass": 0,
+        "audit_failures_by_type": {
+          "statistic": 210
+        },
+        "audit_mean_first_failure_t": 1.0,
+        "uncertified_slots": 0
+      },
+      "gate/blank/tau0/m32": {
+        "n": 210,
+        "errors": 0,
+        "accuracy": 0.0,
+        "halts": 210,
+        "mask_rate": 0.0,
+        "legal_count": 0.0,
+        "b_default": 32.476190476190474,
+        "b_lookup": 32.476190476190474,
+        "records_default": 31.476190476190474,
+        "lookup_silent": 0.0,
+        "n_default_written": 30.476190476190474,
+        "gold_label_share": 0.0,
+        "audit_complete_pass": 0,
+        "audit_failures_by_type": {
+          "statistic": 210
+        },
+        "audit_mean_first_failure_t": 1.0,
+        "uncertified_slots": 0
+      },
+      "gate/blank/tau0/mall": {
+        "n": 520,
+        "errors": 0,
+        "accuracy": 0.1423076923076923,
+        "halts": 234,
+        "mask_rate": 0.0,
+        "legal_count": 0.0,
+        "b_default": 22.46923076923077,
+        "b_lookup": 22.46923076923077,
+        "records_default": 22.01923076923077,
+        "lookup_silent": 0.0,
+        "n_default_written": 19.898076923076925,
+        "gold_label_share": 0.0,
+        "audit_complete_pass": 0,
+        "audit_failures_by_type": {
+          "statistic": 520
+        },
+        "audit_mean_first_failure_t": 1.0,
+        "uncertified_slots": 0
+      },
+      "gate/blank/tau1/m4": {
+        "n": 50,
+        "errors": 0,
+        "accuracy": 0.48,
+        "halts": 4,
+        "mask_rate": 0.666666666666667,
+        "legal_count": 4.0,
+        "b_default": 3.0,
+        "b_lookup": 7.0,
+        "records_default": 2.92,
+        "lookup_silent": 0.0,
+        "n_default_written": 4.0,
+        "gold_label_share": 0.0,
+        "audit_complete_pass": 0,
+        "audit_failures_by_type": {
+          "statistic": 50
+        },
+        "audit_mean_first_failure_t": 1.0,
+        "uncertified_slots": 0
+      },
+      "gate/blank/tau1/m8": {
+        "n": 50,
+        "errors": 0,
+        "accuracy": 0.12,
+        "halts": 7,
+        "mask_rate": 0.6999999999999998,
+        "legal_count": 7.0,
+        "b_default": 4.0,
+        "b_lookup": 11.0,
+        "records_default": 3.86,
+        "lookup_silent": 0.0,
+        "n_default_written": 8.0,
+        "gold_label_share": 0.0,
+        "audit_complete_pass": 0,
+        "audit_failures_by_type": {
+          "statistic": 50
+        },
+        "audit_mean_first_failure_t": 1.0,
+        "uncertified_slots": 0
+      },
+      "gate/blank/tau1/m16": {
+        "n": 210,
+        "errors": 0,
+        "accuracy": 0.20952380952380953,
+        "halts": 13,
+        "mask_rate": 0.8135912698412695,
+        "legal_count": 14.533333333333333,
+        "b_default": 4.3428571428571425,
+        "b_lookup": 18.876190476190477,
+        "records_default": 4.280952380952381,
+        "lookup_silent": 0.0,
+        "n_default_written": 15.938095238095238,
+        "gold_label_share": 0.0,
+        "audit_complete_pass": 0,
+        "audit_failures_by_type": {
+          "statistic": 210
+        },
+        "audit_mean_first_failure_t": 1.0,
+        "uncertified_slots": 0
+      },
+      "gate/blank/tau1/m32": {
+        "n": 210,
+        "errors": 0,
+        "accuracy": 0.0,
+        "halts": 210,
+        "mask_rate": 0.1341835968122451,
+        "legal_count": 4.195238095238095,
+        "b_default": 28.28095238095238,
+        "b_lookup": 32.476190476190474,
+        "records_default": 27.28095238095238,
+        "lookup_silent": 0.0,
+        "n_default_written": 30.476190476190474,
+        "gold_label_share": 0.0,
+        "audit_complete_pass": 0,
+        "audit_failures_by_type": {
+          "statistic": 210
+        },
+        "audit_mean_first_failure_t": 1.0,
+        "uncertified_slots": 0
+      },
+      "gate/blank/tau1/mall": {
+        "n": 520,
+        "errors": 0,
+        "accuracy": 0.1423076923076923,
+        "halts": 234,
+        "mask_rate": 0.5141654910203306,
+        "legal_count": 8.621153846153845,
+        "b_default": 13.848076923076922,
+        "b_lookup": 22.46923076923077,
+        "records_default": 13.398076923076923,
+        "lookup_silent": 0.0,
+        "n_default_written": 19.898076923076925,
+        "gold_label_share": 0.0,
+        "audit_complete_pass": 0,
+        "audit_failures_by_type": {
+          "statistic": 520
+        },
+        "audit_mean_first_failure_t": 1.0,
+        "uncertified_slots": 0
+      },
+      "gate/blank/tau2/m4": {
+        "n": 50,
+        "errors": 0,
+        "accuracy": 0.48,
+        "halts": 1,
+        "mask_rate": 0.9966666666666666,
+        "legal_count": 4.98,
+        "b_default": 3.0,
+        "b_lookup": 7.0,
+        "records_default": 2.98,
+        "lookup_silent": 0.0,
+        "n_default_written": 4.0,
+        "gold_label_share": 0.0,
+        "audit_complete_pass": 50,
+        "audit_failures_by_type": {},
+        "audit_mean_first_failure_t": null,
+        "uncertified_slots": 0
+      },
+      "gate/blank/tau2/m8": {
+        "n": 50,
+        "errors": 0,
+        "accuracy": 0.12,
+        "halts": 4,
+        "mask_rate": 0.9919999999999999,
+        "legal_count": 8.92,
+        "b_default": 3.0,
+        "b_lookup": 11.0,
+        "records_default": 2.92,
+        "lookup_silent": 0.0,
+        "n_default_written": 8.0,
+        "gold_label_share": 0.0,
+        "audit_complete_pass": 50,
+        "audit_failures_by_type": {},
+        "audit_mean_first_failure_t": null,
+        "uncertified_slots": 0
+      },
+      "gate/blank/tau2/m16": {
+        "n": 210,
+        "errors": 0,
+        "accuracy": 0.21428571428571427,
+        "halts": 2,
+        "mask_rate": 0.9994047619047619,
+        "legal_count": 16.98095238095238,
+        "b_default": 2.9904761904761905,
+        "b_lookup": 18.98095238095238,
+        "records_default": 2.980952380952381,
+        "lookup_silent": 0.0,
+        "n_default_written": 15.99047619047619,
+        "gold_label_share": 0.0,
+        "audit_complete_pass": 208,
+        "audit_failures_by_type": {
+          "statistic": 2
+        },
+        "audit_mean_first_failure_t": 16.0,
+        "uncertified_slots": 0
+      },
+      "gate/blank/tau2/m32": {
+        "n": 210,
+        "errors": 0,
+        "accuracy": 0.17142857142857143,
+        "halts": 0,
+        "mask_rate": 1.0,
+        "legal_count": 33.0,
+        "b_default": 3.0,
+        "b_lookup": 35.0,
+        "records_default": 3.0,
+        "lookup_silent": 0.0,
+        "n_default_written": 32.0,
+        "gold_label_share": 0.0,
+        "audit_complete_pass": 210,
+        "audit_failures_by_type": {},
+        "audit_mean_first_failure_t": null,
+        "uncertified_slots": 0
+      },
+      "gate/blank/tau2/mall": {
+        "n": 520,
+        "errors": 0,
+        "accuracy": 0.21346153846153845,
+        "halts": 7,
+        "mask_rate": 0.9986698717948719,
+        "legal_count": 21.521153846153847,
+        "b_default": 2.996153846153846,
+        "b_lookup": 23.53076923076923,
+        "records_default": 2.9826923076923078,
+        "lookup_silent": 0.0,
+        "n_default_written": 20.534615384615385,
+        "gold_label_share": 0.0,
+        "audit_complete_pass": 518,
+        "audit_failures_by_type": {
+          "statistic": 2
+        },
+        "audit_mean_first_failure_t": 16.0,
+        "uncertified_slots": 0
+      },
+      "gate/blank/tau3/m4": {
+        "n": 50,
+        "errors": 0,
+        "accuracy": 0.48,
+        "halts": 0,
+        "mask_rate": 1.0,
+        "legal_count": 5.0,
+        "b_default": 3.0,
+        "b_lookup": 7.0,
+        "records_default": 3.0,
+        "lookup_silent": 0.0,
+        "n_default_written": 4.0,
+        "gold_label_share": 0.0,
+        "audit_complete_pass": 50,
+        "audit_failures_by_type": {},
+        "audit_mean_first_failure_t": null,
+        "uncertified_slots": 0
+      },
+      "gate/blank/tau3/m8": {
+        "n": 50,
+        "errors": 0,
+        "accuracy": 0.12,
+        "halts": 0,
+        "mask_rate": 1.0,
+        "legal_count": 9.0,
+        "b_default": 3.0,
+        "b_lookup": 11.0,
+        "records_default": 3.0,
+        "lookup_silent": 0.0,
+        "n_default_written": 8.0,
+        "gold_label_share": 0.0,
+        "audit_complete_pass": 50,
+        "audit_failures_by_type": {},
+        "audit_mean_first_failure_t": null,
+        "uncertified_slots": 0
+      },
+      "gate/blank/tau3/m16": {
+        "n": 210,
+        "errors": 0,
+        "accuracy": 0.21428571428571427,
+        "halts": 0,
+        "mask_rate": 1.0,
+        "legal_count": 17.0,
+        "b_default": 3.0,
+        "b_lookup": 19.0,
+        "records_default": 3.0,
+        "lookup_silent": 0.0,
+        "n_default_written": 16.0,
+        "gold_label_share": 0.0,
+        "audit_complete_pass": 210,
+        "audit_failures_by_type": {},
+        "audit_mean_first_failure_t": null,
+        "uncertified_slots": 0
+      },
+      "gate/blank/tau3/m32": {
+        "n": 210,
+        "errors": 0,
+        "accuracy": 0.17142857142857143,
+        "halts": 0,
+        "mask_rate": 1.0,
+        "legal_count": 33.0,
+        "b_default": 3.0,
+        "b_lookup": 35.0,
+        "records_default": 3.0,
+        "lookup_silent": 0.0,
+        "n_default_written": 32.0,
+        "gold_label_share": 0.0,
+        "audit_complete_pass": 210,
+        "audit_failures_by_type": {},
+        "audit_mean_first_failure_t": null,
+        "uncertified_slots": 0
+      },
+      "gate/blank/tau3/mall": {
+        "n": 520,
+        "errors": 0,
+        "accuracy": 0.21346153846153845,
+        "halts": 0,
+        "mask_rate": 1.0,
+        "legal_count": 21.53846153846154,
+        "b_default": 3.0,
+        "b_lookup": 23.53846153846154,
+        "records_default": 3.0,
+        "lookup_silent": 0.0,
+        "n_default_written": 20.53846153846154,
+        "gold_label_share": 0.0,
+        "audit_complete_pass": 520,
+        "audit_failures_by_type": {},
+        "audit_mean_first_failure_t": null,
+        "uncertified_slots": 0
+      },
+      "probe/blank/tau-1/m4": {
+        "n": 50,
+        "errors": 0,
+        "accuracy": 0.48,
+        "halts": 0,
+        "mask_rate": 0.3333333333333335,
+        "legal_count": 1.0,
+        "b_default": 7.0,
+        "b_lookup": 7.0,
+        "records_default": 7.0,
+        "lookup_silent": 0.0,
+        "n_default_written": 4.0,
+        "gold_label_share": 0.0,
+        "audit_complete_pass": 50,
+        "audit_failures_by_type": {},
+        "audit_mean_first_failure_t": null,
+        "uncertified_slots": 0
+      },
+      "probe/blank/tau-1/m8": {
+        "n": 50,
+        "errors": 0,
+        "accuracy": 0.12,
+        "halts": 0,
+        "mask_rate": 0.19999999999999993,
+        "legal_count": 1.0,
+        "b_default": 11.0,
+        "b_lookup": 11.0,
+        "records_default": 11.0,
+        "lookup_silent": 0.0,
+        "n_default_written": 8.0,
+        "gold_label_share": 0.0,
+        "audit_complete_pass": 50,
+        "audit_failures_by_type": {},
+        "audit_mean_first_failure_t": null,
+        "uncertified_slots": 0
+      },
+      "probe/blank/tau-1/m16": {
+        "n": 210,
+        "errors": 0,
+        "accuracy": 0.21428571428571427,
+        "halts": 0,
+        "mask_rate": 0.1111111111111108,
+        "legal_count": 1.0,
+        "b_default": 19.0,
+        "b_lookup": 19.0,
+        "records_default": 19.0,
+        "lookup_silent": 0.0,
+        "n_default_written": 16.0,
+        "gold_label_share": 0.0,
+        "audit_complete_pass": 210,
+        "audit_failures_by_type": {},
+        "audit_mean_first_failure_t": null,
+        "uncertified_slots": 0
+      },
+      "probe/blank/tau-1/m32": {
+        "n": 210,
+        "errors": 0,
+        "accuracy": 0.17142857142857143,
+        "halts": 0,
+        "mask_rate": 0.05882352941176453,
+        "legal_count": 1.0,
+        "b_default": 35.0,
+        "b_lookup": 35.0,
+        "records_default": 35.0,
+        "lookup_silent": 0.0,
+        "n_default_written": 32.0,
+        "gold_label_share": 0.0,
+        "audit_complete_pass": 210,
+        "audit_failures_by_type": {},
+        "audit_mean_first_failure_t": null,
+        "uncertified_slots": 0
+      },
+      "probe/blank/tau-1/mall": {
+        "n": 520,
+        "errors": 0,
+        "accuracy": 0.21346153846153845,
+        "halts": 0,
+        "mask_rate": 0.11990950226244568,
+        "legal_count": 1.0,
+        "b_default": 23.53846153846154,
+        "b_lookup": 23.53846153846154,
+        "records_default": 23.53846153846154,
+        "lookup_silent": 0.0,
+        "n_default_written": 20.53846153846154,
+        "gold_label_share": 0.0,
+        "audit_complete_pass": 520,
+        "audit_failures_by_type": {},
+        "audit_mean_first_failure_t": null,
+        "uncertified_slots": 0
+      }
+    },
+    "descriptive_gate_vs_probe": [
+      {
+        "pair": "trace: gate tau = 12 - forced-default probe (m 16, 32)",
+        "n": 420,
+        "acc_x": 0.20476190476190476,
+        "acc_y": 0.17857142857142858,
+        "diff": 0.02619047619047619,
+        "ci95": [
+          -0.02325614252065586,
+          0.07557647739900472
+        ],
+        "discordant": [
+          61,
+          50
+        ],
+        "p_exact": 0.34258058257189816
+      },
+      {
+        "pair": "blank: gate tau = 12 - forced-default probe (m 16, 32)",
+        "n": 420,
+        "acc_x": 0.19285714285714287,
+        "acc_y": 0.19285714285714287,
+        "diff": 0.0,
+        "ci95": [
+          -0.007251005443519587,
+          0.007251005443519587
+        ],
+        "discordant": [
+          0,
+          0
+        ],
+        "p_exact": 1.0
+      }
+    ],
+    "joint_trace_tau12_correct_by_lookup_cert": {
+      "ok_and_cert": 82,
+      "ok_not_cert": 4,
+      "wrong_cert": 321,
+      "wrong_not_cert": 13
+    },
+    "errors": 0
+  },
+  "pair_checks": {
+    "all_consistent": true,
+    "n_pairs": 3,
+    "pairs": [
+      {
+        "pair": "TRACE - BLANK at tau = 12 (m 16, 32)",
+        "n10": 68,
+        "n01": 63,
+        "n": 420,
+        "acc_x": 0.20476190476190476,
+        "acc_y": 0.19285714285714287,
+        "consistent": true
+      },
+      {
+        "pair": "trace: gate tau = 12 - forced-default probe (m 16, 32)",
+        "n10": 61,
+        "n01": 50,
+        "n": 420,
+        "acc_x": 0.20476190476190476,
+        "acc_y": 0.17857142857142858,
+        "consistent": true
+      },
+      {
+        "pair": "blank: gate tau = 12 - forced-default probe (m 16, 32)",
+        "n10": 0,
+        "n01": 0,
+        "n": 420,
+        "acc_x": 0.19285714285714287,
+        "acc_y": 0.19285714285714287,
+        "consistent": true
+      }
+    ]
+  }
+}

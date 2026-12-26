@@ -1,0 +1,280 @@
+{
+  "job": "F",
+  "sources": [
+    "J-0490"
+  ],
+  "result": {
+    "model": [
+      "Qwen/Qwen2.5-7B-Instruct",
+      "a09a35458c702b33eeacc393d103063234e8bc28"
+    ],
+    "primary": {
+      "pair": "slots - filler (m 16, 32)",
+      "n": 100,
+      "acc_x": 0.2,
+      "acc_y": 0.21,
+      "diff": -0.01,
+      "ci95": [
+        -0.12882728182406333,
+        0.10916790416945633
+      ],
+      "discordant": [
+        18,
+        19
+      ],
+      "p_exact": 1.0,
+      "p": 1.0,
+      "supported_x_gt_y": false
+    },
+    "secondary_holm2": [
+      {
+        "pair": "free - filler (m 16, 32)",
+        "n": 100,
+        "acc_x": 0.2,
+        "acc_y": 0.21,
+        "diff": -0.01,
+        "ci95": [
+          -0.0900457617667032,
+          0.06984930621109767
+        ],
+        "discordant": [
+          7,
+          8
+        ],
+        "p_exact": 1.0,
+        "p_holm": 1.0,
+        "supported_x_gt_y": false
+      },
+      {
+        "pair": "slots - filler (m 4, 8)",
+        "n": 100,
+        "acc_x": 0.2,
+        "acc_y": 0.16,
+        "diff": 0.04,
+        "ci95": [
+          -0.06630377930861556,
+          0.14565308631720136
+        ],
+        "discordant": [
+          16,
+          12
+        ],
+        "p_exact": 0.5715881884098053,
+        "p_holm": 1.0,
+        "supported_x_gt_y": false
+      }
+    ],
+    "by_m": {
+      "4": {
+        "n": 50,
+        "majority_rate": 0.3,
+        "free": {
+          "accuracy": 0.24,
+          "errors": 0,
+          "mean_b": 11.78
+        },
+        "slots": {
+          "accuracy": 0.18,
+          "errors": 0,
+          "mean_b": 6.0
+        },
+        "filler": {
+          "accuracy": 0.18,
+          "errors": 0,
+          "mean_b": 2.0
+        },
+        "answer": {
+          "accuracy": 0.18,
+          "errors": 0,
+          "mean_b": 2.0
+        },
+        "slots_state_agreement": 0.285
+      },
+      "8": {
+        "n": 50,
+        "majority_rate": 0.28,
+        "free": {
+          "accuracy": 0.26,
+          "errors": 0,
+          "mean_b": 18.94
+        },
+        "slots": {
+          "accuracy": 0.22,
+          "errors": 0,
+          "mean_b": 10.0
+        },
+        "filler": {
+          "accuracy": 0.14,
+          "errors": 0,
+          "mean_b": 2.0
+        },
+        "answer": {
+          "accuracy": 0.14,
+          "errors": 0,
+          "mean_b": 2.0
+        },
+        "slots_state_agreement": 0.29
+      },
+      "16": {
+        "n": 50,
+        "majority_rate": 0.24,
+        "free": {
+          "accuracy": 0.18,
+          "errors": 0,
+          "mean_b": 19.32
+        },
+        "slots": {
+          "accuracy": 0.18,
+          "errors": 0,
+          "mean_b": 18.0
+        },
+        "filler": {
+          "accuracy": 0.24,
+          "errors": 0,
+          "mean_b": 2.0
+        },
+        "answer": {
+          "accuracy": 0.24,
+          "errors": 0,
+          "mean_b": 2.0
+        },
+        "slots_state_agreement": 0.24875
+      },
+      "32": {
+        "n": 50,
+        "majority_rate": 0.28,
+        "free": {
+          "accuracy": 0.22,
+          "errors": 0,
+          "mean_b": 58.14
+        },
+        "slots": {
+          "accuracy": 0.22,
+          "errors": 0,
+          "mean_b": 34.0
+        },
+        "filler": {
+          "accuracy": 0.18,
+          "errors": 0,
+          "mean_b": 2.0
+        },
+        "answer": {
+          "accuracy": 0.2,
+          "errors": 0,
+          "mean_b": 2.0
+        },
+        "slots_state_agreement": 0.208125
+      }
+    },
+    "descriptive": [
+      {
+        "pair": "filler - answer (m16_32)",
+        "n": 100,
+        "acc_x": 0.21,
+        "acc_y": 0.22,
+        "diff": -0.01,
+        "ci95": [
+          -0.04506181370509942,
+          0.023645093978235894
+        ],
+        "discordant": [
+          0,
+          1
+        ],
+        "p_exact": 1.0
+      },
+      {
+        "pair": "filler - answer (m4_8)",
+        "n": 100,
+        "acc_x": 0.16,
+        "acc_y": 0.16,
+        "diff": 0.0,
+        "ci95": [
+          -0.04174455804163815,
+          0.04174455804163815
+        ],
+        "discordant": [
+          1,
+          1
+        ],
+        "p_exact": 1.0
+      },
+      {
+        "pair": "filler - answer (all)",
+        "n": 200,
+        "acc_x": 0.185,
+        "acc_y": 0.19,
+        "diff": -0.005,
+        "ci95": [
+          -0.027949906691712736,
+          0.01744112874928646
+        ],
+        "discordant": [
+          1,
+          2
+        ],
+        "p_exact": 1.0
+      }
+    ]
+  },
+  "pair_checks": {
+    "all_consistent": true,
+    "n_pairs": 6,
+    "pairs": [
+      {
+        "pair": "slots - filler (m 16, 32)",
+        "n10": 18,
+        "n01": 19,
+        "n": 100,
+        "acc_x": 0.2,
+        "acc_y": 0.21,
+        "consistent": true
+      },
+      {
+        "pair": "free - filler (m 16, 32)",
+        "n10": 7,
+        "n01": 8,
+        "n": 100,
+        "acc_x": 0.2,
+        "acc_y": 0.21,
+        "consistent": true
+      },
+      {
+        "pair": "slots - filler (m 4, 8)",
+        "n10": 16,
+        "n01": 12,
+        "n": 100,
+        "acc_x": 0.2,
+        "acc_y": 0.16,
+        "consistent": true
+      },
+      {
+        "pair": "filler - answer (m16_32)",
+        "n10": 0,
+        "n01": 1,
+        "n": 100,
+        "acc_x": 0.21,
+        "acc_y": 0.22,
+        "consistent": true
+      },
+      {
+        "pair": "filler - answer (m4_8)",
+        "n10": 1,
+        "n01": 1,
+        "n": 100,
+        "acc_x": 0.16,
+        "acc_y": 0.16,
+        "consistent": true
+      },
+      {
+        "pair": "filler - answer (all)",
+        "n10": 1,
+        "n01": 2,
+        "n": 200,
+        "acc_x": 0.185,
+        "acc_y": 0.19,
+        "consistent": true
+      }
+    ]
+  }
+}

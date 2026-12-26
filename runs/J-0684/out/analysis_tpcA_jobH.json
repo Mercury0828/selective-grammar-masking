@@ -1,0 +1,155 @@
+{
+  "job": "H",
+  "sources": [
+    "J-0486",
+    "J-0611"
+  ],
+  "result": {
+    "model": [
+      "Qwen/Qwen2.5-7B-Instruct",
+      "a09a35458c702b33eeacc393d103063234e8bc28"
+    ],
+    "data": "frozen 150 training problems",
+    "configs": {
+      "Q0": {
+        "n": 150,
+        "errors": 0,
+        "accuracy": 0.006666666666666667,
+        "mean_b": 169.75333333333333,
+        "mean_tokens": 168.75333333333333
+      },
+      "Q128": {
+        "n": 150,
+        "errors": 0,
+        "accuracy": 0.12,
+        "mean_b": 142.30666666666667,
+        "mean_tokens": 161.36
+      }
+    },
+    "q_set": {
+      "q_ids_sha256": "b38d518711c26ec8e3321514f9a127216dc680ed5bc381c3e4c5c0f8fcc7c02f"
+    },
+    "a10_means": {
+      "Q0": {
+        "b": 169.75333333333333,
+        "tokens": 168.75333333333333,
+        "masked_fraction": 1.0,
+        "unmasked_count": 0.0,
+        "multi_legal_steps": 168.75333333333333,
+        "sum_log_legal": 1126.2950226666628,
+        "sum_entropy": 67.3304373333333,
+        "sum_removed_mass": 28.67825933333334,
+        "changed_argmax": 25.186666666666667,
+        "free_count": 0.0
+      },
+      "Q128": {
+        "b": 142.30666666666667,
+        "tokens": 161.36,
+        "masked_fraction": 0.2186846492542001,
+        "unmasked_count": 125.14666666666666,
+        "multi_legal_steps": 161.36,
+        "sum_log_legal": 1707.9857619999952,
+        "sum_entropy": 51.18129533333333,
+        "sum_removed_mass": 12.389846666666669,
+        "changed_argmax": 9.646666666666667,
+        "free_count": 125.14666666666666
+      }
+    },
+    "references": {
+      "S128": {
+        "n": 150,
+        "errors": 0,
+        "accuracy": 0.12,
+        "mean_b": 134.12,
+        "mean_tokens": 161.49333333333334
+      },
+      "R128": {
+        "n": 150,
+        "errors": 0,
+        "accuracy": 0.20666666666666667,
+        "mean_b": 161.71333333333334,
+        "mean_tokens": 160.71333333333334
+      }
+    },
+    "realization": {
+      "Q0": {
+        "silent_steps": 0,
+        "charged_masked_steps": 24000,
+        "silent_share": 0.0
+      },
+      "Q128": {
+        "silent_steps": 3008,
+        "charged_masked_steps": 1248,
+        "silent_share": 0.706766917293233
+      },
+      "threshold": 0.9,
+      "realized": false
+    },
+    "primary_tost": {
+      "pair": "Q128 - S128",
+      "ci90": [
+        -0.017303992664301673,
+        0.017303992664301663
+      ],
+      "equivalent_within_0.10": true,
+      "paired95": {
+        "pair": "Q128 - S128",
+        "n": 150,
+        "acc_x": 0.12,
+        "acc_y": 0.12,
+        "diff": 0.0,
+        "ci95": [
+          -0.02294797329139854,
+          0.02294797329139852
+        ],
+        "discordant": [
+          0,
+          0
+        ],
+        "p_exact": 1.0
+      }
+    },
+    "secondary": {
+      "pair": "R128 - Q128",
+      "n": 150,
+      "acc_x": 0.20666666666666667,
+      "acc_y": 0.12,
+      "diff": 0.08666666666666667,
+      "ci95": [
+        0.036621446690848575,
+        0.1414527972442163
+      ],
+      "discordant": [
+        14,
+        1
+      ],
+      "p_exact": 0.0009765625,
+      "p": 0.0009765625,
+      "supported_x_gt_y": true
+    }
+  },
+  "pair_checks": {
+    "all_consistent": true,
+    "n_pairs": 2,
+    "pairs": [
+      {
+        "pair": "Q128 - S128",
+        "n10": 0,
+        "n01": 0,
+        "n": 150,
+        "acc_x": 0.12,
+        "acc_y": 0.12,
+        "consistent": true
+      },
+      {
+        "pair": "R128 - Q128",
+        "n10": 14,
+        "n01": 1,
+        "n": 150,
+        "acc_x": 0.20666666666666667,
+        "acc_y": 0.12,
+        "consistent": true
+      }
+    ]
+  }
+}

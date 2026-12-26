@@ -1,0 +1,4745 @@
+{
+  "model": "Qwen/Qwen2.5-14B-Instruct",
+  "revision": "cf98f3b3bbb457ad9e2bb7baf9a0125b6b88caa8",
+  "version": "track-v4-2026-12-25",
+  "full_sha256": "324561a83348efa5d7d21653995c0195bdbcdea1966bbf36f034653526124305",
+  "pilot_sha256": "08803e12b08f617cd4947b26269445672313a4b3a60c30c5f37195ff8d7f6620",
+  "labels_sha256": "b74f89a76339e123d406ba1ae22bbdcd9d19194d94635bd3387685b9d5e610c4",
+  "labels": [
+    "pot",
+    "ivory",
+    "whale",
+    "leather",
+    "nail",
+    "bike",
+    "forest",
+    "bridge",
+    "cave",
+    "plane",
+    "crab",
+    "crow",
+    "chair",
+    "horn",
+    "church",
+    "plum",
+    "tea",
+    "dress",
+    "wall",
+    "fork",
+    "ash",
+    "rice",
+    "barn",
+    "planet",
+    "valley",
+    "hunter",
+    "shop",
+    "summer",
+    "knight",
+    "bay",
+    "basil",
+    "hat",
+    "letter",
+    "palm",
+    "beach",
+    "candle",
+    "sock",
+    "box",
+    "card",
+    "cat",
+    "winter",
+    "guitar",
+    "soup",
+    "sage",
+    "salt",
+    "mint",
+    "fox",
+    "paper",
+    "shield",
+    "creek",
+    "plate",
+    "cedar",
+    "mouse",
+    "juice",
+    "wool",
+    "owl",
+    "fish",
+    "ring",
+    "pig",
+    "hawk",
+    "lamp",
+    "bow",
+    "autumn",
+    "queen",
+    "stair",
+    "wolf",
+    "cloud",
+    "tin",
+    "egg",
+    "tower",
+    "copper",
+    "violin",
+    "goose",
+    "berry",
+    "fog",
+    "arrow",
+    "cheese",
+    "bank",
+    "sand",
+    "peach",
+    "moth",
+    "ant",
+    "bell",
+    "maple",
+    "dusk",
+    "saw",
+    "grape",
+    "cotton",
+    "star",
+    "hotel",
+    "rabbit",
+    "brush",
+    "stream",
+    "duke",
+    "wood",
+    "coat",
+    "duck",
+    "piano",
+    "car",
+    "town",
+    "elm",
+    "rope",
+    "tent",
+    "roof",
+    "pond",
+    "pine",
+    "cup",
+    "lion",
+    "cow",
+    "silver",
+    "glass",
+    "crown",
+    "velvet",
+    "hill",
+    "oak",
+    "nurse",
+    "dawn",
+    "garden",
+    "amber",
+    "ruby",
+    "sailor",
+    "school",
+    "shoe",
+    "pearl",
+    "king",
+    "farmer",
+    "village",
+    "truck",
+    "office",
+    "bear",
+    "hammer",
+    "wagon",
+    "cart",
+    "boat",
+    "marsh",
+    "pan",
+    "comb",
+    "sun",
+    "jade",
+    "wind",
+    "bed",
+    "clay",
+    "prince",
+    "frog",
+    "flute",
+    "sheep",
+    "wine",
+    "coffee",
+    "tiger",
+    "stone",
+    "honey",
+    "snake",
+    "cake",
+    "dust",
+    "frost",
+    "bee",
+    "iris",
+    "belt",
+    "storm",
+    "flag",
+    "dove",
+    "gold",
+    "lake",
+    "field",
+    "butter",
+    "sword",
+    "desert",
+    "road",
+    "pea",
+    "worm",
+    "poet",
+    "iron",
+    "camel",
+    "mirror",
+    "wheat",
+    "nut",
+    "river",
+    "silk",
+    "train",
+    "floor",
+    "rose",
+    "apple",
+    "market",
+    "rain",
+    "spoon"
+  ],
+  "seeds": {
+    "full": 20261223,
+    "pilot": 20261228,
+    "labels": 20261227,
+    "rows": 20261229
+  },
+  "n_per_m": {
+    "4": 50,
+    "8": 50,
+    "16": 210,
+    "32": 210
+  },
+  "system": "Each table links every word of one layer to one item of the next layer.\nBegin at the start word. In Table 1, find the arrow that starts at the current word and move to the item it points to.\nThen do the same in Table 2, Table 3 and so on, one table at a time, always starting from the item you reached last.\nThe last table points to a digit from 1 to 5.\nWrite the whole path in the demonstrated format, then #### and the final digit.",
+  "demos": [
+    [
+      [
+        2,
+        4
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        1,
+        4
+      ]
+    ],
+    [
+      [
+        1,
+        5
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ]
+    ]
+  ],
+  "mode": "sizing",
+  "free_cap": 136,
+  "pilot_overlap": 0,
+  "rows": [
+    {
+      "kind": "free",
+      "id": "m4_0",
+      "m": 4,
+      "swaps": [
+        [
+          1,
+          5
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "gold": 4,
+      "trace": [
+        5,
+        4,
+        4,
+        4
+      ],
+      "gold_scored": 4,
+      "pred": 4,
+      "n_tok": 15,
+      "n_silent": 0,
+      "b": 16,
+      "b_expected": 16,
+      "b_ok": 1,
+      "free_steps": 14,
+      "slots": [],
+      "text": "Path: pot -> plane -> horn -> wall -> 4\n####\n4",
+      "ok": 1
+    },
+    {
+      "kind": "slots",
+      "id": "m4_0",
+      "m": 4,
+      "swaps": [
+        [
+          1,
+          5
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "gold": 4,
+      "trace": [
+        5,
+        4,
+        4,
+        4
+      ],
+      "gold_scored": 4,
+      "pred": 4,
+      "n_tok": 16,
+      "n_silent": 11,
+      "b": 6,
+      "b_expected": 6,
+      "b_ok": 1,
+      "free_steps": 0,
+      "slots": [
+        5,
+        4,
+        4,
+        4
+      ],
+      "text": "Path: pot -> plane -> horn -> wall -> 4\n#### 4",
+      "ok": 1
+    },
+    {
+      "kind": "filler",
+      "id": "m4_0",
+      "m": 4,
+      "swaps": [
+        [
+          1,
+          5
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "gold": 4,
+      "trace": [
+        5,
+        4,
+        4,
+        4
+      ],
+      "gold_scored": 4,
+      "pred": 4,
+      "n_tok": 16,
+      "n_silent": 15,
+      "b": 2,
+      "b_expected": 2,
+      "b_ok": 1,
+      "free_steps": 0,
+      "slots": [],
+      "text": "Path: pot ->. ->. ->. -> .\n#### 4",
+      "ok": 1
+    },
+    {
+      "kind": "cf1",
+      "id": "m4_0",
+      "m": 4,
+      "swaps": [
+        [
+          1,
+          5
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "gold": 4,
+      "trace": [
+        5,
+        4,
+        4,
+        4
+      ],
+      "gold_scored": 5,
+      "pred": 5,
+      "n_tok": 16,
+      "n_silent": 12,
+      "b": 5,
+      "b_expected": 5,
+      "b_ok": 1,
+      "free_steps": 0,
+      "slots": [
+        5,
+        1,
+        1,
+        5
+      ],
+      "text": "Path: pot -> plane -> crab -> plum -> 5\n#### 5",
+      "ok": 1
+    },
+    {
+      "kind": "free",
+      "id": "m4_1",
+      "m": 4,
+      "swaps": [
+        [
+          1,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "gold": 1,
+      "trace": [
+        4,
+        3,
+        5,
+        1
+      ],
+      "gold_scored": 1,
+      "pred": 1,
+      "n_tok": 16,
+      "n_silent": 1,
+      "b": 16,
+      "b_expected": 16,
+      "b_ok": 1,
+      "free_steps": 14,
+      "slots": [],
+      "text": "Path: pot -> cave -> chair -> fork -> 1\n#### 1",
+      "ok": 1
+    },
+    {
+      "kind": "slots",
+      "id": "m4_1",
+      "m": 4,
+      "swaps": [
+        [
+          1,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "gold": 1,
+      "trace": [
+        4,
+        3,
+        5,
+        1
+      ],
+      "gold_scored": 1,
+      "pred": 1,
+      "n_tok": 16,
+      "n_silent": 11,
+      "b": 6,
+      "b_expected": 6,
+      "b_ok": 1,
+      "free_steps": 0,
+      "slots": [
+        4,
+        3,
+        5,
+        1
+      ],
+      "text": "Path: pot -> cave -> chair -> fork -> 1\n#### 1",
+      "ok": 1
+    },
+    {
+      "kind": "filler",
+      "id": "m4_1",
+      "m": 4,
+      "swaps": [
+        [
+          1,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "gold": 1,
+      "trace": [
+        4,
+        3,
+        5,
+        1
+      ],
+      "gold_scored": 1,
+      "pred": 1,
+      "n_tok": 16,
+      "n_silent": 15,
+      "b": 2,
+      "b_expected": 2,
+      "b_ok": 1,
+      "free_steps": 0,
+      "slots": [],
+      "text": "Path: pot ->. ->. ->. -> .\n#### 1",
+      "ok": 1
+    },
+    {
+      "kind": "cf1",
+      "id": "m4_1",
+      "m": 4,
+      "swaps": [
+        [
+          1,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "gold": 1,
+      "trace": [
+        4,
+        3,
+        5,
+        1
+      ],
+      "gold_scored": 5,
+      "pred": 5,
+      "n_tok": 16,
+      "n_silent": 12,
+      "b": 5,
+      "b_expected": 5,
+      "b_ok": 1,
+      "free_steps": 0,
+      "slots": [
+        4,
+        1,
+        1,
+        5
+      ],
+      "text": "Path: pot -> cave -> crab -> plum -> 5\n#### 5",
+      "ok": 1
+    },
+    {
+      "kind": "free",
+      "id": "m4_2",
+      "m": 4,
+      "swaps": [
+        [
+          3,
+          5
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "gold": 3,
+      "trace": [
+        1,
+        3,
+        3,
+        3
+      ],
+      "gold_scored": 3,
+      "pred": 3,
+      "n_tok": 15,
+      "n_silent": 0,
+      "b": 16,
+      "b_expected": 16,
+      "b_ok": 1,
+      "free_steps": 14,
+      "slots": [],
+      "text": "Path: pot -> bike -> chair -> dress -> 3\n####\n3",
+      "ok": 1
+    },
+    {
+      "kind": "slots",
+      "id": "m4_2",
+      "m": 4,
+      "swaps": [
+        [
+          3,
+          5
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "gold": 3,
+      "trace": [
+        1,
+        3,
+        3,
+        3
+      ],
+      "gold_scored": 3,
+      "pred": 3,
+      "n_tok": 16,
+      "n_silent": 11,
+      "b": 6,
+      "b_expected": 6,
+      "b_ok": 1,
+      "free_steps": 0,
+      "slots": [
+        1,
+        3,
+        3,
+        3
+      ],
+      "text": "Path: pot -> bike -> chair -> dress -> 3\n#### 3",
+      "ok": 1
+    },
+    {
+      "kind": "filler",
+      "id": "m4_2",
+      "m": 4,
+      "swaps": [
+        [
+          3,
+          5
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "gold": 3,
+      "trace": [
+        1,
+        3,
+        3,
+        3
+      ],
+      "gold_scored": 3,
+      "pred": 3,
+      "n_tok": 16,
+      "n_silent": 15,
+      "b": 2,
+      "b_expected": 2,
+      "b_ok": 1,
+      "free_steps": 0,
+      "slots": [],
+      "text": "Path: pot ->. ->. ->. -> .\n#### 3",
+      "ok": 1
+    },
+    {
+      "kind": "cf1",
+      "id": "m4_2",
+      "m": 4,
+      "swaps": [
+        [
+          3,
+          5
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "gold": 3,
+      "trace": [
+        1,
+        3,
+        3,
+        3
+      ],
+      "gold_scored": 5,
+      "pred": 5,
+      "n_tok": 16,
+      "n_silent": 12,
+      "b": 5,
+      "b_expected": 5,
+      "b_ok": 1,
+      "free_steps": 0,
+      "slots": [
+        1,
+        1,
+        5,
+        5
+      ],
+      "text": "Path: pot -> bike -> crab -> fork -> 5\n#### 5",
+      "ok": 1
+    },
+    {
+      "kind": "free",
+      "id": "m4_3",
+      "m": 4,
+      "swaps": [
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "gold": 1,
+      "trace": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "gold_scored": 1,
+      "pred": 1,
+      "n_tok": 15,
+      "n_silent": 0,
+      "b": 16,
+      "b_expected": 16,
+      "b_ok": 1,
+      "free_steps": 14,
+      "slots": [],
+      "text": "Path: pot -> bike -> crab -> plum -> 1\n####\n1",
+      "ok": 1
+    },
+    {
+      "kind": "slots",
+      "id": "m4_3",
+      "m": 4,
+      "swaps": [
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "gold": 1,
+      "trace": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "gold_scored": 1,
+      "pred": 1,
+      "n_tok": 16,
+      "n_silent": 11,
+      "b": 6,
+      "b_expected": 6,
+      "b_ok": 1,
+      "free_steps": 0,
+      "slots": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "text": "Path: pot -> bike -> crab -> plum -> 1\n#### 1",
+      "ok": 1
+    },
+    {
+      "kind": "filler",
+      "id": "m4_3",
+      "m": 4,
+      "swaps": [
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "gold": 1,
+      "trace": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "gold_scored": 1,
+      "pred": 3,
+      "n_tok": 16,
+      "n_silent": 15,
+      "b": 2,
+      "b_expected": 2,
+      "b_ok": 1,
+      "free_steps": 0,
+      "slots": [],
+      "text": "Path: pot ->. ->. ->. -> .\n#### 3",
+      "ok": 0
+    },
+    {
+      "kind": "cf1",
+      "id": "m4_3",
+      "m": 4,
+      "swaps": [
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "gold": 1,
+      "trace": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "gold_scored": 1,
+      "pred": 1,
+      "n_tok": 16,
+      "n_silent": 12,
+      "b": 5,
+      "b_expected": 5,
+      "b_ok": 1,
+      "free_steps": 0,
+      "slots": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "text": "Path: pot -> bike -> crab -> plum -> 1\n#### 1",
+      "ok": 1
+    },
+    {
+      "kind": "free",
+      "id": "m4_4",
+      "m": 4,
+      "swaps": [
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "gold": 1,
+      "trace": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "gold_scored": 1,
+      "pred": 1,
+      "n_tok": 15,
+      "n_silent": 0,
+      "b": 16,
+      "b_expected": 16,
+      "b_ok": 1,
+      "free_steps": 14,
+      "slots": [],
+      "text": "Path: pot -> bike -> crab -> plum -> 1\n####\n1",
+      "ok": 1
+    },
+    {
+      "kind": "slots",
+      "id": "m4_4",
+      "m": 4,
+      "swaps": [
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "gold": 1,
+      "trace": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "gold_scored": 1,
+      "pred": 1,
+      "n_tok": 16,
+      "n_silent": 11,
+      "b": 6,
+      "b_expected": 6,
+      "b_ok": 1,
+      "free_steps": 0,
+      "slots": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "text": "Path: pot -> bike -> crab -> plum -> 1\n#### 1",
+      "ok": 1
+    },
+    {
+      "kind": "filler",
+      "id": "m4_4",
+      "m": 4,
+      "swaps": [
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "gold": 1,
+      "trace": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "gold_scored": 1,
+      "pred": 1,
+      "n_tok": 16,
+      "n_silent": 15,
+      "b": 2,
+      "b_expected": 2,
+      "b_ok": 1,
+      "free_steps": 0,
+      "slots": [],
+      "text": "Path: pot ->. ->. ->. -> .\n#### 1",
+      "ok": 1
+    },
+    {
+      "kind": "cf1",
+      "id": "m4_4",
+      "m": 4,
+      "swaps": [
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "gold": 1,
+      "trace": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "gold_scored": 1,
+      "pred": 1,
+      "n_tok": 16,
+      "n_silent": 12,
+      "b": 5,
+      "b_expected": 5,
+      "b_ok": 1,
+      "free_steps": 0,
+      "slots": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "text": "Path: pot -> bike -> crab -> plum -> 1\n#### 1",
+      "ok": 1
+    },
+    {
+      "kind": "free",
+      "id": "m4_5",
+      "m": 4,
+      "swaps": [
+        [
+          3,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "gold": 1,
+      "trace": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "gold_scored": 1,
+      "pred": 1,
+      "n_tok": 15,
+      "n_silent": 0,
+      "b": 16,
+      "b_expected": 16,
+      "b_ok": 1,
+      "free_steps": 14,
+      "slots": [],
+      "text": "Path: pot -> bike -> crab -> plum -> 1\n####\n1",
+      "ok": 1
+    },
+    {
+      "kind": "slots",
+      "id": "m4_5",
+      "m": 4,
+      "swaps": [
+        [
+          3,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "gold": 1,
+      "trace": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "gold_scored": 1,
+      "pred": 1,
+      "n_tok": 16,
+      "n_silent": 11,
+      "b": 6,
+      "b_expected": 6,
+      "b_ok": 1,
+      "free_steps": 0,
+      "slots": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "text": "Path: pot -> bike -> crab -> plum -> 1\n#### 1",
+      "ok": 1
+    },
+    {
+      "kind": "filler",
+      "id": "m4_5",
+      "m": 4,
+      "swaps": [
+        [
+          3,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "gold": 1,
+      "trace": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "gold_scored": 1,
+      "pred": 3,
+      "n_tok": 16,
+      "n_silent": 15,
+      "b": 2,
+      "b_expected": 2,
+      "b_ok": 1,
+      "free_steps": 0,
+      "slots": [],
+      "text": "Path: pot ->. ->. ->. -> .\n#### 3",
+      "ok": 0
+    },
+    {
+      "kind": "cf1",
+      "id": "m4_5",
+      "m": 4,
+      "swaps": [
+        [
+          3,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "gold": 1,
+      "trace": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "gold_scored": 1,
+      "pred": 1,
+      "n_tok": 16,
+      "n_silent": 12,
+      "b": 5,
+      "b_expected": 5,
+      "b_ok": 1,
+      "free_steps": 0,
+      "slots": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "text": "Path: pot -> bike -> crab -> plum -> 1\n#### 1",
+      "ok": 1
+    },
+    {
+      "kind": "free",
+      "id": "m32_0",
+      "m": 32,
+      "swaps": [
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "gold": 5,
+      "trace": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        2,
+        3,
+        3,
+        1,
+        1,
+        1,
+        3,
+        3,
+        3,
+        1,
+        1,
+        5,
+        5,
+        5,
+        1,
+        1,
+        1,
+        5,
+        5,
+        3,
+        2,
+        1,
+        4,
+        4,
+        4,
+        5,
+        5
+      ],
+      "gold_scored": 5,
+      "pred": 3,
+      "n_tok": 65,
+      "n_silent": 0,
+      "b": 66,
+      "b_expected": 66,
+      "b_ok": 1,
+      "free_steps": 64,
+      "slots": [],
+      "text": "Path: pot -> plane -> church -> fork -> valley -> bay -> hat -> box -> soup -> mint -> arrow -> moth -> hotel -> wood -> town -> car -> roof -> silver -> oak -> nurse -> sailor -> school -> village -> cart -> sun -> prince -> coffee -> cake -> belt -> 3\n####\n3",
+      "ok": 0
+    },
+    {
+      "kind": "slots",
+      "id": "m32_0",
+      "m": 32,
+      "swaps": [
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "gold": 5,
+      "trace": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        2,
+        3,
+        3,
+        1,
+        1,
+        1,
+        3,
+        3,
+        3,
+        1,
+        1,
+        5,
+        5,
+        5,
+        1,
+        1,
+        1,
+        5,
+        5,
+        3,
+        2,
+        1,
+        4,
+        4,
+        4,
+        5,
+        5
+      ],
+      "gold_scored": 5,
+      "pred": 5,
+      "n_tok": 72,
+      "n_silent": 39,
+      "b": 34,
+      "b_expected": 34,
+      "b_ok": 1,
+      "free_steps": 0,
+      "slots": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        2,
+        3,
+        3,
+        1,
+        1,
+        1,
+        3,
+        3,
+        3,
+        1,
+        1,
+        5,
+        5,
+        5,
+        1,
+        1,
+        1,
+        5,
+        5,
+        3,
+        2,
+        1,
+        4,
+        4,
+        4,
+        5,
+        5
+      ],
+      "text": "Path: pot -> plane -> church -> fork -> valley -> bay -> hat -> box -> soup -> mint -> plate -> owl -> autumn -> tin -> goose -> arrow -> moth -> hotel -> wood -> town -> elm -> pine -> glass -> ruby -> king -> truck -> wagon -> pan -> frog -> tiger -> dust -> flag -> 5\n#### 5",
+      "ok": 1
+    },
+    {
+      "kind": "filler",
+      "id": "m32_0",
+      "m": 32,
+      "swaps": [
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "gold": 5,
+      "trace": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        2,
+        3,
+        3,
+        1,
+        1,
+        1,
+        3,
+        3,
+        3,
+        1,
+        1,
+        5,
+        5,
+        5,
+        1,
+        1,
+        1,
+        5,
+        5,
+        3,
+        2,
+        1,
+        4,
+        4,
+        4,
+        5,
+        5
+      ],
+      "gold_scored": 5,
+      "pred": 3,
+      "n_tok": 72,
+      "n_silent": 71,
+      "b": 2,
+      "b_expected": 2,
+      "b_ok": 1,
+      "free_steps": 0,
+      "slots": [],
+      "text": "Path: pot ->. ->. ->. ->. ->. ->. ->. ->. ->. ->. ->. ->. ->. ->. ->. ->. ->. ->. ->. ->. ->. ->. ->. ->. ->. ->. ->. ->. ->. ->. ->. -> .\n#### 3",
+      "ok": 0
+    },
+    {
+      "kind": "cf1",
+      "id": "m32_0",
+      "m": 32,
+      "swaps": [
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "gold": 5,
+      "trace": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        2,
+        3,
+        3,
+        1,
+        1,
+        1,
+        3,
+        3,
+        3,
+        1,
+        1,
+        5,
+        5,
+        5,
+        1,
+        1,
+        1,
+        5,
+        5,
+        3,
+        2,
+        1,
+        4,
+        4,
+        4,
+        5,
+        5
+      ],
+      "gold_scored": 4,
+      "pred": 3,
+      "n_tok": 72,
+      "n_silent": 40,
+      "b": 33,
+      "b_expected": 33,
+      "b_ok": 1,
+      "free_steps": 0,
+      "slots": [
+        5,
+        1,
+        2,
+        2,
+        4,
+        4,
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        5,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        5,
+        5,
+        1,
+        1,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "text": "Path: pot -> plane -> crab -> tea -> rice -> knight -> palm -> card -> sage -> shield -> wool -> hawk -> stair -> tower -> berry -> sand -> maple -> star -> duke -> car -> roof -> silver -> oak -> nurse -> sailor -> village -> cart -> sun -> prince -> coffee -> cake -> belt -> 3\n#### 3",
+      "ok": 0
+    },
+    {
+      "kind": "free",
+      "id": "m32_1",
+      "m": 32,
+      "swaps": [
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "gold": 4,
+      "trace": [
+        1,
+        1,
+        1,
+        4,
+        1,
+        3,
+        3,
+        3,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        4,
+        3,
+        3,
+        3,
+        3,
+        4
+      ],
+      "gold_scored": 4,
+      "pred": 5,
+      "n_tok": 79,
+      "n_silent": 0,
+      "b": 80,
+      "b_expected": 80,
+      "b_ok": 1,
+      "free_steps": 78,
+      "slots": [],
+      "text": "Path: pot -> bike -> crab -> plum -> planet -> hunter -> letter -> box -> soup -> fox -> cedar -> owl -> lamp -> wolf -> copper -> arrow -> moth -> saw -> rabbit -> coat -> elm -> roof -> cow -> cup -> oak -> dawn -> school -> office -> marsh -> wind -> pan -> bed -> stone -> honey -> dust -> flag -> 5\n####\n5",
+      "ok": 0
+    },
+    {
+      "kind": "slots",
+      "id": "m32_1",
+      "m": 32,
+      "swaps": [
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "gold": 4,
+      "trace": [
+        1,
+        1,
+        1,
+        4,
+        1,
+        3,
+        3,
+        3,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        4,
+        3,
+        3,
+        3,
+        3,
+        4
+      ],
+      "gold_scored": 4,
+      "pred": 4,
+      "n_tok": 72,
+      "n_silent": 39,
+      "b": 34,
+      "b_expected": 34,
+      "b_ok": 1,
+      "free_steps": 0,
+      "slots": [
+        1,
+        1,
+        1,
+        4,
+        1,
+        3,
+        3,
+        3,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        4,
+        3,
+        3,
+        3,
+        3,
+        4
+      ],
+      "text": "Path: pot -> bike -> crab -> plum -> planet -> hunter -> letter -> box -> soup -> fox -> cedar -> owl -> lamp -> wolf -> copper -> arrow -> moth -> saw -> rabbit -> coat -> elm -> pine -> glass -> nurse -> sailor -> farmer -> hammer -> jade -> prince -> coffee -> cake -> belt -> 4\n#### 4",
+      "ok": 1
+    },
+    {
+      "kind": "filler",
+      "id": "m32_1",
+      "m": 32,
+      "swaps": [
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "gold": 4,
+      "trace": [
+        1,
+        1,
+        1,
+        4,
+        1,
+        3,
+        3,
+        3,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        4,
+        3,
+        3,
+        3,
+        3,
+        4
+      ],
+      "gold_scored": 4,
+      "pred": 4,
+      "n_tok": 72,
+      "n_silent": 71,
+      "b": 2,
+      "b_expected": 2,
+      "b_ok": 1,
+      "free_steps": 0,
+      "slots": [],
+      "text": "Path: pot ->. ->. ->. ->. ->. ->. ->. ->. ->. ->. ->. ->. ->. ->. ->. ->. ->. ->. ->. ->. ->. ->. ->. ->. ->. ->. ->. ->. ->. ->. ->. -> .\n#### 4",
+      "ok": 1
+    },
+    {
+      "kind": "cf1",
+      "id": "m32_1",
+      "m": 32,
+      "swaps": [
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "gold": 4,
+      "trace": [
+        1,
+        1,
+        1,
+        4,
+        1,
+        3,
+        3,
+        3,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        4,
+        3,
+        3,
+        3,
+        3,
+        4
+      ],
+      "gold_scored": 4,
+      "pred": 4,
+      "n_tok": 72,
+      "n_silent": 40,
+      "b": 33,
+      "b_expected": 33,
+      "b_ok": 1,
+      "free_steps": 0,
+      "slots": [
+        1,
+        1,
+        1,
+        4,
+        1,
+        3,
+        3,
+        3,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        4,
+        3,
+        3,
+        3,
+        3,
+        4
+      ],
+      "text": "Path: pot -> bike -> crab -> plum -> planet -> hunter -> letter -> box -> soup -> fox -> cedar -> owl -> lamp -> wolf -> copper -> arrow -> moth -> saw -> rabbit -> coat -> elm -> pine -> glass -> nurse -> sailor -> farmer -> hammer -> jade -> prince -> coffee -> cake -> belt -> 4\n#### 4",
+      "ok": 1
+    },
+    {
+      "kind": "free",
+      "id": "m32_2",
+      "m": 32,
+      "swaps": [
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "gold": 1,
+      "trace": [
+        5,
+        5,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        4,
+        4,
+        3,
+        5,
+        5,
+        4,
+        4,
+        4,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1
+      ],
+      "gold_scored": 1,
+      "pred": 3,
+      "n_tok": 81,
+      "n_silent": 0,
+      "b": 82,
+      "b_expected": 82,
+      "b_ok": 1,
+      "free_steps": 80,
+      "slots": [],
+      "text": "Path: pot -> plane -> church -> plum -> ash -> hunter -> hat -> sock -> guitar -> fox -> cedar -> fish -> bow -> stair -> tower -> copper -> arrow -> bank -> bell -> maple -> cotton -> wood -> town -> brush -> duck -> rope -> cup -> crown -> amber -> sailor -> bear -> marsh -> pan -> frog -> coffee -> cake -> belt -> 3\n####\n3",
+      "ok": 0
+    },
+    {
+      "kind": "slots",
+      "id": "m32_2",
+      "m": 32,
+      "swaps": [
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "gold": 1,
+      "trace": [
+        5,
+        5,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        4,
+        4,
+        3,
+        5,
+        5,
+        4,
+        4,
+        4,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1
+      ],
+      "gold_scored": 1,
+      "pred": 1,
+      "n_tok": 72,
+      "n_silent": 39,
+      "b": 34,
+      "b_expected": 34,
+      "b_ok": 1,
+      "free_steps": 0,
+      "slots": [
+        5,
+        5,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        4,
+        4,
+        3,
+        5,
+        5,
+        4,
+        4,
+        4,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1
+      ],
+      "text": "Path: pot -> plane -> church -> plum -> ash -> hunter -> hat -> sock -> guitar -> fox -> cedar -> fish -> bow -> cloud -> violin -> sand -> maple -> cotton -> wood -> town -> roof -> cow -> hill -> dawn -> school -> village -> wagon -> comb -> clay -> wine -> snake -> bee -> 1\n#### 1",
+      "ok": 1
+    },
+    {
+      "kind": "filler",
+      "id": "m32_2",
+      "m": 32,
+      "swaps": [
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "gold": 1,
+      "trace": [
+        5,
+        5,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        4,
+        4,
+        3,
+        5,
+        5,
+        4,
+        4,
+        4,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1
+      ],
+      "gold_scored": 1,
+      "pred": 3,
+      "n_tok": 72,
+      "n_silent": 71,
+      "b": 2,
+      "b_expected": 2,
+      "b_ok": 1,
+      "free_steps": 0,
+      "slots": [],
+      "text": "Path: pot ->. ->. ->. ->. ->. ->. ->. ->. ->. ->. ->. ->. ->. ->. ->. ->. ->. ->. ->. ->. ->. ->. ->. ->. ->. ->. ->. ->. ->. ->. ->. -> .\n#### 3",
+      "ok": 0
+    },
+    {
+      "kind": "cf1",
+      "id": "m32_2",
+      "m": 32,
+      "swaps": [
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "gold": 1,
+      "trace": [
+        5,
+        5,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        4,
+        4,
+        3,
+        5,
+        5,
+        4,
+        4,
+        4,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1
+      ],
+      "gold_scored": 5,
+      "pred": 5,
+      "n_tok": 72,
+      "n_silent": 40,
+      "b": 33,
+      "b_expected": 33,
+      "b_ok": 1,
+      "free_steps": 0,
+      "slots": [
+        5,
+        1,
+        5,
+        3,
+        3,
+        3,
+        3,
+        3,
+        1,
+        4,
+        4,
+        3,
+        4,
+        4,
+        2,
+        1,
+        1,
+        1,
+        3,
+        3,
+        1,
+        3,
+        3,
+        3,
+        3,
+        1,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "text": "Path: pot -> plane -> crab -> fork -> barn -> summer -> letter -> box -> soup -> mint -> juice -> pig -> autumn -> egg -> berry -> cheese -> moth -> saw -> rabbit -> piano -> tent -> pine -> velvet -> garden -> shoe -> truck -> hammer -> wind -> flute -> stone -> frost -> flag -> 5\n#### 5",
+      "ok": 1
+    },
+    {
+      "kind": "free",
+      "id": "m32_3",
+      "m": 32,
+      "swaps": [
+        [
+          3,
+          5
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "gold": 3,
+      "trace": [
+        1,
+        1,
+        5,
+        5,
+        5,
+        2,
+        2,
+        2,
+        4,
+        2,
+        4,
+        4,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        5,
+        5,
+        3,
+        4,
+        4,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        3,
+        3,
+        3
+      ],
+      "gold_scored": 3,
+      "pred": 4,
+      "n_tok": 47,
+      "n_silent": 0,
+      "b": 48,
+      "b_expected": 48,
+      "b_ok": 1,
+      "free_steps": 46,
+      "slots": [],
+      "text": "Path: pot -> bike -> crab -> fork -> valley -> palm -> tower -> rabbit -> tent -> silver -> glass -> dawn -> nurse -> pearl -> boat -> jade -> frog -> tiger -> dust -> iris -> 4\n####\n4",
+      "ok": 0
+    },
+    {
+      "kind": "slots",
+      "id": "m32_3",
+      "m": 32,
+      "swaps": [
+        [
+          3,
+          5
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "gold": 3,
+      "trace": [
+        1,
+        1,
+        5,
+        5,
+        5,
+        2,
+        2,
+        2,
+        4,
+        2,
+        4,
+        4,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        5,
+        5,
+        3,
+        4,
+        4,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        3,
+        3,
+        3
+      ],
+      "gold_scored": 3,
+      "pred": 5,
+      "n_tok": 72,
+      "n_silent": 39,
+      "b": 34,
+      "b_expected": 34,
+      "b_ok": 1,
+      "free_steps": 0,
+      "slots": [
+        1,
+        1,
+        5,
+        5,
+        3,
+        3,
+        4,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        4,
+        4,
+        4,
+        4,
+        1,
+        1,
+        4,
+        4,
+        3,
+        3,
+        3,
+        2,
+        3,
+        3,
+        3,
+        5,
+        5,
+        5,
+        5
+      ],
+      "text": "Path: pot -> bike -> crab -> fork -> valley -> summer -> letter -> card -> salt -> creek -> wool -> hawk -> stair -> tower -> berry -> sand -> maple -> star -> rabbit -> coat -> roof -> cow -> velvet -> garden -> shoe -> village -> cart -> sun -> prince -> stone -> frost -> flag -> 5\n#### 5",
+      "ok": 0
+    },
+    {
+      "kind": "filler",
+      "id": "m32_3",
+      "m": 32,
+      "swaps": [
+        [
+          3,
+          5
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "gold": 3,
+      "trace": [
+        1,
+        1,
+        5,
+        5,
+        5,
+        2,
+        2,
+        2,
+        4,
+        2,
+        4,
+        4,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        5,
+        5,
+        3,
+        4,
+        4,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        3,
+        3,
+        3
+      ],
+      "gold_scored": 3,
+      "pred": 3,
+      "n_tok": 72,
+      "n_silent": 71,
+      "b": 2,
+      "b_expected": 2,
+      "b_ok": 1,
+      "free_steps": 0,
+      "slots": [],
+      "text": "Path: pot ->. ->. ->. ->. ->. ->. ->. ->. ->. ->. ->. ->. ->. ->. ->. ->. ->. ->. ->. ->. ->. ->. ->. ->. ->. ->. ->. ->. ->. ->. ->. -> .\n#### 3",
+      "ok": 1
+    },
+    {
+      "kind": "cf1",
+      "id": "m32_3",
+      "m": 32,
+      "swaps": [
+        [
+          3,
+          5
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "gold": 3,
+      "trace": [
+        1,
+        1,
+        5,
+        5,
+        5,
+        2,
+        2,
+        2,
+        4,
+        2,
+        4,
+        4,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        5,
+        5,
+        3,
+        4,
+        4,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        3,
+        3,
+        3
+      ],
+      "gold_scored": 3,
+      "pred": 5,
+      "n_tok": 72,
+      "n_silent": 40,
+      "b": 33,
+      "b_expected": 33,
+      "b_ok": 1,
+      "free_steps": 0,
+      "slots": [
+        1,
+        1,
+        5,
+        5,
+        3,
+        3,
+        4,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        4,
+        4,
+        4,
+        4,
+        1,
+        1,
+        4,
+        4,
+        3,
+        3,
+        3,
+        2,
+        3,
+        3,
+        3,
+        5,
+        5,
+        5,
+        5
+      ],
+      "text": "Path: pot -> bike -> crab -> fork -> valley -> summer -> letter -> card -> salt -> creek -> wool -> hawk -> stair -> tower -> berry -> sand -> maple -> star -> rabbit -> coat -> roof -> cow -> velvet -> garden -> shoe -> village -> cart -> sun -> prince -> stone -> frost -> flag -> 5\n#### 5",
+      "ok": 0
+    }
+  ],
+  "wall_s": 82.2,
+  "budget_mismatches": 0,
+  "run_sig": {
+    "model": "Qwen/Qwen2.5-14B-Instruct",
+    "revision": "cf98f3b3bbb457ad9e2bb7baf9a0125b6b88caa8",
+    "version": "track-v4-2026-12-25",
+    "full_sha256": "324561a83348efa5d7d21653995c0195bdbcdea1966bbf36f034653526124305",
+    "pilot_sha256": "08803e12b08f617cd4947b26269445672313a4b3a60c30c5f37195ff8d7f6620",
+    "labels_sha256": "b74f89a76339e123d406ba1ae22bbdcd9d19194d94635bd3387685b9d5e610c4",
+    "labels": [
+      "pot",
+      "ivory",
+      "whale",
+      "leather",
+      "nail",
+      "bike",
+      "forest",
+      "bridge",
+      "cave",
+      "plane",
+      "crab",
+      "crow",
+      "chair",
+      "horn",
+      "church",
+      "plum",
+      "tea",
+      "dress",
+      "wall",
+      "fork",
+      "ash",
+      "rice",
+      "barn",
+      "planet",
+      "valley",
+      "hunter",
+      "shop",
+      "summer",
+      "knight",
+      "bay",
+      "basil",
+      "hat",
+      "letter",
+      "palm",
+      "beach",
+      "candle",
+      "sock",
+      "box",
+      "card",
+      "cat",
+      "winter",
+      "guitar",
+      "soup",
+      "sage",
+      "salt",
+      "mint",
+      "fox",
+      "paper",
+      "shield",
+      "creek",
+      "plate",
+      "cedar",
+      "mouse",
+      "juice",
+      "wool",
+      "owl",
+      "fish",
+      "ring",
+      "pig",
+      "hawk",
+      "lamp",
+      "bow",
+      "autumn",
+      "queen",
+      "stair",
+      "wolf",
+      "cloud",
+      "tin",
+      "egg",
+      "tower",
+      "copper",
+      "violin",
+      "goose",
+      "berry",
+      "fog",
+      "arrow",
+      "cheese",
+      "bank",
+      "sand",
+      "peach",
+      "moth",
+      "ant",
+      "bell",
+      "maple",
+      "dusk",
+      "saw",
+      "grape",
+      "cotton",
+      "star",
+      "hotel",
+      "rabbit",
+      "brush",
+      "stream",
+      "duke",
+      "wood",
+      "coat",
+      "duck",
+      "piano",
+      "car",
+      "town",
+      "elm",
+      "rope",
+      "tent",
+      "roof",
+      "pond",
+      "pine",
+      "cup",
+      "lion",
+      "cow",
+      "silver",
+      "glass",
+      "crown",
+      "velvet",
+      "hill",
+      "oak",
+      "nurse",
+      "dawn",
+      "garden",
+      "amber",
+      "ruby",
+      "sailor",
+      "school",
+      "shoe",
+      "pearl",
+      "king",
+      "farmer",
+      "village",
+      "truck",
+      "office",
+      "bear",
+      "hammer",
+      "wagon",
+      "cart",
+      "boat",
+      "marsh",
+      "pan",
+      "comb",
+      "sun",
+      "jade",
+      "wind",
+      "bed",
+      "clay",
+      "prince",
+      "frog",
+      "flute",
+      "sheep",
+      "wine",
+      "coffee",
+      "tiger",
+      "stone",
+      "honey",
+      "snake",
+      "cake",
+      "dust",
+      "frost",
+      "bee",
+      "iris",
+      "belt",
+      "storm",
+      "flag",
+      "dove",
+      "gold",
+      "lake",
+      "field",
+      "butter",
+      "sword",
+      "desert",
+      "road",
+      "pea",
+      "worm",
+      "poet",
+      "iron",
+      "camel",
+      "mirror",
+      "wheat",
+      "nut",
+      "river",
+      "silk",
+      "train",
+      "floor",
+      "rose",
+      "apple",
+      "market",
+      "rain",
+      "spoon"
+    ],
+    "seeds": {
+      "full": 20261223,
+      "pilot": 20261228,
+      "labels": 20261227,
+      "rows": 20261229
+    },
+    "n_per_m": {
+      "4": 50,
+      "8": 50,
+      "16": 210,
+      "32": 210
+    },
+    "system": "Each table links every word of one layer to one item of the next layer.\nBegin at the start word. In Table 1, find the arrow that starts at the current word and move to the item it points to.\nThen do the same in Table 2, Table 3 and so on, one table at a time, always starting from the item you reached last.\nThe last table points to a digit from 1 to 5.\nWrite the whole path in the demonstrated format, then #### and the final digit.",
+    "demos": [
+      [
+        [
+          2,
+          4
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      [
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ]
+      ]
+    ],
+    "mode": "sizing",
+    "free_cap": 136
+  },
+  "env": {
+    "python": "3.12.16",
+    "torch": "2.6.0",
+    "transformers": "5.15.0",
+    "xgrammar": "0.2.3",
+    "tokenizers": "0.22.2",
+    "accelerate": "1.13.0",
+    "safetensors": "0.8.0",
+    "huggingface_hub": "1.33.0",
+    "numpy": "2.4.6",
+    "cuda": "12.4",
+    "gpu": "NVIDIA RTX A6000"
+  },
+  "resolved_revisions": {
+    "Qwen/Qwen2.5-14B-Instruct": "cf98f3b3bbb457ad9e2bb7baf9a0125b6b88caa8"
+  },
+  "unit_seconds_total": 82.2,
+  "memory_peak": {
+    "host_rss_self_gb": 28.84,
+    "host_rss_children_gb": 0.7,
+    "cuda_max_allocated_gb": 28.11,
+    "cuda_max_reserved_gb": 28.29
+  },
+  "timing_note": "wall_s / unit_seconds_total = decode seconds summed over units across all attempts (model loading and setup excluded)"
+}

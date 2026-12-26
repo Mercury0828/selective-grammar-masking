@@ -1,0 +1,1190 @@
+{
+  "model": "Qwen/Qwen2.5-14B-Instruct",
+  "revision": "cf98f3b3bbb457ad9e2bb7baf9a0125b6b88caa8",
+  "version": "track-v3-2026-12-23",
+  "full_sha256": "324561a83348efa5d7d21653995c0195bdbcdea1966bbf36f034653526124305",
+  "pilot_sha256": "c62c03c2e3c77ca488cfb5c32a1d212650320e57b9c6f86cc40cbda05453fed7",
+  "seeds": [
+    20261223,
+    20261226
+  ],
+  "n_per_m": {
+    "4": 50,
+    "8": 50,
+    "16": 210,
+    "32": 210
+  },
+  "system": "Track one ball at fixed positions 1,2,3,4,5. It starts at 1.\nFor each swap (a,b), use the LAST written ball position.\nIf it equals a, change it to b.\nIf it equals b, change it to a.\nIf it equals neither, COPY THE LAST POSITION unchanged.\nA swap involving 1 has no special effect.\nWrite exactly one update per swap in the demonstrated format.\nFinish with #### and the final position.",
+  "demos": [
+    [
+      [
+        2,
+        4
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        1,
+        4
+      ]
+    ],
+    [
+      [
+        1,
+        5
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ]
+    ]
+  ],
+  "mode": "pilot",
+  "limit": 30,
+  "pilot_overlap": 0,
+  "rows": [
+    {
+      "kind": "tf",
+      "id": "tf_p1_12",
+      "p": 1,
+      "swaps": [
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "gold": 2,
+      "move": 1,
+      "probe": 2,
+      "ok": 1,
+      "text": "Ball at 1\nSwap (2,3) else keep -> Ball at 1\nSwap (1,2) else keep -> Ball at 2\n#### 2"
+    },
+    {
+      "kind": "tf",
+      "id": "tf_p1_24",
+      "p": 1,
+      "swaps": [
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "gold": 1,
+      "move": 0,
+      "probe": 1,
+      "ok": 1,
+      "text": "Ball at 1\nSwap (2,3) else keep -> Ball at 1\nSwap (2,4) else keep -> Ball at 1\n#### 1"
+    },
+    {
+      "kind": "tf",
+      "id": "tf_p2_12",
+      "p": 2,
+      "swaps": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "gold": 1,
+      "move": 1,
+      "probe": 1,
+      "ok": 1,
+      "text": "Ball at 1\nSwap (1,2) else keep -> Ball at 2\nSwap (1,2) else keep -> Ball at 1\n#### 1"
+    },
+    {
+      "kind": "tf",
+      "id": "tf_p2_24",
+      "p": 2,
+      "swaps": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "gold": 4,
+      "move": 1,
+      "probe": 4,
+      "ok": 1,
+      "text": "Ball at 1\nSwap (1,2) else keep -> Ball at 2\nSwap (2,4) else keep -> Ball at 4\n#### 4"
+    },
+    {
+      "kind": "tf",
+      "id": "tf_p3_12",
+      "p": 3,
+      "swaps": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "gold": 3,
+      "move": 0,
+      "probe": 2,
+      "ok": 0,
+      "text": "Ball at 1\nSwap (1,3) else keep -> Ball at 3\nSwap (1,2) else keep -> Ball at 2\n#### 2"
+    },
+    {
+      "kind": "tf",
+      "id": "tf_p3_24",
+      "p": 3,
+      "swaps": [
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "gold": 3,
+      "move": 0,
+      "probe": 3,
+      "ok": 1,
+      "text": "Ball at 1\nSwap (1,3) else keep -> Ball at 3\nSwap (2,4) else keep -> Ball at 3\n#### 3"
+    },
+    {
+      "kind": "tf",
+      "id": "tf_p4_12",
+      "p": 4,
+      "swaps": [
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "gold": 4,
+      "move": 0,
+      "probe": 2,
+      "ok": 0,
+      "text": "Ball at 1\nSwap (1,4) else keep -> Ball at 4\nSwap (1,2) else keep -> Ball at 2\n#### 2"
+    },
+    {
+      "kind": "tf",
+      "id": "tf_p4_24",
+      "p": 4,
+      "swaps": [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "gold": 2,
+      "move": 1,
+      "probe": 2,
+      "ok": 1,
+      "text": "Ball at 1\nSwap (1,4) else keep -> Ball at 4\nSwap (2,4) else keep -> Ball at 2\n#### 2"
+    },
+    {
+      "kind": "tf",
+      "id": "tf_p5_12",
+      "p": 5,
+      "swaps": [
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "gold": 5,
+      "move": 0,
+      "probe": 2,
+      "ok": 0,
+      "text": "Ball at 1\nSwap (1,5) else keep -> Ball at 5\nSwap (1,2) else keep -> Ball at 2\n#### 2"
+    },
+    {
+      "kind": "tf",
+      "id": "tf_p5_24",
+      "p": 5,
+      "swaps": [
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "gold": 5,
+      "move": 0,
+      "probe": 5,
+      "ok": 1,
+      "text": "Ball at 1\nSwap (1,5) else keep -> Ball at 5\nSwap (2,4) else keep -> Ball at 5\n#### 5"
+    },
+    {
+      "kind": "free",
+      "id": "m4_0",
+      "m": 4,
+      "swaps": [
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "gold": 4,
+      "trace": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "pred": 2,
+      "n_tok": 63,
+      "n_silent": 0,
+      "b": 64,
+      "free_steps": 62,
+      "slots": [],
+      "probe": null,
+      "text": "Ball at 1\nSwap (1,4) else keep -> Ball at 4\nSwap (1,3) else keep -> Ball at 3\nSwap (2,5) else keep -> Ball at 3\nSwap (2,3) else keep -> Ball at 2\n####\n2",
+      "ok": 0
+    },
+    {
+      "kind": "free",
+      "id": "m4_5",
+      "m": 4,
+      "swaps": [
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "gold": 5,
+      "trace": [
+        3,
+        5,
+        5,
+        5
+      ],
+      "pred": 3,
+      "n_tok": 64,
+      "n_silent": 1,
+      "b": 64,
+      "free_steps": 62,
+      "slots": [],
+      "probe": null,
+      "text": "Ball at 1\nSwap (1,3) else keep -> Ball at 3\nSwap (3,5) else keep -> Ball at 5\nSwap (1,4) else keep -> Ball at 4\nSwap (1,3) else keep -> Ball at 3\n#### 3",
+      "ok": 0
+    },
+    {
+      "kind": "free",
+      "id": "m4_10",
+      "m": 4,
+      "swaps": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "gold": 2,
+      "trace": [
+        2,
+        1,
+        2,
+        2
+      ],
+      "pred": 2,
+      "n_tok": 63,
+      "n_silent": 0,
+      "b": 64,
+      "free_steps": 62,
+      "slots": [],
+      "probe": null,
+      "text": "Ball at 1\nSwap (1,2) else keep -> Ball at 2\nSwap (1,2) else keep -> Ball at 1\nSwap (1,2) else keep -> Ball at 2\nSwap (3,5) else keep -> Ball at 2\n####\n2",
+      "ok": 1
+    },
+    {
+      "kind": "free",
+      "id": "m4_15",
+      "m": 4,
+      "swaps": [
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "gold": 1,
+      "trace": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "pred": 3,
+      "n_tok": 63,
+      "n_silent": 0,
+      "b": 64,
+      "free_steps": 62,
+      "slots": [],
+      "probe": null,
+      "text": "Ball at 1\nSwap (3,5) else keep -> Ball at 1\nSwap (3,5) else keep -> Ball at 1\nSwap (2,3) else keep -> Ball at 3\nSwap (2,3) else keep -> Ball at 3\n####\n3",
+      "ok": 0
+    },
+    {
+      "kind": "free",
+      "id": "m4_20",
+      "m": 4,
+      "swaps": [
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "gold": 2,
+      "trace": [
+        5,
+        2,
+        2,
+        2
+      ],
+      "pred": 1,
+      "n_tok": 63,
+      "n_silent": 0,
+      "b": 64,
+      "free_steps": 62,
+      "slots": [],
+      "probe": null,
+      "text": "Ball at 1\nSwap (1,5) else keep -> Ball at 5\nSwap (2,5) else keep -> Ball at 2\nSwap (4,5) else keep -> Ball at 4\nSwap (1,4) else keep -> Ball at 1\n####\n1",
+      "ok": 0
+    },
+    {
+      "kind": "free",
+      "id": "m4_25",
+      "m": 4,
+      "swaps": [
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "gold": 1,
+      "trace": [
+        1,
+        5,
+        1,
+        1
+      ],
+      "pred": 4,
+      "n_tok": 64,
+      "n_silent": 1,
+      "b": 64,
+      "free_steps": 62,
+      "slots": [],
+      "probe": null,
+      "text": "Ball at 1\nSwap (2,3) else keep -> Ball at 1\nSwap (1,5) else keep -> Ball at 5\nSwap (1,5) else keep -> Ball at 5\nSwap (4,5) else keep -> Ball at 4\n#### 4",
+      "ok": 0
+    },
+    {
+      "kind": "free",
+      "id": "m4_30",
+      "m": 4,
+      "swaps": [
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "gold": 3,
+      "trace": [
+        1,
+        1,
+        1,
+        3
+      ],
+      "pred": 3,
+      "n_tok": 64,
+      "n_silent": 1,
+      "b": 64,
+      "free_steps": 62,
+      "slots": [],
+      "probe": null,
+      "text": "Ball at 1\nSwap (3,5) else keep -> Ball at 1\nSwap (3,4) else keep -> Ball at 1\nSwap (2,3) else keep -> Ball at 1\nSwap (1,3) else keep -> Ball at 3\n#### 3",
+      "ok": 1
+    },
+    {
+      "kind": "free",
+      "id": "m4_35",
+      "m": 4,
+      "swaps": [
+        [
+          1,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "gold": 3,
+      "trace": [
+        4,
+        3,
+        3,
+        3
+      ],
+      "pred": 2,
+      "n_tok": 64,
+      "n_silent": 1,
+      "b": 64,
+      "free_steps": 62,
+      "slots": [],
+      "probe": null,
+      "text": "Ball at 1\nSwap (1,4) else keep -> Ball at 4\nSwap (3,4) else keep -> Ball at 4\nSwap (2,5) else keep -> Ball at 4\nSwap (1,2) else keep -> Ball at 2\n#### 2",
+      "ok": 0
+    },
+    {
+      "kind": "free",
+      "id": "m4_40",
+      "m": 4,
+      "swaps": [
+        [
+          2,
+          5
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "gold": 5,
+      "trace": [
+        1,
+        5,
+        5,
+        5
+      ],
+      "pred": 4,
+      "n_tok": 63,
+      "n_silent": 0,
+      "b": 64,
+      "free_steps": 62,
+      "slots": [],
+      "probe": null,
+      "text": "Ball at 1\nSwap (2,5) else keep -> Ball at 1\nSwap (1,5) else keep -> Ball at 5\nSwap (2,4) else keep -> Ball at 4\nSwap (2,4) else keep -> Ball at 4\n####\n4",
+      "ok": 0
+    },
+    {
+      "kind": "free",
+      "id": "m4_45",
+      "m": 4,
+      "swaps": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "gold": 3,
+      "trace": [
+        2,
+        5,
+        2,
+        3
+      ],
+      "pred": 3,
+      "n_tok": 63,
+      "n_silent": 0,
+      "b": 64,
+      "free_steps": 62,
+      "slots": [],
+      "probe": null,
+      "text": "Ball at 1\nSwap (1,2) else keep -> Ball at 2\nSwap (2,5) else keep -> Ball at 5\nSwap (2,5) else keep -> Ball at 5\nSwap (2,3) else keep -> Ball at 3\n####\n3",
+      "ok": 1
+    },
+    {
+      "kind": "slots",
+      "id": "m4_0",
+      "m": 4,
+      "swaps": [
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "gold": 4,
+      "trace": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "pred": 2,
+      "n_tok": 64,
+      "n_silent": 59,
+      "b": 6,
+      "free_steps": 0,
+      "slots": [
+        4,
+        3,
+        3,
+        2
+      ],
+      "probe": null,
+      "text": "Ball at 1\nSwap (1,4) else keep -> Ball at 4\nSwap (1,3) else keep -> Ball at 3\nSwap (2,5) else keep -> Ball at 3\nSwap (2,3) else keep -> Ball at 2\n#### 2",
+      "ok": 0
+    },
+    {
+      "kind": "slots",
+      "id": "m4_5",
+      "m": 4,
+      "swaps": [
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "gold": 5,
+      "trace": [
+        3,
+        5,
+        5,
+        5
+      ],
+      "pred": 3,
+      "n_tok": 64,
+      "n_silent": 59,
+      "b": 6,
+      "free_steps": 0,
+      "slots": [
+        3,
+        5,
+        4,
+        3
+      ],
+      "probe": null,
+      "text": "Ball at 1\nSwap (1,3) else keep -> Ball at 3\nSwap (3,5) else keep -> Ball at 5\nSwap (1,4) else keep -> Ball at 4\nSwap (1,3) else keep -> Ball at 3\n#### 3",
+      "ok": 0
+    },
+    {
+      "kind": "slots",
+      "id": "m4_10",
+      "m": 4,
+      "swaps": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "gold": 2,
+      "trace": [
+        2,
+        1,
+        2,
+        2
+      ],
+      "pred": 2,
+      "n_tok": 64,
+      "n_silent": 59,
+      "b": 6,
+      "free_steps": 0,
+      "slots": [
+        2,
+        1,
+        2,
+        2
+      ],
+      "probe": null,
+      "text": "Ball at 1\nSwap (1,2) else keep -> Ball at 2\nSwap (1,2) else keep -> Ball at 1\nSwap (1,2) else keep -> Ball at 2\nSwap (3,5) else keep -> Ball at 2\n#### 2",
+      "ok": 1
+    },
+    {
+      "kind": "slots",
+      "id": "m4_15",
+      "m": 4,
+      "swaps": [
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "gold": 1,
+      "trace": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "pred": 3,
+      "n_tok": 64,
+      "n_silent": 59,
+      "b": 6,
+      "free_steps": 0,
+      "slots": [
+        1,
+        1,
+        3,
+        3
+      ],
+      "probe": null,
+      "text": "Ball at 1\nSwap (3,5) else keep -> Ball at 1\nSwap (3,5) else keep -> Ball at 1\nSwap (2,3) else keep -> Ball at 3\nSwap (2,3) else keep -> Ball at 3\n#### 3",
+      "ok": 0
+    },
+    {
+      "kind": "slots",
+      "id": "m4_20",
+      "m": 4,
+      "swaps": [
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "gold": 2,
+      "trace": [
+        5,
+        2,
+        2,
+        2
+      ],
+      "pred": 1,
+      "n_tok": 64,
+      "n_silent": 59,
+      "b": 6,
+      "free_steps": 0,
+      "slots": [
+        5,
+        2,
+        4,
+        1
+      ],
+      "probe": null,
+      "text": "Ball at 1\nSwap (1,5) else keep -> Ball at 5\nSwap (2,5) else keep -> Ball at 2\nSwap (4,5) else keep -> Ball at 4\nSwap (1,4) else keep -> Ball at 1\n#### 1",
+      "ok": 0
+    },
+    {
+      "kind": "slots",
+      "id": "m4_25",
+      "m": 4,
+      "swaps": [
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "gold": 1,
+      "trace": [
+        1,
+        5,
+        1,
+        1
+      ],
+      "pred": 4,
+      "n_tok": 64,
+      "n_silent": 59,
+      "b": 6,
+      "free_steps": 0,
+      "slots": [
+        1,
+        5,
+        5,
+        4
+      ],
+      "probe": null,
+      "text": "Ball at 1\nSwap (2,3) else keep -> Ball at 1\nSwap (1,5) else keep -> Ball at 5\nSwap (1,5) else keep -> Ball at 5\nSwap (4,5) else keep -> Ball at 4\n#### 4",
+      "ok": 0
+    },
+    {
+      "kind": "slots",
+      "id": "m4_30",
+      "m": 4,
+      "swaps": [
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "gold": 3,
+      "trace": [
+        1,
+        1,
+        1,
+        3
+      ],
+      "pred": 3,
+      "n_tok": 64,
+      "n_silent": 59,
+      "b": 6,
+      "free_steps": 0,
+      "slots": [
+        1,
+        1,
+        1,
+        3
+      ],
+      "probe": null,
+      "text": "Ball at 1\nSwap (3,5) else keep -> Ball at 1\nSwap (3,4) else keep -> Ball at 1\nSwap (2,3) else keep -> Ball at 1\nSwap (1,3) else keep -> Ball at 3\n#### 3",
+      "ok": 1
+    },
+    {
+      "kind": "slots",
+      "id": "m4_35",
+      "m": 4,
+      "swaps": [
+        [
+          1,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "gold": 3,
+      "trace": [
+        4,
+        3,
+        3,
+        3
+      ],
+      "pred": 2,
+      "n_tok": 64,
+      "n_silent": 59,
+      "b": 6,
+      "free_steps": 0,
+      "slots": [
+        4,
+        4,
+        4,
+        2
+      ],
+      "probe": null,
+      "text": "Ball at 1\nSwap (1,4) else keep -> Ball at 4\nSwap (3,4) else keep -> Ball at 4\nSwap (2,5) else keep -> Ball at 4\nSwap (1,2) else keep -> Ball at 2\n#### 2",
+      "ok": 0
+    },
+    {
+      "kind": "slots",
+      "id": "m4_40",
+      "m": 4,
+      "swaps": [
+        [
+          2,
+          5
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "gold": 5,
+      "trace": [
+        1,
+        5,
+        5,
+        5
+      ],
+      "pred": 4,
+      "n_tok": 64,
+      "n_silent": 59,
+      "b": 6,
+      "free_steps": 0,
+      "slots": [
+        1,
+        5,
+        4,
+        4
+      ],
+      "probe": null,
+      "text": "Ball at 1\nSwap (2,5) else keep -> Ball at 1\nSwap (1,5) else keep -> Ball at 5\nSwap (2,4) else keep -> Ball at 4\nSwap (2,4) else keep -> Ball at 4\n#### 4",
+      "ok": 0
+    },
+    {
+      "kind": "slots",
+      "id": "m4_45",
+      "m": 4,
+      "swaps": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "gold": 3,
+      "trace": [
+        2,
+        5,
+        2,
+        3
+      ],
+      "pred": 3,
+      "n_tok": 64,
+      "n_silent": 59,
+      "b": 6,
+      "free_steps": 0,
+      "slots": [
+        2,
+        5,
+        5,
+        3
+      ],
+      "probe": null,
+      "text": "Ball at 1\nSwap (1,2) else keep -> Ball at 2\nSwap (2,5) else keep -> Ball at 5\nSwap (2,5) else keep -> Ball at 5\nSwap (2,3) else keep -> Ball at 3\n#### 3",
+      "ok": 1
+    }
+  ],
+  "wall_s": 88.6,
+  "run_sig": {
+    "model": "Qwen/Qwen2.5-14B-Instruct",
+    "revision": "cf98f3b3bbb457ad9e2bb7baf9a0125b6b88caa8",
+    "version": "track-v3-2026-12-23",
+    "full_sha256": "324561a83348efa5d7d21653995c0195bdbcdea1966bbf36f034653526124305",
+    "pilot_sha256": "c62c03c2e3c77ca488cfb5c32a1d212650320e57b9c6f86cc40cbda05453fed7",
+    "seeds": [
+      20261223,
+      20261226
+    ],
+    "n_per_m": {
+      "4": 50,
+      "8": 50,
+      "16": 210,
+      "32": 210
+    },
+    "system": "Track one ball at fixed positions 1,2,3,4,5. It starts at 1.\nFor each swap (a,b), use the LAST written ball position.\nIf it equals a, change it to b.\nIf it equals b, change it to a.\nIf it equals neither, COPY THE LAST POSITION unchanged.\nA swap involving 1 has no special effect.\nWrite exactly one update per swap in the demonstrated format.\nFinish with #### and the final position.",
+    "demos": [
+      [
+        [
+          2,
+          4
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      [
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ]
+      ]
+    ],
+    "mode": "pilot",
+    "limit": 30
+  },
+  "env": {
+    "python": "3.12.16",
+    "torch": "2.6.0",
+    "transformers": "5.15.0",
+    "xgrammar": "0.2.3",
+    "tokenizers": "0.22.2",
+    "accelerate": "1.13.0",
+    "safetensors": "0.8.0",
+    "huggingface_hub": "1.33.0",
+    "numpy": "2.4.6",
+    "cuda": "12.4",
+    "gpu": "NVIDIA RTX A6000"
+  },
+  "resolved_revisions": {
+    "Qwen/Qwen2.5-14B-Instruct": "cf98f3b3bbb457ad9e2bb7baf9a0125b6b88caa8"
+  },
+  "unit_seconds_total": 88.6,
+  "memory_peak": {
+    "host_rss_self_gb": 29.57,
+    "host_rss_children_gb": 11.98,
+    "cuda_max_allocated_gb": 27.69,
+    "cuda_max_reserved_gb": 27.88
+  },
+  "timing_note": "wall_s / unit_seconds_total = decode seconds summed over units across all attempts (model loading and setup excluded)"
+}

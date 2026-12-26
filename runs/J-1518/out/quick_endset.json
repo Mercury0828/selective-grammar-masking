@@ -1,0 +1,319 @@
+{
+  "model": "microsoft/Phi-3-mini-4k-instruct",
+  "revision": "f39ac1d28e925b323eae81227eaba4464caced4e",
+  "n": 6,
+  "max_reason": 160,
+  "answer_end": "model",
+  "end_sets": {
+    "free_end": [
+      32000,
+      32001,
+      32007
+    ],
+    "answer_extra": [
+      13
+    ],
+    "free_end_strings": [
+      "<|endoftext|>",
+      "<|assistant|>",
+      "<|end|>"
+    ],
+    "answer_extra_strings": [
+      "\n"
+    ]
+  },
+  "policies": {
+    "unconstrained": {
+      "accuracy": 0.0,
+      "validity": 0.0,
+      "intervention_rate": 0.0,
+      "mean_fidelity": 0.0,
+      "mean_tokens": 169.0,
+      "errors": 0,
+      "mean_pathwise": 0.0,
+      "wall_s": 33.0,
+      "tokens_per_s": 30.73,
+      "examples": [
+        {
+          "id": 0,
+          "ok": 0,
+          "valid": 0,
+          "n_tok": 169,
+          "n_mask": 0,
+          "marker": 0,
+          "n_free": 169,
+          "pred": null,
+          "mask_cost": 0.0,
+          "pathwise": 0.0
+        },
+        {
+          "id": 1,
+          "ok": 0,
+          "valid": 0,
+          "n_tok": 169,
+          "n_mask": 0,
+          "marker": 0,
+          "n_free": 169,
+          "pred": null,
+          "mask_cost": 0.0,
+          "pathwise": 0.0
+        },
+        {
+          "id": 2,
+          "ok": 0,
+          "valid": 0,
+          "n_tok": 169,
+          "n_mask": 0,
+          "marker": 0,
+          "n_free": 169,
+          "pred": null,
+          "mask_cost": 0.0,
+          "pathwise": 0.0
+        },
+        {
+          "id": 3,
+          "ok": 0,
+          "valid": 0,
+          "n_tok": 169,
+          "n_mask": 0,
+          "marker": 0,
+          "n_free": 169,
+          "pred": null,
+          "mask_cost": 0.0,
+          "pathwise": 0.0
+        },
+        {
+          "id": 4,
+          "ok": 0,
+          "valid": 0,
+          "n_tok": 169,
+          "n_mask": 0,
+          "marker": 0,
+          "n_free": 169,
+          "pred": null,
+          "mask_cost": 0.0,
+          "pathwise": 0.0
+        },
+        {
+          "id": 5,
+          "ok": 0,
+          "valid": 0,
+          "n_tok": 169,
+          "n_mask": 0,
+          "marker": 0,
+          "n_free": 169,
+          "pred": null,
+          "mask_cost": 0.0,
+          "pathwise": 0.0
+        }
+      ]
+    },
+    "always_gcd": {
+      "accuracy": 0.0,
+      "validity": 1.0,
+      "intervention_rate": 1.0,
+      "mean_fidelity": 8.343268295625846,
+      "mean_tokens": 2.8333333333333335,
+      "errors": 0,
+      "mean_pathwise": 8.343268295625846,
+      "wall_s": 0.7,
+      "tokens_per_s": 24.29,
+      "examples": [
+        {
+          "id": 0,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 5,
+          "n_mask": 5,
+          "marker": 0,
+          "n_free": 0,
+          "pred": 1048,
+          "mask_cost": 5.4114,
+          "pathwise": 5.4114
+        },
+        {
+          "id": 1,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_mask": 2,
+          "marker": 0,
+          "n_free": 0,
+          "pred": 1,
+          "mask_cost": 10.1608,
+          "pathwise": 10.1608
+        },
+        {
+          "id": 2,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 4,
+          "n_mask": 4,
+          "marker": 0,
+          "n_free": 0,
+          "pred": 100,
+          "mask_cost": 5.8992,
+          "pathwise": 5.8992
+        },
+        {
+          "id": 3,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_mask": 2,
+          "marker": 0,
+          "n_free": 0,
+          "pred": 1,
+          "mask_cost": 8.9948,
+          "pathwise": 8.9948
+        },
+        {
+          "id": 4,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_mask": 2,
+          "marker": 0,
+          "n_free": 0,
+          "pred": 1,
+          "mask_cost": 9.6588,
+          "pathwise": 9.6588
+        },
+        {
+          "id": 5,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_mask": 2,
+          "marker": 0,
+          "n_free": 0,
+          "pred": 1,
+          "mask_cost": 9.9347,
+          "pathwise": 9.9347
+        }
+      ]
+    },
+    "gate": {
+      "accuracy": 0.0,
+      "validity": 1.0,
+      "intervention_rate": 0.03581735741661871,
+      "mean_fidelity": 4.540322698926535,
+      "mean_tokens": 166.0,
+      "errors": 0,
+      "mean_pathwise": 0.12262723472975796,
+      "wall_s": 31.7,
+      "tokens_per_s": 31.42,
+      "examples": [
+        {
+          "id": 0,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 169,
+          "n_mask": 9,
+          "marker": 0,
+          "n_free": 160,
+          "pred": 0,
+          "mask_cost": 2.3723,
+          "pathwise": 0.1263
+        },
+        {
+          "id": 1,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 163,
+          "n_mask": 3,
+          "marker": 0,
+          "n_free": 160,
+          "pred": 12,
+          "mask_cost": 5.0754,
+          "pathwise": 0.0934
+        },
+        {
+          "id": 2,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 164,
+          "n_mask": 4,
+          "marker": 0,
+          "n_free": 160,
+          "pred": 100,
+          "mask_cost": 5.0191,
+          "pathwise": 0.1224
+        },
+        {
+          "id": 3,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 169,
+          "n_mask": 9,
+          "marker": 0,
+          "n_free": 160,
+          "pred": 0,
+          "mask_cost": 1.8909,
+          "pathwise": 0.1007
+        },
+        {
+          "id": 4,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 162,
+          "n_mask": 2,
+          "marker": 0,
+          "n_free": 160,
+          "pred": 0,
+          "mask_cost": 9.6127,
+          "pathwise": 0.1187
+        },
+        {
+          "id": 5,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 169,
+          "n_mask": 9,
+          "marker": 0,
+          "n_free": 160,
+          "pred": 10000000,
+          "mask_cost": 3.2716,
+          "pathwise": 0.1742
+        }
+      ]
+    }
+  },
+  "run_sig": {
+    "script": "run_e2",
+    "model": "microsoft/Phi-3-mini-4k-instruct",
+    "revision": "f39ac1d28e925b323eae81227eaba4464caced4e",
+    "n": 6,
+    "max_reason": 160,
+    "policies_run": [
+      "unconstrained",
+      "always_gcd",
+      "gate"
+    ],
+    "answer_end": "model"
+  },
+  "env": {
+    "python": "3.12.16",
+    "torch": "2.6.0",
+    "transformers": "5.15.0",
+    "xgrammar": "0.2.3",
+    "tokenizers": "0.22.2",
+    "accelerate": "1.13.0",
+    "safetensors": "0.8.0",
+    "huggingface_hub": "1.33.0",
+    "numpy": "2.4.6",
+    "cuda": "12.4",
+    "gpu": "NVIDIA RTX A6000"
+  },
+  "resolved_revisions": {
+    "microsoft/Phi-3-mini-4k-instruct": "f39ac1d28e925b323eae81227eaba4464caced4e"
+  },
+  "unit_seconds_total": 65.3,
+  "memory_peak": {
+    "host_rss_self_gb": 5.56,
+    "host_rss_children_gb": 0.63,
+    "cuda_max_allocated_gb": 7.23,
+    "cuda_max_reserved_gb": 7.33
+  },
+  "timing_note": "wall_s / unit_seconds_total = decode seconds summed over units across all attempts (model loading and setup excluded)"
+}

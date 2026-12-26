@@ -1,0 +1,11 @@
+# Experiment environment for compute-os jobs (2026-12-21). Pinned to the versions of the old local
+# environment that produced the frozen numbers (envs/py311: torch 2.6.0+cu124, transformers 5.15.0, xgrammar 0.2.3;
+# earlier runs used transformers 5.5.4 / 5.6.0 -- the paper reports the environment of the compute-os runs).
+torch==2.6.0
+transformers==5.15.0
+accelerate==1.13.0
+tokenizers==0.22.2
+safetensors==0.8.0
+huggingface_hub==1.33.0
+xgrammar==0.2.3
+numpy==2.4.6

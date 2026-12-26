@@ -1,0 +1,66 @@
+# What Selective Grammar Masking Leaves for Reasoning — code, data and run records
+
+Code, prompts, grammars, data slices, per-problem outputs and the records of every run for the article
+"What Selective Grammar Masking Leaves for Reasoning: A Charged Budget and a Calibrated Certificate"
+by Jiachen Shen (University of Houston) and Hui Zhong (Miami University).
+
+## Layout
+
+| path | content |
+|---|---|
+| `experiments/run_*.py`, `experiments/e3_stress.py` | decoding experiments; the prompts and grammars are defined in these files |
+| `experiments/analysis_tpcA.py`, `experiments/analysis_tpcA_new.py`, `experiments/analyze_p1.py` | statistics computed from the run outputs (CPU only) |
+| `experiments/make_fig_p1_cl.py`, `experiments/make_fig_track_cl.py` | the two data figures, drawn from `runs/` |
+| `experiments/dump_gsm8k.py`, `experiments/gsm8k_qa.json`, `experiments/gsm8k_prompts.json` | the GSM8K training-split slices used by the experiments |
+| `sims/` | the enumerable model and the toy coverage check |
+| `cos_kit.py`, `experiments/cosio.py` | heartbeat, checkpoint and resume helpers of the job runner |
+| `runs/<job>/[<shard>/]run.json` | the record of one run: command, model revision, environment, hardware, start and end time |
+| `runs/<job>/[<shard>/]out/` | the files the run wrote, unchanged |
+| `runs/INDEX.md` | every run with its name, final state and number of shards |
+
+## Running
+
+Python 3.11 with the versions in `requirements.txt` (torch 2.6.0, transformers 5.15.0, xgrammar 0.2.3). Every model is
+loaded from the Hugging Face Hub at the revision given in the run record. Decoding runs use one GPU; the GPU of each run
+is in its record.
+
+Every run was executed by a job runner that sets `COS_ARRAY_INDEX` to the shard index of an array job; the command in
+`run.json` is the command that ran. Without the job runner the scripts run directly: set `COS_ARRAY_INDEX` yourself,
+and the outputs go to `./out_local` and the checkpoints to `./ckpt_local`. The analysis scripts read the outputs of
+earlier runs from `runs/<job>/<shard>/out/`.
+
+The GSM8K test problems are fetched by `experiments/run_p1.py --data gsm8k_test` from the original release
+(`openai/grade-school-math` at commit `b0bb162a`) and checked against their git blob hash. The training-split slices
+were written by `experiments/dump_gsm8k.py` from the Hugging Face dataset `openai/gsm8k`.
+
+## Runs
+
+| jobs | what they compute |
+|---|---|
+| J-0321 | enumerable model (iterated S5 word problem) and the toy coverage check |
+| J-0325 | budget family on 150 GSM8K training problems, Qwen2.5-7B-Instruct |
+| J-0326 | repaired expression set, same problems and model |
+| J-0485 | test-split replication on 150 GSM8K test problems |
+| J-0486, J-0611 | control arms: a non-arithmetic token set, two fillers, an arithmetic-looking schedule, and a filler with letter tokens |
+| J-0487 | budget family with a horizon of 256 reasoning steps |
+| J-0512 | second model, Llama-3.1-8B-Instruct, test problems |
+| J-1539 | sampled replication of the main contrast: temperature 0.7, seeds 1–5, test problems |
+| J-0327, J-0328 | answer-only masking and the other policies with 160 and 512 free steps, Qwen2.5-7B-Instruct |
+| J-0329, J-1523 | the same on Phi-3-mini-4k-instruct, with the tokenizer's end token and with the model's end set |
+| J-0330, J-0488, J-0707 | reasoning model Qwen3-8B with and without thinking mode, and the grid of caps on free steps |
+| J-0331, J-0332 | calibrated certificate and its stress test |
+| J-0333, J-0336, J-0337 | text-to-SQL and JSON outputs |
+| J-0334, J-0335 | switch signals for answer-only masking (alignment mass against entropy) and the per-region decomposition |
+| J-0490, J-0708, J-1343, J-1367 | first versions and pilots of the tracking task |
+| J-1368 | tracking task, Qwen2.5-14B-Instruct, arrow format |
+| J-1524 | tracking task, number of charged slots |
+| J-1533, J-1582 | alignment gate on the scratch grammar of the tracking task: threshold calibration and the full run |
+| J-0534 … J-1628 (`analysis-*`) | statistics of the runs above; each record lists the runs it reads |
+| `quick-*` | sizing and smoke tests of the code; no reported number comes from them |
+
+J-0481 and J-0491 ended with an error; J-0591 is the repeat of J-0491.
+
+## Licence
+
+The code is released under the MIT licence (`LICENSE`). The GSM8K problems come from the GSM8K release (MIT licence).
+Model outputs are subject to the licence of the model that produced them.

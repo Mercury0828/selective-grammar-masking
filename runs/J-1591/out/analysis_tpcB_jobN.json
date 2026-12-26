@@ -1,0 +1,277 @@
+{
+  "job": "N",
+  "sources": [
+    "J-1368",
+    "J-1524"
+  ],
+  "result": {
+    "model": [
+      "Qwen/Qwen2.5-14B-Instruct",
+      "cf98f3b3bbb457ad9e2bb7baf9a0125b6b88caa8"
+    ],
+    "primary": {
+      "pair": "slots - every4 (m 16, 32)",
+      "n": 420,
+      "acc_x": 0.5976190476190476,
+      "acc_y": 0.19523809523809524,
+      "diff": 0.4023809523809524,
+      "ci95": [
+        0.3394558909280583,
+        0.4604176462553612
+      ],
+      "discordant": [
+        203,
+        34
+      ],
+      "p_exact": 1.6850231644022734e-30,
+      "p": 1.6850231644022734e-30,
+      "supported_x_gt_y": true
+    },
+    "secondary_holm3": [
+      {
+        "pair": "slots - every2",
+        "n": 420,
+        "acc_x": 0.5976190476190476,
+        "acc_y": 0.23809523809523808,
+        "diff": 0.3595238095238095,
+        "ci95": [
+          0.2978982471545885,
+          0.41689880831974224
+        ],
+        "discordant": [
+          184,
+          33
+        ],
+        "p_exact": 1.2966048025229523e-26,
+        "p_holm": 3.889814407568857e-26,
+        "supported_x_gt_y": true
+      },
+      {
+        "pair": "every2 - every4",
+        "n": 420,
+        "acc_x": 0.23809523809523808,
+        "acc_y": 0.19523809523809524,
+        "diff": 0.04285714285714286,
+        "ci95": [
+          -0.010520813211095499,
+          0.0960018338594655
+        ],
+        "discordant": [
+          74,
+          56
+        ],
+        "p_exact": 0.13565556515200133,
+        "p_holm": 0.27131113030400267,
+        "supported_x_gt_y": false
+      },
+      {
+        "pair": "every4 - two",
+        "n": 420,
+        "acc_x": 0.19523809523809524,
+        "acc_y": 0.2119047619047619,
+        "diff": -0.016666666666666666,
+        "ci95": [
+          -0.06943260479033828,
+          0.03618107031343198
+        ],
+        "discordant": [
+          60,
+          67
+        ],
+        "p_exact": 0.5946154859354933,
+        "p_holm": 0.5946154859354933,
+        "supported_x_gt_y": false
+      }
+    ],
+    "by_m": {
+      "16": {
+        "slots": {
+          "n": 210,
+          "charged_slots": 16,
+          "accuracy": 0.7476190476190476,
+          "errors": 0,
+          "mean_b": 18.0,
+          "budget_mismatches": 0
+        },
+        "every2": {
+          "n": 210,
+          "charged_slots": 8,
+          "accuracy": 0.2571428571428571,
+          "errors": 0,
+          "mean_b": 10.0,
+          "budget_mismatches": 0
+        },
+        "every4": {
+          "n": 210,
+          "charged_slots": 4,
+          "accuracy": 0.17142857142857143,
+          "errors": 0,
+          "mean_b": 6.0,
+          "budget_mismatches": 0
+        },
+        "two": {
+          "n": 210,
+          "charged_slots": 2,
+          "accuracy": 0.20952380952380953,
+          "errors": 0,
+          "mean_b": 4.0,
+          "budget_mismatches": 0
+        },
+        "filler": {
+          "n": 210,
+          "charged_slots": 0,
+          "accuracy": 0.19047619047619047,
+          "errors": 0,
+          "mean_b": 2.0,
+          "budget_mismatches": 0
+        }
+      },
+      "32": {
+        "slots": {
+          "n": 210,
+          "charged_slots": 32,
+          "accuracy": 0.44761904761904764,
+          "errors": 0,
+          "mean_b": 34.0,
+          "budget_mismatches": 0
+        },
+        "every2": {
+          "n": 210,
+          "charged_slots": 16,
+          "accuracy": 0.21904761904761905,
+          "errors": 0,
+          "mean_b": 18.0,
+          "budget_mismatches": 0
+        },
+        "every4": {
+          "n": 210,
+          "charged_slots": 8,
+          "accuracy": 0.21904761904761905,
+          "errors": 0,
+          "mean_b": 10.0,
+          "budget_mismatches": 0
+        },
+        "two": {
+          "n": 210,
+          "charged_slots": 2,
+          "accuracy": 0.21428571428571427,
+          "errors": 0,
+          "mean_b": 4.0,
+          "budget_mismatches": 0
+        },
+        "filler": {
+          "n": 210,
+          "charged_slots": 0,
+          "accuracy": 0.19047619047619047,
+          "errors": 0,
+          "mean_b": 2.0,
+          "budget_mismatches": 0
+        }
+      }
+    },
+    "agreement_with_K4": {
+      "slots": {
+        "identical_predictions": 420,
+        "of": 420,
+        "contrast": {
+          "pair": "slots: density run - K4 (J-1368)",
+          "n": 420,
+          "acc_x": 0.5976190476190476,
+          "acc_y": 0.5976190476190476,
+          "diff": 0.0,
+          "ci95": [
+            -0.0049709990092253725,
+            0.0049709990092253725
+          ],
+          "discordant": [
+            0,
+            0
+          ],
+          "p_exact": 1.0
+        }
+      },
+      "filler": {
+        "identical_predictions": 420,
+        "of": 420,
+        "contrast": {
+          "pair": "filler: density run - K4 (J-1368)",
+          "n": 420,
+          "acc_x": 0.19047619047619047,
+          "acc_y": 0.19047619047619047,
+          "diff": 0.0,
+          "ci95": [
+            -0.007284196845758117,
+            0.007284196845758117
+          ],
+          "discordant": [
+            0,
+            0
+          ],
+          "p_exact": 1.0
+        }
+      }
+    },
+    "budget_mismatches": 0,
+    "errors": 0
+  },
+  "pair_checks": {
+    "all_consistent": true,
+    "n_pairs": 6,
+    "pairs": [
+      {
+        "pair": "slots - every4 (m 16, 32)",
+        "n10": 203,
+        "n01": 34,
+        "n": 420,
+        "acc_x": 0.5976190476190476,
+        "acc_y": 0.19523809523809524,
+        "consistent": true
+      },
+      {
+        "pair": "slots - every2",
+        "n10": 184,
+        "n01": 33,
+        "n": 420,
+        "acc_x": 0.5976190476190476,
+        "acc_y": 0.23809523809523808,
+        "consistent": true
+      },
+      {
+        "pair": "every2 - every4",
+        "n10": 74,
+        "n01": 56,
+        "n": 420,
+        "acc_x": 0.23809523809523808,
+        "acc_y": 0.19523809523809524,
+        "consistent": true
+      },
+      {
+        "pair": "every4 - two",
+        "n10": 60,
+        "n01": 67,
+        "n": 420,
+        "acc_x": 0.19523809523809524,
+        "acc_y": 0.2119047619047619,
+        "consistent": true
+      },
+      {
+        "pair": "slots: density run - K4 (J-1368)",
+        "n10": 0,
+        "n01": 0,
+        "n": 420,
+        "acc_x": 0.5976190476190476,
+        "acc_y": 0.5976190476190476,
+        "consistent": true
+      },
+      {
+        "pair": "filler: density run - K4 (J-1368)",
+        "n10": 0,
+        "n01": 0,
+        "n": 420,
+        "acc_x": 0.19047619047619047,
+        "acc_y": 0.19047619047619047,
+        "consistent": true
+      }
+    ]
+  }
+}

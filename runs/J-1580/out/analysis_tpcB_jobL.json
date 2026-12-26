@@ -1,0 +1,345 @@
+{
+  "job": "L",
+  "sources": [
+    "J-0329",
+    "J-1523"
+  ],
+  "result": {
+    "model": [
+      "microsoft/Phi-3-mini-4k-instruct",
+      "f39ac1d28e925b323eae81227eaba4464caced4e"
+    ],
+    "data": "first 150 GSM8K training problems (experiments/gsm8k_qa.json)",
+    "policies": {
+      "unconstrained": {
+        "n": 150,
+        "errors": 0,
+        "accuracy": 0.08666666666666667,
+        "validity": 0.1,
+        "mean_tokens": 167.05333333333334
+      },
+      "always_gcd": {
+        "n": 150,
+        "errors": 0,
+        "accuracy": 0.0,
+        "validity": 1.0,
+        "mean_tokens": 2.86,
+        "answer_ended_before_limit": 148,
+        "answer_at_8_digits": 2
+      },
+      "gate": {
+        "n": 150,
+        "errors": 0,
+        "accuracy": 0.08666666666666667,
+        "validity": 1.0,
+        "mean_tokens": 163.44,
+        "marker_fired": 13,
+        "cap_fired": 137,
+        "answer_ended_before_limit": 106,
+        "answer_at_8_digits": 44
+      }
+    },
+    "policies_J0329": {
+      "unconstrained": {
+        "n": 150,
+        "errors": 0,
+        "accuracy": 0.08666666666666667,
+        "validity": 0.1,
+        "mean_tokens": 167.14666666666668
+      },
+      "always_gcd": {
+        "n": 150,
+        "errors": 0,
+        "accuracy": 0.0,
+        "validity": 1.0,
+        "mean_tokens": 9.0
+      },
+      "gate": {
+        "n": 150,
+        "errors": 0,
+        "accuracy": 0.013333333333333334,
+        "validity": 1.0,
+        "mean_tokens": 167.26,
+        "marker_fired": 13,
+        "cap_fired": 137
+      }
+    },
+    "primary": {
+      "pair": "gate - unconstrained (model end set)",
+      "n": 150,
+      "acc_x": 0.08666666666666667,
+      "acc_y": 0.08666666666666667,
+      "diff": 0.0,
+      "ci95": [
+        -0.02434262333330497,
+        0.024342623333304968
+      ],
+      "discordant": [
+        0,
+        0
+      ],
+      "p_exact": 1.0,
+      "p": 1.0,
+      "supported_x_gt_y": false,
+      "significant": false
+    },
+    "descriptive": [
+      {
+        "pair": "always_gcd - unconstrained (model end set)",
+        "n": 150,
+        "acc_x": 0.0,
+        "acc_y": 0.08666666666666667,
+        "diff": -0.08666666666666667,
+        "ci95": [
+          -0.14262822426394298,
+          -0.04341184730395677
+        ],
+        "discordant": [
+          0,
+          13
+        ],
+        "p_exact": 0.000244140625
+      },
+      {
+        "pair": "gate - unconstrained (J-0329, tokenizer end token)",
+        "n": 150,
+        "acc_x": 0.013333333333333334,
+        "acc_y": 0.08666666666666667,
+        "diff": -0.07333333333333333,
+        "ci95": [
+          -0.1274496843063181,
+          -0.03157306482783961
+        ],
+        "discordant": [
+          0,
+          11
+        ],
+        "p_exact": 0.0009765625
+      }
+    ],
+    "vs_J0329": {
+      "unconstrained": {
+        "contrast": {
+          "pair": "unconstrained: model end set - J-0329",
+          "n": 150,
+          "acc_x": 0.08666666666666667,
+          "acc_y": 0.08666666666666667,
+          "diff": 0.0,
+          "ci95": [
+            -0.02434262333330497,
+            0.024342623333304968
+          ],
+          "discordant": [
+            0,
+            0
+          ],
+          "p_exact": 1.0
+        },
+        "identical_predictions": 150
+      },
+      "always_gcd": {
+        "contrast": {
+          "pair": "always_gcd: model end set - J-0329",
+          "n": 150,
+          "acc_x": 0.0,
+          "acc_y": 0.0,
+          "diff": 0.0,
+          "ci95": [
+            -0.024970244752164417,
+            0.024970244752164417
+          ],
+          "discordant": [
+            0,
+            0
+          ],
+          "p_exact": 1.0
+        },
+        "identical_predictions": 2
+      },
+      "gate": {
+        "contrast": {
+          "pair": "gate: model end set - J-0329",
+          "n": 150,
+          "acc_x": 0.08666666666666667,
+          "acc_y": 0.013333333333333334,
+          "diff": 0.07333333333333333,
+          "ci95": [
+            0.03157306482783961,
+            0.1274496843063181
+          ],
+          "discordant": [
+            11,
+            0
+          ],
+          "p_exact": 0.0009765625
+        },
+        "identical_predictions": 60
+      }
+    },
+    "J0329_trigger_losses": {
+      "ids": [
+        7,
+        24,
+        26,
+        36,
+        65,
+        69,
+        71,
+        79,
+        85,
+        86,
+        126
+      ],
+      "now": [
+        {
+          "id": 7,
+          "ok": 1,
+          "marker": 1,
+          "ended": 1,
+          "n_digits": 2,
+          "pred": 16
+        },
+        {
+          "id": 24,
+          "ok": 1,
+          "marker": 1,
+          "ended": 1,
+          "n_digits": 2,
+          "pred": 62
+        },
+        {
+          "id": 26,
+          "ok": 1,
+          "marker": 1,
+          "ended": 1,
+          "n_digits": 3,
+          "pred": 400
+        },
+        {
+          "id": 36,
+          "ok": 1,
+          "marker": 1,
+          "ended": 1,
+          "n_digits": 2,
+          "pred": 15
+        },
+        {
+          "id": 65,
+          "ok": 1,
+          "marker": 1,
+          "ended": 1,
+          "n_digits": 3,
+          "pred": 558
+        },
+        {
+          "id": 69,
+          "ok": 1,
+          "marker": 1,
+          "ended": 1,
+          "n_digits": 2,
+          "pred": 49
+        },
+        {
+          "id": 71,
+          "ok": 1,
+          "marker": 1,
+          "ended": 1,
+          "n_digits": 2,
+          "pred": 25
+        },
+        {
+          "id": 79,
+          "ok": 1,
+          "marker": 1,
+          "ended": 1,
+          "n_digits": 2,
+          "pred": 70
+        },
+        {
+          "id": 85,
+          "ok": 1,
+          "marker": 1,
+          "ended": 1,
+          "n_digits": 1,
+          "pred": 5
+        },
+        {
+          "id": 86,
+          "ok": 1,
+          "marker": 1,
+          "ended": 1,
+          "n_digits": 1,
+          "pred": 6
+        },
+        {
+          "id": 126,
+          "ok": 1,
+          "marker": 1,
+          "ended": 1,
+          "n_digits": 2,
+          "pred": 25
+        }
+      ]
+    }
+  },
+  "pair_checks": {
+    "all_consistent": true,
+    "n_pairs": 6,
+    "pairs": [
+      {
+        "pair": "gate - unconstrained (model end set)",
+        "n10": 0,
+        "n01": 0,
+        "n": 150,
+        "acc_x": 0.08666666666666667,
+        "acc_y": 0.08666666666666667,
+        "consistent": true
+      },
+      {
+        "pair": "always_gcd - unconstrained (model end set)",
+        "n10": 0,
+        "n01": 13,
+        "n": 150,
+        "acc_x": 0.0,
+        "acc_y": 0.08666666666666667,
+        "consistent": true
+      },
+      {
+        "pair": "gate - unconstrained (J-0329, tokenizer end token)",
+        "n10": 0,
+        "n01": 11,
+        "n": 150,
+        "acc_x": 0.013333333333333334,
+        "acc_y": 0.08666666666666667,
+        "consistent": true
+      },
+      {
+        "pair": "unconstrained: model end set - J-0329",
+        "n10": 0,
+        "n01": 0,
+        "n": 150,
+        "acc_x": 0.08666666666666667,
+        "acc_y": 0.08666666666666667,
+        "consistent": true
+      },
+      {
+        "pair": "always_gcd: model end set - J-0329",
+        "n10": 0,
+        "n01": 0,
+        "n": 150,
+        "acc_x": 0.0,
+        "acc_y": 0.0,
+        "consistent": true
+      },
+      {
+        "pair": "gate: model end set - J-0329",
+        "n10": 11,
+        "n01": 0,
+        "n": 150,
+        "acc_x": 0.08666666666666667,
+        "acc_y": 0.013333333333333334,
+        "consistent": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,81 @@
+==============================================================================
+CRUX-1 DE-RISK  (frozen by sims/prereg_crux1.md)  --  iterated S5 word problem
+==============================================================================
+
+[sanity] product of 4 generators = (3, 1, 4, 0, 2)  (|S5|=120)
+
+--- (A) COLLAPSE SIDE: KL gate sweep on adversarial Gamma* ---
+
+  m=3  (per-step alignment KL, low=looks-aligned-> constrained first):
+    0.0134, 0.0202, 0.0271
+          tau  b_correct  b_naive  success
+       0.0000          3        3     True
+       0.0134          2        2    False
+       0.0134          2        2    False
+       0.0202          1        1    False
+       0.0202          1        1    False
+       0.0271          0        0    False
+       0.0271          0        0    False
+       1.0541          0        0    False
+    -> COLLAPSE at b_correct=2 (<m=3). Adversarial witness: device reads (1, 2), varied pos 0, prod_x=(0, 1, 2, 3, 4) != prod_x'=(1, 0, 2, 3, 4)
+
+  m=5  (per-step alignment KL, low=looks-aligned-> constrained first):
+    0.0134, 0.0202, 0.0271, 0.0339, 0.0409
+          tau  b_correct  b_naive  success
+       0.0000          5        5     True
+       0.0134          4        4    False
+       0.0134          4        4    False
+       0.0202          3        3    False
+       0.0202          3        3    False
+       0.0271          2        2    False
+       0.0271          2        2    False
+       0.0339          1        1    False
+       0.0339          1        1    False
+       0.0409          0        0    False
+       0.0409          0        0    False
+       1.0818          0        0    False
+    -> COLLAPSE at b_correct=4 (<m=5). Adversarial witness: device reads (1, 2, 3, 4), varied pos 0, prod_x=(0, 1, 2, 3, 4) != prod_x'=(1, 0, 2, 3, 4)
+
+  m=8  (per-step alignment KL, low=looks-aligned-> constrained first):
+    0.0134, 0.0202, 0.0271, 0.0339, 0.0409, 0.0479, 0.0549, 0.0620
+          tau  b_correct  b_naive  success
+       0.0000          8        8     True
+       0.0134          7        7    False
+       0.0134          7        7    False
+       0.0202          6        6    False
+       0.0202          6        6    False
+       0.0271          5        5    False
+       0.0271          5        5    False
+       0.0339          4        4    False
+       0.0339          4        4    False
+       0.0409          3        3    False
+       0.0409          3        3    False
+       0.0479          2        2    False
+       0.0479          2        2    False
+       0.0549          1        1    False
+       0.0549          1        1    False
+       0.0620          0        0    False
+       0.0620          0        0    False
+       1.1239          0        0    False
+    -> COLLAPSE at b_correct=7 (<m=8). Adversarial witness: device reads (1, 2, 3, 4, 5, 6, 7), varied pos 0, prod_x=(0, 1, 2, 3, 4) != prod_x'=(1, 0, 2, 3, 4)
+
+--- CRANE ENDPOINT (restrictive Gamma_res, b=0) ---
+    m=3: b=0 success=False  (expect False = TC0 cap = CRANE Prop 3.1 endpoint)
+    m=5: b=0 success=False  (expect False = TC0 cap = CRANE Prop 3.1 endpoint)
+    m=8: b=0 success=False  (expect False = TC0 cap = CRANE Prop 3.1 endpoint)
+
+--- (B) COLLAPSE-EVADER SEARCH (the real falsifier) ---
+    m=3: naive_b=0  correct_b=3  naive_def_sees_evader=True  correct_def_b_is_O1=False  FALSIFIER_FIRES=False
+    m=5: naive_b=0  correct_b=5  naive_def_sees_evader=True  correct_def_b_is_O1=False  FALSIFIER_FIRES=False
+    m=8: naive_b=0  correct_b=8  naive_def_sees_evader=True  correct_def_b_is_O1=False  FALSIFIER_FIRES=False
+
+==============================================================================
+VERDICT
+==============================================================================
+  collapse appears as b_correct -> O(1)            : YES (success flips off when b_correct<m)
+  CRANE endpoint (b=0) recovered (TC0 cap)         : YES (success=False at b=0)
+  NAIVE b(n) admits masked-but-info-carrying evader: True  (=> naive def is WRONG)
+  CORRECT b(n) closes every evader (b_correct=m)   : True
+  FALSIFIER FIRED (b_correct=O(1) computes f_m)     : False
+
+  >>> CRUX-1 DE-RISK: PASS (de-risk: b(n) definition + collapse validated; NOT a proof)

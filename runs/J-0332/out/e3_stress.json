@@ -1,0 +1,49 @@
+{
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+  "eps": 0.1,
+  "tau_hat": 1.0270222381345535,
+  "n_cal": 300,
+  "n_test": 300,
+  "clean_exceedance": 0.1266666666666667,
+  "corrupted": {
+    "0.05": {
+      "exceedance": 0.6033333333333334,
+      "mean_score": 1.1181566103493235
+    },
+    "0.1": {
+      "exceedance": 0.8333333333333334,
+      "mean_score": 1.3965458389374372
+    }
+  },
+  "run_sig": {
+    "script": "e3_stress",
+    "model": "Qwen/Qwen2.5-7B-Instruct",
+    "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+    "n_cal": 300,
+    "n_test": 300,
+    "eps": 0.1,
+    "rhos": [
+      0.05,
+      0.1
+    ]
+  },
+  "env": {
+    "python": "3.11.18",
+    "torch": "2.6.0",
+    "transformers": "5.15.0",
+    "xgrammar": "0.2.3",
+    "tokenizers": "0.22.2",
+    "accelerate": "1.13.0",
+    "safetensors": "0.8.0",
+    "huggingface_hub": "1.33.0",
+    "numpy": "2.4.6",
+    "cuda": "12.4",
+    "gpu": "NVIDIA RTX A6000"
+  },
+  "resolved_revisions": {
+    "Qwen/Qwen2.5-7B-Instruct": "a09a35458c702b33eeacc393d103063234e8bc28"
+  },
+  "unit_seconds_total": 5295.9,
+  "timing_note": "wall_s / unit_seconds_total = decode seconds summed over units across all attempts (model loading and setup excluded)"
+}

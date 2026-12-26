@@ -1,0 +1,305 @@
+{
+  "job": "MX",
+  "sources": [
+    "J-1582"
+  ],
+  "result": {
+    "model": [
+      "Qwen/Qwen2.5-14B-Instruct",
+      "cf98f3b3bbb457ad9e2bb7baf9a0125b6b88caa8"
+    ],
+    "def_id_checked": 1599,
+    "transition": {
+      "tau0/m16": {
+        "follows": 583,
+        "reached_slots": 814,
+        "runs": 210,
+        "share": 0.7162162162162162
+      },
+      "tau0/m32": {
+        "follows": 644,
+        "reached_slots": 885,
+        "runs": 210,
+        "share": 0.727683615819209
+      },
+      "tau0/m4": {
+        "follows": 188,
+        "reached_slots": 195,
+        "runs": 50,
+        "share": 0.9641025641025641
+      },
+      "tau0/m8": {
+        "follows": 180,
+        "reached_slots": 233,
+        "runs": 50,
+        "share": 0.7725321888412017
+      },
+      "tau1/m16": {
+        "follows": 583,
+        "reached_slots": 814,
+        "runs": 210,
+        "share": 0.7162162162162162
+      },
+      "tau1/m32": {
+        "follows": 644,
+        "reached_slots": 885,
+        "runs": 210,
+        "share": 0.727683615819209
+      },
+      "tau1/m4": {
+        "follows": 188,
+        "reached_slots": 195,
+        "runs": 50,
+        "share": 0.9641025641025641
+      },
+      "tau1/m8": {
+        "follows": 180,
+        "reached_slots": 233,
+        "runs": 50,
+        "share": 0.7725321888412017
+      },
+      "tau2/m16": {
+        "follows": 678,
+        "reached_slots": 934,
+        "runs": 210,
+        "share": 0.7259100642398287
+      },
+      "tau2/m32": {
+        "follows": 818,
+        "reached_slots": 1146,
+        "runs": 210,
+        "share": 0.7137870855148342
+      },
+      "tau2/m4": {
+        "follows": 194,
+        "reached_slots": 198,
+        "runs": 50,
+        "share": 0.9797979797979798
+      },
+      "tau2/m8": {
+        "follows": 206,
+        "reached_slots": 258,
+        "runs": 50,
+        "share": 0.7984496124031008
+      },
+      "tau3/m16": {
+        "follows": 2401,
+        "reached_slots": 3360,
+        "runs": 210,
+        "share": 0.7145833333333333
+      },
+      "tau3/m32": {
+        "follows": 3432,
+        "reached_slots": 6720,
+        "runs": 210,
+        "share": 0.5107142857142857
+      },
+      "tau3/m4": {
+        "follows": 199,
+        "reached_slots": 200,
+        "runs": 50,
+        "share": 0.995
+      },
+      "tau3/m8": {
+        "follows": 350,
+        "reached_slots": 400,
+        "runs": 50,
+        "share": 0.875
+      }
+    },
+    "long_means": {
+      "gate/trace/tau0": {
+        "n": 420,
+        "accuracy": 0.0,
+        "halts": 420,
+        "mask_rate": 0.0,
+        "legal_count": 0.0,
+        "b_default": 5.045238095238095,
+        "b_lookup": 5.045238095238095,
+        "lookup_silent": 0.0,
+        "default_silent": 0.0,
+        "n_default_written": 0.0,
+        "gold_label_share": 0.1322172619047619
+      },
+      "gate/trace/tau1": {
+        "n": 420,
+        "accuracy": 0.0,
+        "halts": 420,
+        "mask_rate": 0.011428571428571429,
+        "legal_count": 0.04285714285714286,
+        "b_default": 5.045238095238095,
+        "b_lookup": 5.042857142857143,
+        "lookup_silent": 0.002380952380952381,
+        "default_silent": 0.0,
+        "n_default_written": 0.0,
+        "gold_label_share": 0.1322172619047619
+      },
+      "gate/trace/tau2": {
+        "n": 420,
+        "accuracy": 0.0,
+        "halts": 415,
+        "mask_rate": 0.7555287658964142,
+        "legal_count": 3.9761904761904763,
+        "b_default": 5.976190476190476,
+        "b_lookup": 4.3428571428571425,
+        "lookup_silent": 1.6333333333333333,
+        "default_silent": 0.0,
+        "n_default_written": 0.0,
+        "gold_label_share": 0.15007440476190476
+      },
+      "gate/trace/tau3": {
+        "n": 420,
+        "accuracy": 0.20476190476190476,
+        "halts": 0,
+        "mask_rate": 1.0,
+        "legal_count": 25.0,
+        "b_default": 27.0,
+        "b_lookup": 18.726190476190474,
+        "lookup_silent": 8.273809523809524,
+        "default_silent": 0.0,
+        "n_default_written": 0.0,
+        "gold_label_share": 0.3664434523809524
+      },
+      "probe/trace/tau-1": {
+        "n": 420,
+        "accuracy": 0.17857142857142858,
+        "halts": 0,
+        "mask_rate": 0.084967320261438,
+        "legal_count": 1.0,
+        "b_default": 27.0,
+        "b_lookup": 27.0,
+        "lookup_silent": 0.0,
+        "default_silent": 0.0,
+        "n_default_written": 24.0,
+        "gold_label_share": 0.0
+      },
+      "gate/blank/tau0": {
+        "n": 420,
+        "accuracy": 0.10476190476190476,
+        "halts": 223,
+        "mask_rate": 0.0,
+        "legal_count": 0.0,
+        "b_default": 25.676190476190477,
+        "b_lookup": 25.676190476190477,
+        "lookup_silent": 0.0,
+        "default_silent": 0.0,
+        "n_default_written": 23.207142857142856,
+        "gold_label_share": 0.0
+      },
+      "gate/blank/tau1": {
+        "n": 420,
+        "accuracy": 0.10476190476190476,
+        "halts": 223,
+        "mask_rate": 0.4738874333267573,
+        "legal_count": 9.364285714285714,
+        "b_default": 16.311904761904763,
+        "b_lookup": 25.676190476190477,
+        "lookup_silent": 0.0,
+        "default_silent": 9.364285714285714,
+        "n_default_written": 23.207142857142856,
+        "gold_label_share": 0.0
+      },
+      "gate/blank/tau2": {
+        "n": 420,
+        "accuracy": 0.19285714285714287,
+        "halts": 2,
+        "mask_rate": 0.999702380952381,
+        "legal_count": 24.99047619047619,
+        "b_default": 2.9952380952380953,
+        "b_lookup": 26.99047619047619,
+        "lookup_silent": 0.0,
+        "default_silent": 23.995238095238093,
+        "n_default_written": 23.995238095238093,
+        "gold_label_share": 0.0
+      },
+      "gate/blank/tau3": {
+        "n": 420,
+        "accuracy": 0.19285714285714287,
+        "halts": 0,
+        "mask_rate": 1.0,
+        "legal_count": 25.0,
+        "b_default": 3.0,
+        "b_lookup": 27.0,
+        "lookup_silent": 0.0,
+        "default_silent": 24.0,
+        "n_default_written": 24.0,
+        "gold_label_share": 0.0
+      },
+      "probe/blank/tau-1": {
+        "n": 420,
+        "accuracy": 0.19285714285714287,
+        "halts": 0,
+        "mask_rate": 0.08496732026143801,
+        "legal_count": 1.0,
+        "b_default": 27.0,
+        "b_lookup": 27.0,
+        "lookup_silent": 0.0,
+        "default_silent": 0.0,
+        "n_default_written": 24.0,
+        "gold_label_share": 0.0
+      }
+    },
+    "diagnostics": {
+      "post_result": true,
+      "answer_equals_last_number_word_tau12": {
+        "4": [
+          50,
+          50
+        ],
+        "8": [
+          50,
+          50
+        ],
+        "16": [
+          210,
+          210
+        ],
+        "32": [
+          210,
+          210
+        ]
+      },
+      "first_transition_error_tau12": {
+        "4": {
+          "runs": 50,
+          "no_error": 49,
+          "by_slot_5": 1,
+          "before_last_slot": 1
+        },
+        "8": {
+          "runs": 50,
+          "no_error": 19,
+          "by_slot_5": 22,
+          "before_last_slot": 31
+        },
+        "16": {
+          "runs": 210,
+          "no_error": 2,
+          "by_slot_5": 122,
+          "before_last_slot": 208
+        },
+        "32": {
+          "runs": 210,
+          "no_error": 0,
+          "by_slot_5": 122,
+          "before_last_slot": 210
+        }
+      },
+      "long_trace_tau12_top_outside_legal": {
+        "scratch_slots": 10080,
+        "top_outside": 4431,
+        "of_which_layer_t_minus_1": 3344
+      },
+      "long_trace_tau0_halts": {
+        "halts_in_scratch": 420,
+        "token_of_layer_t_minus_1": 361,
+        "repeats_preceding_written_word": 6
+      }
+    }
+  },
+  "pair_checks": {
+    "all_consistent": true,
+    "n_pairs": 0,
+    "pairs": []
+  }
+}

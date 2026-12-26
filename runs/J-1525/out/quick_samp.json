@@ -1,0 +1,170 @@
+{
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+  "n": 4,
+  "data_sha256": "dc4b09940d91ade3f7aebe25e2e152081daa0220dd95061d888353f8cda9aa87",
+  "R_default": 160,
+  "filler": " .",
+  "filler2": " -",
+  "version": "p1-v2-2026-10-10",
+  "expr_no_bold": true,
+  "temperature": 0.7,
+  "sample_seed": 1,
+  "configs_run": [
+    "R128"
+  ],
+  "data": {
+    "source": "github:openai/grade-school-math@b0bb162abedc65e1fdd8e93ed090fd7598ee68bc:grade_school_math/data/test.jsonl",
+    "git_blob_sha1": "e4c2ff4942b9a78bd74f04141224c11e28d12dc9",
+    "split_size": 1319,
+    "selection": "first 4 problems in file order"
+  },
+  "save_text": true,
+  "configs": {
+    "R128": {
+      "arm": "R",
+      "k": 128,
+      "R": 160,
+      "filler_id": 659,
+      "items": [
+        0,
+        4
+      ],
+      "accuracy": 0.25,
+      "validity": 1.0,
+      "errors": 0,
+      "mean_b": 166.5,
+      "mean_b_scratch": 160.0,
+      "mean_answer_steps": 5.5,
+      "mean_resid": 32.0,
+      "mean_tokens": 165.5,
+      "mean_free": 128.0,
+      "mean_silent": 0.0,
+      "intervention_rate": 0.22624004675286727,
+      "mean_mask_cost": 2.1865542838644934,
+      "mean_pathwise": 0.47623236591075846,
+      "wall_s": 21.3,
+      "examples": [
+        {
+          "id": 0,
+          "pred": 9,
+          "gold": 18,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 162,
+          "n_free": 128,
+          "n_resid": 32,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 163,
+          "b_scratch": 160,
+          "n_mask": 34,
+          "mask_cost": 2.8074,
+          "pathwise": 0.5892,
+          "text": "Step 1: Calculate the total eggs laid by Janet's ducks per day.\n- Janet\u2019s ducks lay 16 eggs per day.\n\nStep 2: Calculate the total number of eggs used by Janet for her personal use and baking.\n- Janet eats 3 eggs for breakfast every morning.\n- She uses 4 eggs for baking muffins every day.\n- Total eggs used by Janet = 3 (for breakfast) + 4 (for baking) = 7 eggs.\n\nStep 3: Calculate the number of eggs remaining after Janet's use.\n- Remaining eggs = Total eggs per day - Eggs used by Janet.\n- Remaining = 16 - 7 = 9.\n\n*9*  \n\n- *9*  \n- \n\n- 9\n\n- 9\n\n- "
+        },
+        {
+          "id": 1,
+          "pred": 3,
+          "gold": 3,
+          "ok": 1,
+          "valid": 1,
+          "n_tok": 162,
+          "n_free": 128,
+          "n_resid": 32,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 163,
+          "b_scratch": 160,
+          "n_mask": 34,
+          "mask_cost": 3.8212,
+          "pathwise": 0.802,
+          "text": "Step 1: Identify the amount of blue fiber needed.\n- The problem states that a robe takes 2 bolts of blue fiber.\n\nStep 2: Calculate the amount of white fiber needed.\n- The problem also states that the amount of white fiber is half that of the blue fiber.\n- Therefore, the amount of white fiber needed is \\( \\frac{1}{2} \\) of 2 bolts, which is \\( 2 \\times \\frac{1}{2} = 1 \\) bolt.\n\nStep 3: Calculate the total amount of fiber needed.\n- To find the total amount of fiber, add the blue (2) + (1) = 3.\n\n3\n  \n\n---\n\n$3$ \n\n---\n\n3\n\n---\n\n3\n\n---\n\n3\n\n---\n\n3\n\n---\n\n"
+        },
+        {
+          "id": 2,
+          "pred": 0,
+          "gold": 70000,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 169,
+          "n_free": 128,
+          "n_resid": 32,
+          "n_ans": 9,
+          "n_silent": 0,
+          "b": 170,
+          "b_scratch": 160,
+          "n_mask": 41,
+          "mask_cost": 1.3737,
+          "pathwise": 0.3333,
+          "text": "Step 1: Calculate the total cost of the house and repairs.\nThe initial cost of the house is $80,000.\nThe cost of repairs is $50,000.\nTotal cost = $80,000 + $50,000 = $130,000.\n\nStep 2: Calculate the increased value of the house.\nThe value of the house increased by 150% after the repairs.\nTo find the increased value, we calculate 150% of the total cost.\n150% of $130,000 = 1.5 * $130,000 = $195,000.\n\n* $195,0"
+        },
+        {
+          "id": 3,
+          "pred": 0,
+          "gold": 540,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 169,
+          "n_free": 128,
+          "n_resid": 32,
+          "n_ans": 9,
+          "n_silent": 0,
+          "b": 170,
+          "b_scratch": 160,
+          "n_mask": 41,
+          "mask_cost": 0.7439,
+          "pathwise": 0.1805,
+          "text": "Step 1: Calculate the total distance James runs in one session.\nJames runs 3 sprints each session, and each sprint is 60 meters long. So, the total distance for one session is:\n\\[ 3 \\text{ sprints} \\times 60 \\text{ meters/sprint} = 180 \\text{ meters} \\]\n\nStep 2: Calculate the total distance James runs in a week.\nJames runs 3 times a week, so the total distance for the week is:\n\\[ 180 \\text{ meters/session} \\times 3 \\text{ sessions/week/3000000000000000000000000000000"
+        }
+      ]
+    }
+  },
+  "run_sig": {
+    "model": "Qwen/Qwen2.5-7B-Instruct",
+    "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+    "n": 4,
+    "data_sha256": "dc4b09940d91ade3f7aebe25e2e152081daa0220dd95061d888353f8cda9aa87",
+    "R_default": 160,
+    "filler": " .",
+    "filler2": " -",
+    "version": "p1-v2-2026-10-10",
+    "expr_no_bold": true,
+    "temperature": 0.7,
+    "sample_seed": 1,
+    "configs_run": [
+      "R128"
+    ],
+    "data": {
+      "source": "github:openai/grade-school-math@b0bb162abedc65e1fdd8e93ed090fd7598ee68bc:grade_school_math/data/test.jsonl",
+      "git_blob_sha1": "e4c2ff4942b9a78bd74f04141224c11e28d12dc9",
+      "split_size": 1319,
+      "selection": "first 4 problems in file order"
+    },
+    "save_text": true
+  },
+  "env": {
+    "python": "3.12.16",
+    "torch": "2.6.0",
+    "transformers": "5.15.0",
+    "xgrammar": "0.2.3",
+    "tokenizers": "0.22.2",
+    "accelerate": "1.13.0",
+    "safetensors": "0.8.0",
+    "huggingface_hub": "1.33.0",
+    "numpy": "2.4.6",
+    "cuda": "12.4",
+    "gpu": "NVIDIA RTX A6000"
+  },
+  "resolved_revisions": {
+    "Qwen/Qwen2.5-7B-Instruct": "a09a35458c702b33eeacc393d103063234e8bc28"
+  },
+  "unit_seconds_total": 21.3,
+  "memory_peak": {
+    "host_rss_self_gb": 12.97,
+    "host_rss_children_gb": 0.7,
+    "cuda_max_allocated_gb": 14.23,
+    "cuda_max_reserved_gb": 14.28
+  },
+  "timing_note": "wall_s / unit_seconds_total = decode seconds summed over units across all attempts (model loading and setup excluded)"
+}

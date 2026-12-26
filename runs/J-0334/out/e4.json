@@ -1,0 +1,104 @@
+{
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+  "n": 80,
+  "task": "gsm8k",
+  "configs": [
+    {
+      "signal": "align",
+      "tau": 0.3,
+      "accuracy": 0.0,
+      "validity": 1.0,
+      "intervention": 0.7371836971809445,
+      "reason_len": 4.25,
+      "errors": 0
+    },
+    {
+      "signal": "align",
+      "tau": 0.5,
+      "accuracy": 0.0,
+      "validity": 1.0,
+      "intervention": 0.7371836971809445,
+      "reason_len": 4.25,
+      "errors": 0
+    },
+    {
+      "signal": "align",
+      "tau": 0.7,
+      "accuracy": 0.0,
+      "validity": 1.0,
+      "intervention": 0.7351621273207132,
+      "reason_len": 4.425,
+      "errors": 0
+    },
+    {
+      "signal": "align",
+      "tau": 0.9,
+      "accuracy": 0.0,
+      "validity": 1.0,
+      "intervention": 0.7351621273207132,
+      "reason_len": 4.425,
+      "errors": 0
+    },
+    {
+      "signal": "entropy",
+      "tau": 2.0,
+      "accuracy": 0.025,
+      "validity": 1.0,
+      "intervention": 1.0,
+      "reason_len": 0.0,
+      "errors": 0
+    },
+    {
+      "signal": "entropy",
+      "tau": 1.0,
+      "accuracy": 0.025,
+      "validity": 1.0,
+      "intervention": 0.9930555555555556,
+      "reason_len": 0.0625,
+      "errors": 0
+    },
+    {
+      "signal": "entropy",
+      "tau": 0.5,
+      "accuracy": 0.0,
+      "validity": 1.0,
+      "intervention": 0.9444444444444438,
+      "reason_len": 0.5,
+      "errors": 0
+    },
+    {
+      "signal": "entropy",
+      "tau": 0.2,
+      "accuracy": 0.0,
+      "validity": 1.0,
+      "intervention": 0.91111111111111,
+      "reason_len": 0.8,
+      "errors": 0
+    }
+  ],
+  "run_sig": {
+    "script": "run_e4",
+    "model": "Qwen/Qwen2.5-7B-Instruct",
+    "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+    "n": 80
+  },
+  "env": {
+    "python": "3.11.18",
+    "torch": "2.6.0",
+    "transformers": "5.15.0",
+    "xgrammar": "0.2.3",
+    "tokenizers": "0.22.2",
+    "accelerate": "1.13.0",
+    "safetensors": "0.8.0",
+    "huggingface_hub": "1.33.0",
+    "numpy": "2.4.6",
+    "cuda": "12.4",
+    "gpu": "NVIDIA RTX A6000"
+  },
+  "resolved_revisions": {
+    "Qwen/Qwen2.5-7B-Instruct": "a09a35458c702b33eeacc393d103063234e8bc28"
+  },
+  "unit_seconds_total": 285.3,
+  "timing_note": "wall_s / unit_seconds_total = decode seconds summed over units across all attempts (model loading and setup excluded)"
+}

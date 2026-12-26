@@ -1,0 +1,26 @@
+{
+ "job": "J-0512.1",
+ "name": "p1-llama.1",
+ "state": "done",
+ "started_at": "2026-12-23T03:49:52+00:00",
+ "ended_at": "2026-12-23T04:02:34+00:00",
+ "command": "python experiments/run_p1.py --model NousResearch/Meta-Llama-3.1-8B-Instruct --revision d10aef7999a2b5ba950ab3974312feeedbfe0b77 --data gsm8k_test --num 150 --configs F0,S0,R0,F128,S128,R128 --expr_no_bold --single_digit_answer --log_steps --save_text --config_index ${COS_ARRAY_INDEX} --out p1llama_${COS_ARRAY_INDEX}.json",
+ "inputs": [
+  {
+   "hf": "NousResearch/Meta-Llama-3.1-8B-Instruct",
+   "revision": "d10aef7999a2b5ba950ab3974312feeedbfe0b77"
+  }
+ ],
+ "array": {
+  "count": 6,
+  "max_parallel": 4
+ },
+ "python": "3.11",
+ "requirements": "# Experiment environment for compute-os jobs (2026-12-21). Pinned to the versions of the old local\n# environment that produced the frozen numbers (envs/py311: torch 2.6.0+cu124, transformers 5.15.0, xgrammar 0.2.3;\n# earlier runs used transformers 5.5.4 / 5.6.0 -- the paper reports the environment of the compute-os runs).\ntorch==2.6.0\ntransformers==5.15.0\naccelerate==1.13.0\ntokenizers==0.22.2\nsafetensors==0.8.0\nhuggingface_hub==1.33.0\nxgrammar==0.2.3\nnumpy==2.4.6\n",
+ "hardware": {
+  "gpu_model": "NVIDIA RTX A6000",
+  "gpus": 1,
+  "gpu_mem_gb": 48,
+  "cpu_model": "AMD EPYC 7763 64-Core Processor"
+ }
+}

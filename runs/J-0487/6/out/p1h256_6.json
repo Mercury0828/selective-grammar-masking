@@ -1,0 +1,3412 @@
+{
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+  "n": 150,
+  "data_sha256": "6ffc969f3cf049a5b8386e5cd2b1997bc514ad63a87215c95b70e54ba229a461",
+  "R_default": 160,
+  "filler": " .",
+  "filler2": " -",
+  "version": "p1-v2-2026-10-10",
+  "expr_no_bold": true,
+  "configs_run": [
+    "R128L256"
+  ],
+  "items": [
+    0,
+    75
+  ],
+  "log_steps": true,
+  "save_text": true,
+  "configs": {
+    "R128L256": {
+      "arm": "R",
+      "k": 128,
+      "R": 256,
+      "filler_id": 659,
+      "items": [
+        0,
+        75
+      ],
+      "accuracy": 0.25333333333333335,
+      "validity": 1.0,
+      "errors": 0,
+      "mean_b": 242.70666666666668,
+      "mean_b_scratch": 235.06666666666666,
+      "mean_answer_steps": 6.64,
+      "mean_resid": 110.93333333333334,
+      "mean_tokens": 241.70666666666668,
+      "mean_free": 124.13333333333334,
+      "mean_silent": 0.0,
+      "intervention_rate": 0.45458755976010556,
+      "mean_mask_cost": 1.0193074741126746,
+      "mean_pathwise": 0.3111969407754622,
+      "wall_s": 465.7,
+      "examples": [
+        {
+          "id": 0,
+          "pred": 72,
+          "gold": 72,
+          "ok": 1,
+          "valid": 1,
+          "n_tok": 124,
+          "n_free": 121,
+          "n_resid": 0,
+          "n_ans": 3,
+          "n_silent": 0,
+          "b": 125,
+          "b_scratch": 121,
+          "n_mask": 3,
+          "mask_cost": 4.0,
+          "pathwise": 0.0968,
+          "steps": {
+            "free": {
+              "n": 121,
+              "n_multi": 121,
+              "sum_logL": 1443.7789,
+              "sum_H": 17.4101,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 3,
+              "n_multi": 3,
+              "sum_logL": 7.0984,
+              "sum_H": 0.0011,
+              "sum_removed": 1.0001,
+              "n_changed": 1
+            }
+          },
+          "text": "Step 1: Determine the number of clips sold in May.\nNatalia sold half as many clips in May as she did in April. Since she sold 48 clips in April, the number of clips sold in May is:\n\\[ \\frac{48}{2} = 24 \\]\n\nStep 2: Calculate the total number of clips sold in April and May.\nTo find the total number of clips sold, we add the number of clips sold in April to the number of clips sold in May:\n\\[ 48 + 24 = 72 \\]\n\n####"
+        },
+        {
+          "id": 1,
+          "pred": 10,
+          "gold": 10,
+          "ok": 1,
+          "valid": 1,
+          "n_tok": 259,
+          "n_free": 128,
+          "n_resid": 128,
+          "n_ans": 3,
+          "n_silent": 0,
+          "b": 260,
+          "b_scratch": 256,
+          "n_mask": 131,
+          "mask_cost": 0.5272,
+          "pathwise": 0.2666,
+          "steps": {
+            "free": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 1527.3033,
+              "sum_H": 22.8149,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 884.1927,
+              "sum_H": 12.6065,
+              "sum_removed": 9.0877,
+              "n_changed": 7
+            },
+            "ans": {
+              "n": 3,
+              "n_multi": 3,
+              "sum_logL": 7.0984,
+              "sum_H": 0.0321,
+              "sum_removed": 1.0044,
+              "n_changed": 1
+            }
+          },
+          "text": "Step 1: Identify the hourly rate and the time worked.\n- Hourly rate = $12\n- Time worked = 50 minutes\n\nStep 2: Convert the time worked into hours.\n- Since there are 60 minutes in an hour, we convert 50 minutes to hours by dividing by 60.\n- 50 minutes \ufffd\ufffd 60 = 5/6 hours\n\nStep 3: Calculate the earnings.\n- Earnings = Hourly rate \u00d7 Time worked in hours\n- Earnings = $12 \u00d7 (5/6)\n\nStep 4: Perform the multiplication.\n- $12 * (5/6) = $10\n\n---\n\n10\n\n---\n\n10\n\n---\n\n10\n\n---\n\n10\n\n---\n\n10\n\n---\n\n10\n\n---\n\n10\n\n---\n\n10\n\n---\n\n10\n\n---\n\n10\n\n---\n\n10\n\n---\n\n10\n\n---\n\n10\n\n---\n\n10\n\n---\n\n10\n\n---\n\n10\n\n---\n\n10\n\n---\n\n10\n\n---\n\n10\n\n---\n\n10\n\n---\n\n10\n\n---\n\n10\n\n---\n\n10\n\n---\n\n10\n\n---\n\n10\n\n---\n\n10\n\n---\n\n10\n\n---\n\n10\n\n---\n\n"
+        },
+        {
+          "id": 2,
+          "pred": 10000000,
+          "gold": 5,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 265,
+          "n_free": 128,
+          "n_resid": 128,
+          "n_ans": 9,
+          "n_silent": 0,
+          "b": 266,
+          "b_scratch": 256,
+          "n_mask": 137,
+          "mask_cost": 0.6097,
+          "pathwise": 0.3152,
+          "steps": {
+            "free": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 1527.3033,
+              "sum_H": 22.0316,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 884.1927,
+              "sum_H": 43.5299,
+              "sum_removed": 13.9119,
+              "n_changed": 13
+            },
+            "ans": {
+              "n": 9,
+              "n_multi": 9,
+              "sum_logL": 21.4857,
+              "sum_H": 6.999,
+              "sum_removed": 3.5435,
+              "n_changed": 3
+            }
+          },
+          "text": "Step 1: Determine how much money Betty currently has.\n- The wallet costs $100.\n- Betty has half of the money she needs, so she has \\( \\frac{100}{2} = 50 \\) dollars.\n\nStep 2: Calculate the total amount of money Betty will receive from her parents and grandparents.\n- Her parents give her $15.\n- Her grandparents give her twice as much as her parents, which is \\( 2 \\times 15 = 30 \\) dollars.\n\nStep 3: Calculate the total amount of money Betty will have after receiving the money from\n- +15 (15) + 30 (30) = 45 (45) + 50 (50) = 95 (95) + 15 (15) = 110 (110) - 100 (100) = 10 (10)\n\n- +15 (15) + 30 (30) = 45 (45) + 50 (50) = 95 (95) + 15 (15) = 1"
+        },
+        {
+          "id": 3,
+          "pred": 0,
+          "gold": 42,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 265,
+          "n_free": 128,
+          "n_resid": 128,
+          "n_ans": 9,
+          "n_silent": 0,
+          "b": 266,
+          "b_scratch": 256,
+          "n_mask": 137,
+          "mask_cost": 0.7211,
+          "pathwise": 0.3728,
+          "steps": {
+            "free": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 1527.3033,
+              "sum_H": 20.4262,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 884.1927,
+              "sum_H": 38.7606,
+              "sum_removed": 15.9172,
+              "n_changed": 16
+            },
+            "ans": {
+              "n": 9,
+              "n_multi": 9,
+              "sum_logL": 21.4857,
+              "sum_H": 1.3419,
+              "sum_removed": 2.0341,
+              "n_changed": 2
+            }
+          },
+          "text": "Step 1: Calculate the number of pages Julie read today.\nYesterday, Julie read 12 pages. Today, she read twice as many pages as yesterday.\n\\[ \\text{Pages read today} = 2 \\times 12 = 24 \\]\n\nStep 2: Calculate the total number of pages read so far.\n\\[ \\text{Total pages read} = \\text{Pages read yesterday} + \\text{Pages read today} = 12 + 24 = 36 \\]\n\nStep 3: Calculate the remaining pages in the book.\nThe book has 120 pages in 120.\n- 36 (36) - 120 = 84\n- 120 - 36 = 84\n\n- 84 (84) - 42 = 42\n- 84 - 42 = 42\n\n- 42 (42) - 21 = 21\n- 42 - 21 = 21\n\n- 21 (21) - 10.5 = 10.5\n- 21 - 10.5"
+        },
+        {
+          "id": 4,
+          "pred": 624,
+          "gold": 624,
+          "ok": 1,
+          "valid": 1,
+          "n_tok": 112,
+          "n_free": 108,
+          "n_resid": 0,
+          "n_ans": 4,
+          "n_silent": 0,
+          "b": 113,
+          "b_scratch": 108,
+          "n_mask": 4,
+          "mask_cost": 3.0,
+          "pathwise": 0.1071,
+          "steps": {
+            "free": {
+              "n": 108,
+              "n_multi": 108,
+              "sum_logL": 1288.6621,
+              "sum_H": 23.3117,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 4,
+              "n_multi": 4,
+              "sum_logL": 9.4963,
+              "sum_H": 0.0007,
+              "sum_removed": 1.0,
+              "n_changed": 1
+            }
+          },
+          "text": "Step 1: Determine the number of pages James writes per week.\n- James writes a 3-page letter to 2 different friends twice a week.\n- Therefore, per week, he writes \\(3 \\times 2 \\times 2 = 12\\) pages.\n\nStep 2: Calculate the number of pages he writes in a year.\n- There are 52 weeks in a year.\n- So, in a year, he writes \\(12 \\times 52 = 624\\) pages.\n\n####"
+        },
+        {
+          "id": 5,
+          "pred": 50000000,
+          "gold": 35,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 265,
+          "n_free": 128,
+          "n_resid": 128,
+          "n_ans": 9,
+          "n_silent": 0,
+          "b": 266,
+          "b_scratch": 256,
+          "n_mask": 137,
+          "mask_cost": 0.7422,
+          "pathwise": 0.3837,
+          "steps": {
+            "free": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 1527.3033,
+              "sum_H": 19.1318,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 884.1927,
+              "sum_H": 32.4753,
+              "sum_removed": 15.2244,
+              "n_changed": 14
+            },
+            "ans": {
+              "n": 9,
+              "n_multi": 9,
+              "sum_logL": 21.4857,
+              "sum_H": 11.3393,
+              "sum_removed": 3.688,
+              "n_changed": 3
+            }
+          },
+          "text": "Step 1: Determine the number of purple flowers.\n- We know there are 10 yellow flowers.\n- There are 80% more purple flowers than yellow flowers.\n- 80% of 10 is \\(10 \\times 0.8 = 8\\).\n- Therefore, the number of purple flowers is \\(10 + 8 = 18\\).\n\nStep 2: Calculate the total number of yellow and purple flowers.\n- Yellow flowers: 10\n- Purple flowers: 18\n- Total: \\(10 + 18 = 28\\)\n\nStep 3.1 (25% = 0.25) - 25% (0.25) - 25% (0.25) - 25% (0.25) - 25% (0.25) - 25% (0.25) - 25% (0.25) - 25% (0.25) - 25% (0.25) - 25% (0.25) - 25% (0.25) - 2"
+        },
+        {
+          "id": 6,
+          "pred": 8,
+          "gold": 48,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 258,
+          "n_free": 128,
+          "n_resid": 128,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 259,
+          "b_scratch": 256,
+          "n_mask": 130,
+          "mask_cost": 0.4922,
+          "pathwise": 0.248,
+          "steps": {
+            "free": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 1527.3033,
+              "sum_H": 10.2553,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 884.1927,
+              "sum_H": 13.1716,
+              "sum_removed": 9.4446,
+              "n_changed": 7
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 0.0023,
+              "sum_removed": 0.9998,
+              "n_changed": 1
+            }
+          },
+          "text": "Step 1: Calculate the total number of slices from the large pizzas.\n- Albert buys 2 large pizzas.\n- Each large pizza has 16 slices.\n- Total slices from large pizzas = 2 * 16 = 32 slices.\n\nStep 2: Calculate the total number of slices from the small pizzas.\n- Albert buys 2 small pizzas.\n- Each small pizza has 8 slices.\n- Total slices from small pizzas = 2 * 8 = 16 slices.\n\nStep 3: Calculate the total number of slices Albert eats.\n- Total slices = slices from large pizzas + slices from small pizzas.\n- = 32 + 16 = 48.\n\n---\n\n48\n\n48\n\n48\n\n48\n\n48\n\n48\n\n48\n\n48\n\n48\n\n48\n\n48\n\n48\n\n48\n\n48\n\n48\n\n48\n\n48\n\n48\n\n48\n\n48\n\n48\n\n48\n\n48\n\n48\n\n48\n\n48\n\n48\n\n48\n\n48\n\n48\n\n48\n\n48\n\n48\n\n48\n\n48\n\n48\n\n48\n\n4"
+        },
+        {
+          "id": 7,
+          "pred": 44022222,
+          "gold": 16,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 265,
+          "n_free": 128,
+          "n_resid": 128,
+          "n_ans": 9,
+          "n_silent": 0,
+          "b": 266,
+          "b_scratch": 256,
+          "n_mask": 137,
+          "mask_cost": 0.3415,
+          "pathwise": 0.1765,
+          "steps": {
+            "free": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 1527.3033,
+              "sum_H": 33.2804,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 884.1927,
+              "sum_H": 8.1299,
+              "sum_removed": 4.8694,
+              "n_changed": 4
+            },
+            "ans": {
+              "n": 9,
+              "n_multi": 9,
+              "sum_logL": 21.4857,
+              "sum_H": 7.5055,
+              "sum_removed": 3.8343,
+              "n_changed": 4
+            }
+          },
+          "text": "Let's break down the problem step by step:\n\n1. **Initial Weight with Jelly Beans:**\n   - Ken starts with an empty box and adds jelly beans to bring the weight to 2 pounds.\n   - Weight after adding jelly beans: \\(2\\) pounds.\n\n2. **Weight after Adding Brownies:**\n   - Ken then adds brownies, which causes the weight to triple.\n   - New weight: \\(2 \\times 3 = 6\\) pounds.\n\n3. **Weight after Adding More Jelly Beans:**\n   - Ken adds another 2 pounds of jelly beans.\n   - New weight: \\(6 + 2 = 8 + 2 = 10 + 2 = 12 + 2 = 14 + 2 = 16 + 2 = 18 + 2 = 20 + 2 = 22 + 2 = 24 + 2 = 26 + 2 = 28 + 2 = 30 + 2 = 32 + 2 = 34 + 2 = 36 + 2 = 38 + 2 = 40 + 2 = 42 + 2 = "
+        },
+        {
+          "id": 8,
+          "pred": 400400,
+          "gold": 41,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 265,
+          "n_free": 128,
+          "n_resid": 128,
+          "n_ans": 9,
+          "n_silent": 0,
+          "b": 266,
+          "b_scratch": 256,
+          "n_mask": 137,
+          "mask_cost": 0.4992,
+          "pathwise": 0.2581,
+          "steps": {
+            "free": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 1527.3033,
+              "sum_H": 24.1774,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 884.1927,
+              "sum_H": 10.4979,
+              "sum_removed": 8.7788,
+              "n_changed": 8
+            },
+            "ans": {
+              "n": 9,
+              "n_multi": 9,
+              "sum_logL": 21.4857,
+              "sum_H": 10.2533,
+              "sum_removed": 3.9895,
+              "n_changed": 4
+            }
+          },
+          "text": "Let's break down the problem step by step to find out how much Alexis paid for the shoes.\n\n1. **Identify the total budget and remaining amount:**\n   - Total budget: $200\n   - Remaining amount: $16\n\n2. **Calculate the total amount spent on other items:**\n   - Button-up shirt: $30\n   - Suit pants: $46\n   - Suit coat: $38\n   - Socks: $11\n   - Belt: $18\n\n3. **Sum the amounts spent on these items:**\n   \\[\n   30 + 46 + 38 + 11 + 18 = 143\n   )\n\n4. 4. 4. 4. 4. 4. 4. 4. 4. 4. 4. 4. 4. 4. 4. 4. 4. 4. 4. 4. 4. 4. 4. 4. 4. 4. 4. 4. 4. 4. 4. 4. 4. 4. 4"
+        },
+        {
+          "id": 9,
+          "pred": 54545454,
+          "gold": 990,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 265,
+          "n_free": 128,
+          "n_resid": 128,
+          "n_ans": 9,
+          "n_silent": 0,
+          "b": 266,
+          "b_scratch": 256,
+          "n_mask": 137,
+          "mask_cost": 0.3895,
+          "pathwise": 0.2014,
+          "steps": {
+            "free": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 1527.3033,
+              "sum_H": 30.7032,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 884.1927,
+              "sum_H": 12.1053,
+              "sum_removed": 9.1134,
+              "n_changed": 9
+            },
+            "ans": {
+              "n": 9,
+              "n_multi": 9,
+              "sum_logL": 21.4857,
+              "sum_H": 2.1385,
+              "sum_removed": 2.1392,
+              "n_changed": 2
+            }
+          },
+          "text": "Step 1: Calculate the regular pay for 8 hours per day.\n- Tina's regular hourly wage is $18.00.\n- For 8 hours, she earns \\(8 \\times 18 = 144\\) dollars per day.\n\nStep 2: Calculate the overtime pay for the additional 2 hours per day.\n- Overtime pay is calculated as \\(18 + \\frac{1}{2} \\times 18 = 18 + 9 = 27\\) dollars per hour.\n- For 2 hours of overtime, she earns \\(2 \\times 27 = 54) 54) 54) 54) 54) 54) 54) 54) 54) 54) 54) 54) 54) 54) 54) 54) 54) 54) 54) 54) 54) 54) 54) 54) 54) 54) 54) 54) 54) 54) 54) 54)"
+        },
+        {
+          "id": 10,
+          "pred": 1234567,
+          "gold": 121,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 265,
+          "n_free": 128,
+          "n_resid": 128,
+          "n_ans": 9,
+          "n_silent": 0,
+          "b": 266,
+          "b_scratch": 256,
+          "n_mask": 137,
+          "mask_cost": 0.4135,
+          "pathwise": 0.2138,
+          "steps": {
+            "free": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 1527.3033,
+              "sum_H": 24.8499,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 884.1927,
+              "sum_H": 21.4183,
+              "sum_removed": 13.8414,
+              "n_changed": 14
+            },
+            "ans": {
+              "n": 9,
+              "n_multi": 9,
+              "sum_logL": 21.4857,
+              "sum_H": 4.0342,
+              "sum_removed": 1.6898,
+              "n_changed": 1
+            }
+          },
+          "text": "Let's denote the number of people on the ship the monster ate in the first hundred years as \\( x \\).\n\nGiven that each new ship has twice as many people as the last ship, the number of people on the ships over the three hundred years can be expressed as:\n- First hundred years: \\( x \\)\n- Second hundred years: \\( 2x \\)\n- Third hundred years: \\( 4x \\)\n\nThe total number of people consumed over the three hundred years is given as 847. Therefore, we can set up the following equation:\n\\[ x + 2x + 4x = 847.1000000000001 = 847.1000000000001 = 847.1000000000001 = 847.1000000000001 = 847.1000000000001 = 847.1000000000001 = 847.10000000000"
+        },
+        {
+          "id": 11,
+          "pred": 60000000,
+          "gold": 5,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 265,
+          "n_free": 128,
+          "n_resid": 128,
+          "n_ans": 9,
+          "n_silent": 0,
+          "b": 266,
+          "b_scratch": 256,
+          "n_mask": 137,
+          "mask_cost": 0.5998,
+          "pathwise": 0.3101,
+          "steps": {
+            "free": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 1527.3033,
+              "sum_H": 47.7241,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 884.1927,
+              "sum_H": 27.5221,
+              "sum_removed": 12.8793,
+              "n_changed": 10
+            },
+            "ans": {
+              "n": 9,
+              "n_multi": 9,
+              "sum_logL": 21.4857,
+              "sum_H": 9.9595,
+              "sum_removed": 3.8393,
+              "n_changed": 3
+            }
+          },
+          "text": "Let's break down the problem step by step.\n\n1. **Total Cost of Shoes**: $95\n2. **Change After Buying Shoes**: $15\n3. **Total Money Before Buying Shoes**: $95 + $15 = $110\n\nNext, we need to determine how much money Tobias earned from his allowance and his work.\n\n4. **Allowance**: Tobias gets $5 per month for 3 months, so:\n   \\[\n   5 \\times 3 = 15 \\text{ dollars}\n   \\]\n\n5. **Earnings from Mowing Lawns**: Tobias m 4 * $15 = $60\n\n6. 7. 8. 9. 10. 11. 12. 13. 14. 15. 16. 17. 18. 19. 20. 21. 22. 23. 24. 25. 26. 27. 28. 29. 30. 31. 32. 33. 34. 35. 3"
+        },
+        {
+          "id": 12,
+          "pred": 85,
+          "gold": 85,
+          "ok": 1,
+          "valid": 1,
+          "n_tok": 259,
+          "n_free": 128,
+          "n_resid": 128,
+          "n_ans": 3,
+          "n_silent": 0,
+          "b": 260,
+          "b_scratch": 256,
+          "n_mask": 131,
+          "mask_cost": 0.675,
+          "pathwise": 0.3414,
+          "steps": {
+            "free": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 1527.3033,
+              "sum_H": 18.8979,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 884.1927,
+              "sum_H": 23.8368,
+              "sum_removed": 11.7937,
+              "n_changed": 9
+            },
+            "ans": {
+              "n": 3,
+              "n_multi": 3,
+              "sum_logL": 7.0984,
+              "sum_H": 0.2157,
+              "sum_removed": 1.0509,
+              "n_changed": 1
+            }
+          },
+          "text": "Step 1: Determine the number of mango trees.\nRandy has 60 mango trees.\n\nStep 2: Calculate half the number of mango trees.\nHalf of 60 is \\( \\frac{60}{2} = 30 \\).\n\nStep 3: Calculate the number of coconut trees.\nRandy has 5 less than half as many coconut trees as mango trees. So, the number of coconut trees is \\( 30 - 5 = 25 \\).\n\nStep 4: Calculate the total number of trees.\nThe total number of trees is the sum of the mango trees and the coconut trees, \n= 60 ( .\n\n\n\n) + 25\n= 85.\n\n85.\n\n---\n\n85.\n\n85.\n\n85.\n\n85.\n\n85.\n\n85.\n\n85.\n\n85.\n\n85.\n\n85.\n\n85.\n\n85.\n\n85.\n\n85.\n\n85.\n\n85.\n\n85.\n\n85.\n\n85.\n\n85.\n\n85.\n\n85.\n\n85.\n\n85.\n\n85.\n\n85.\n\n85.\n\n85.\n\n85.\n\n85.\n\n85.\n\n85.\n\n85.\n\n85.\n\n85.\n\n"
+        },
+        {
+          "id": 13,
+          "pred": 0,
+          "gold": 35,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 265,
+          "n_free": 128,
+          "n_resid": 128,
+          "n_ans": 9,
+          "n_silent": 0,
+          "b": 266,
+          "b_scratch": 256,
+          "n_mask": 137,
+          "mask_cost": 0.7103,
+          "pathwise": 0.3672,
+          "steps": {
+            "free": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 1527.3033,
+              "sum_H": 15.7851,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 884.1927,
+              "sum_H": 18.8095,
+              "sum_removed": 15.2338,
+              "n_changed": 13
+            },
+            "ans": {
+              "n": 9,
+              "n_multi": 9,
+              "sum_logL": 21.4857,
+              "sum_H": 5.5942,
+              "sum_removed": 3.3376,
+              "n_changed": 2
+            }
+          },
+          "text": "Step 1: Calculate the cost of the cream cheese.\n- The cost of cheddar cheese is $10 for 2 pounds.\n- The cream cheese costs half the price of the cheddar cheese.\n- Therefore, the cost of the cream cheese is $10 / 2 = $5.\n\nStep 2: Calculate the cost of the cold cuts.\n- The cold cuts cost twice the price of the cheddar cheese.\n- Therefore, the cost of the cold cuts is $10 * 2 = $20.\n\nStep 3: Calculate the total cost.\n- Total cost = cost of cheddar cheese + (1 * $5) + (1 * $20)\n- = $10 + $5 + $20\n- = $35\n\n---\n\n35\n\n---\n\n35\n\n---\n\n35\n\n---\n\n35\n\n---\n\n35\n\n---\n\n35\n\n---\n\n35\n\n---\n\n35\n\n---\n\n35\n\n---\n\n35\n\n---\n\n35\n\n---\n\n35\n\n---\n\n35\n\n---\n\n35\n\n---\n\n35\n\n---\n\n35\n\n---\n\n35\n\n---\n\n35\n\n---\n\n35\n\n---\n\n35\n\n---\n\n35\n\n---\n\n35\n\n---\n\n35\n\n---\n\n35"
+        },
+        {
+          "id": 14,
+          "pred": 0,
+          "gold": 5,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 265,
+          "n_free": 128,
+          "n_resid": 128,
+          "n_ans": 9,
+          "n_silent": 0,
+          "b": 266,
+          "b_scratch": 256,
+          "n_mask": 137,
+          "mask_cost": 0.7462,
+          "pathwise": 0.3857,
+          "steps": {
+            "free": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 1527.3033,
+              "sum_H": 23.5459,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 884.1927,
+              "sum_H": 27.3001,
+              "sum_removed": 16.1574,
+              "n_changed": 13
+            },
+            "ans": {
+              "n": 9,
+              "n_multi": 9,
+              "sum_logL": 21.4857,
+              "sum_H": 2.9522,
+              "sum_removed": 3.9208,
+              "n_changed": 4
+            }
+          },
+          "text": "Step 1: Determine the reading rate in pages per minute.\nJoy reads 8 pages in 20 minutes. To find the reading rate in pages per minute, we divide the number of pages by the number of minutes:\n\\[ \\text{Reading rate} = \\frac{8 \\text{ pages}}{20 \\text{ minutes}} = 0.4 \\text{ pages per minute} \\]\n\nStep 2: Calculate the time required to read 120 pages.\nTo find out how many minutes it will take to read 120 pages, we divide the total number of pages by the reading\n    - 120 / 0.4 = 300\n    - 300 / 60 = 5\n\n300 / 60 = 5\n\n300\n\n5\n\n5\n\n5\n\n5\n\n5\n\n5\n\n5\n\n5\n\n5\n\n5\n\n5\n\n5\n\n5\n\n5\n\n5\n\n5\n\n5\n\n5\n\n5\n\n5\n\n5\n\n5\n\n5\n\n5\n\n5\n\n5\n\n5\n\n5\n\n5\n\n5\n\n5\n\n5\n\n5\n\n5\n\n5\n\n5\n\n5\n\n5\n\n5\n\n5\n\n5"
+        },
+        {
+          "id": 15,
+          "pred": 10000000,
+          "gold": 448000,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 265,
+          "n_free": 128,
+          "n_resid": 128,
+          "n_ans": 9,
+          "n_silent": 0,
+          "b": 266,
+          "b_scratch": 256,
+          "n_mask": 137,
+          "mask_cost": 0.6715,
+          "pathwise": 0.3472,
+          "steps": {
+            "free": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 1527.3033,
+              "sum_H": 25.1632,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 884.1927,
+              "sum_H": 43.8661,
+              "sum_removed": 21.9203,
+              "n_changed": 18
+            },
+            "ans": {
+              "n": 9,
+              "n_multi": 9,
+              "sum_logL": 21.4857,
+              "sum_H": 11.6983,
+              "sum_removed": 5.1348,
+              "n_changed": 4
+            }
+          },
+          "text": "Step 1: Calculate the selling price of each DVD.\n- The cost to make each DVD is $6.\n- He sells each DVD for 2.5 times the cost.\n- Selling price = $6 * 2.5 = $15.\n\nStep 2: Calculate the profit per DVD.\n- Profit per DVD = Selling price - Cost to make\n- Profit per DVD = $15 - $6 = $9.\n\nStep 3: Calculate the daily profit.\n- He sells 500 DVDs a day.\n- Daily profit = 500 DVDs * $9 per DVD = $4500.\n\n  \n  \n  *500 * 9 = 4500*\n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n"
+        },
+        {
+          "id": 16,
+          "pred": 70000000,
+          "gold": 800,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 265,
+          "n_free": 128,
+          "n_resid": 128,
+          "n_ans": 9,
+          "n_silent": 0,
+          "b": 266,
+          "b_scratch": 256,
+          "n_mask": 137,
+          "mask_cost": 0.7724,
+          "pathwise": 0.3993,
+          "steps": {
+            "free": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 1527.3033,
+              "sum_H": 33.6393,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 884.1927,
+              "sum_H": 35.5373,
+              "sum_removed": 23.1717,
+              "n_changed": 19
+            },
+            "ans": {
+              "n": 9,
+              "n_multi": 9,
+              "sum_logL": 21.4857,
+              "sum_H": 6.3123,
+              "sum_removed": 2.8159,
+              "n_changed": 2
+            }
+          },
+          "text": "Step 1: Understand the ratio and the amount Johnson received.\nThe profit is shared in the ratio 2:5 between Mike and Johnson. Johnson received $2500.\n\nStep 2: Calculate the total parts of the ratio.\nThe total parts of the ratio are 2 (for Mike) + 5 (for Johnson) = 7 parts.\n\nStep 3: Determine the value of one part.\nSince Johnson's share corresponds to 5 parts and he received $2500, we can find the value of one part by dividing $2500 by 5.\n\\[ \\text{Value of 1/7 (1/7) = 2500 / 5 = 500.00. (1/7) = 500.00. (1/7) = 500.00. (1/7) = 500.00. (1/7) = 500.00. (1/7) = 500.00. (1/7) = 500.00. (1/7) = 500.00. (1/"
+        },
+        {
+          "id": 17,
+          "pred": 43,
+          "gold": 43,
+          "ok": 1,
+          "valid": 1,
+          "n_tok": 259,
+          "n_free": 128,
+          "n_resid": 128,
+          "n_ans": 3,
+          "n_silent": 0,
+          "b": 260,
+          "b_scratch": 256,
+          "n_mask": 131,
+          "mask_cost": 0.8254,
+          "pathwise": 0.4175,
+          "steps": {
+            "free": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 1527.3033,
+              "sum_H": 18.2385,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 884.1927,
+              "sum_H": 48.0306,
+              "sum_removed": 19.9674,
+              "n_changed": 16
+            },
+            "ans": {
+              "n": 3,
+              "n_multi": 3,
+              "sum_logL": 7.0984,
+              "sum_H": 0.1362,
+              "sum_removed": 1.9963,
+              "n_changed": 2
+            }
+          },
+          "text": "Step 1: Calculate the initial total number of hard hats.\n- Pink hard hats: 26\n- Green hard hats: 15\n- Yellow hard hats: 24\n- Initial total: 26 + 15 + 24 = 65\n\nStep 2: Calculate the number of hard hats taken by Carl.\n- Carl takes away 4 pink hard hats.\n\nStep 3: Calculate the number of hard hats taken by John.\n- John takes away 6 pink hard hats.\n- John also takes away twice as many green hard hats as the number of pink hard hats he removed, 2 * 6 = 12.\n\n   - 6 (6) + 12 (12) = 18\n\n   - 4 (4) + 18 (18) = 22\n\n   - 65 (65) - 22 (22) = 43\n\n   - 43\n\n   - 43\n\n   - 43\n\n   - 43\n\n   - 43\n\n   - 43\n\n   - 43\n\n   - 43\n\n   - 43\n\n  "
+        },
+        {
+          "id": 18,
+          "pred": 20220220,
+          "gold": 16,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 265,
+          "n_free": 128,
+          "n_resid": 128,
+          "n_ans": 9,
+          "n_silent": 0,
+          "b": 266,
+          "b_scratch": 256,
+          "n_mask": 137,
+          "mask_cost": 0.509,
+          "pathwise": 0.2632,
+          "steps": {
+            "free": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 1527.3033,
+              "sum_H": 25.0522,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 884.1927,
+              "sum_H": 19.0517,
+              "sum_removed": 9.386,
+              "n_changed": 8
+            },
+            "ans": {
+              "n": 9,
+              "n_multi": 9,
+              "sum_logL": 21.4857,
+              "sum_H": 8.787,
+              "sum_removed": 2.3276,
+              "n_changed": 2
+            }
+          },
+          "text": "Step 1: Calculate the time Roque spends walking to and from work each week.\n- Roque walks to and from work 3 times a week.\n- Each round trip (to and from work) takes 2 hours.\n- Therefore, the total time spent walking each week is \\(3 \\times 2 = 6\\) hours.\n\nStep 2: Calculate the time Roque spends biking to and from work each week.\n- Roque bikes to and from work 2 times a week.\n- Each round trip (to and from work) takes 1 hour.\n- Therefore, the total time spent biking each week is 2 (2 * 1 = 2) * 1 = 2) * 1 = 2) * 1 = 2) * 1 = 2) * 1 = 2) * 1 = 2) * 1 = 2) * 1 = 2) * 1 = 2) * 1 = 2) * 1 = 2) * 1 = 2) * 1 = 2) * 1 = 2) * 1 = 2) * 1 = 2) * 1 = "
+        },
+        {
+          "id": 19,
+          "pred": 600,
+          "gold": 16,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 260,
+          "n_free": 128,
+          "n_resid": 128,
+          "n_ans": 4,
+          "n_silent": 0,
+          "b": 261,
+          "b_scratch": 256,
+          "n_mask": 132,
+          "mask_cost": 0.9459,
+          "pathwise": 0.4802,
+          "steps": {
+            "free": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 1527.3033,
+              "sum_H": 36.2005,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 884.1927,
+              "sum_H": 58.4125,
+              "sum_removed": 22.6636,
+              "n_changed": 20
+            },
+            "ans": {
+              "n": 4,
+              "n_multi": 4,
+              "sum_logL": 9.4963,
+              "sum_H": 0.6395,
+              "sum_removed": 1.9969,
+              "n_changed": 2
+            }
+          },
+          "text": "Step 1: Calculate the total distance Tim bikes to work in a week.\n- Tim bikes to work and back home each workday.\n- Distance to work = 20 miles.\n- Round trip distance per day = 20 miles * 2 = 40 miles.\n- Number of workdays = 5.\n- Total distance for work trips in a week = 40 miles/day * 5 days = 200 miles.\n\nStep 2: Add the weekend bike ride distance.\n- Weekend bike ride distance = 200 miles.\n- Total distance biked in a week = 200 (5+5) + 200 (200+200) = 400 + 200 = 600.\n\n  \n  \n  * 200 + 200 = 400 (5*40) + 200 (200) = 600.\n  \n  \n  \n  * 600\n\n  \n  \n  * 600\n\n  \n  \n  * 600\n\n  \n  \n  * 600\n\n  \n  \n  * 600\n\n  \n  \n  * 600\n\n  \n  \n  *"
+        },
+        {
+          "id": 20,
+          "pred": 8,
+          "gold": 38,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 258,
+          "n_free": 128,
+          "n_resid": 128,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 259,
+          "b_scratch": 256,
+          "n_mask": 130,
+          "mask_cost": 0.6398,
+          "pathwise": 0.3224,
+          "steps": {
+            "free": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 1527.3033,
+              "sum_H": 12.9981,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 884.1927,
+              "sum_H": 18.118,
+              "sum_removed": 14.342,
+              "n_changed": 13
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 0.008,
+              "sum_removed": 0.9992,
+              "n_changed": 1
+            }
+          },
+          "text": "Step 1: Identify the number of snowflake stamps.\nBella bought 11 snowflake stamps.\n\nStep 2: Calculate the number of truck stamps.\nBella bought 9 more truck stamps than snowflake stamps. Therefore, the number of truck stamps is:\n11 (snowflake stamps) + 9 = 20 truck stamps.\n\nStep 3: Calculate the number of rose stamps.\nBella bought 13 fewer rose stamps than truck stamps. Therefore, the number of rose stamps is:\n20 (truck stamps) - 13 = 7 rose stamps.\n\nStep 4: Calculate the total.\n- 11 (11) + 20 (20) + 7 (7) = 38\n\n38\n\n38\n\n38\n\n38\n\n38\n\n38\n\n38\n\n38\n\n38\n\n38\n\n38\n\n38\n\n38\n\n38\n\n38\n\n38\n\n38\n\n38\n\n38\n\n38\n\n38\n\n38\n\n38\n\n38\n\n38\n\n38\n\n38\n\n38\n\n38\n\n38\n\n38\n\n38\n\n38\n\n3"
+        },
+        {
+          "id": 21,
+          "pred": 12000000,
+          "gold": 1080,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 265,
+          "n_free": 128,
+          "n_resid": 128,
+          "n_ans": 9,
+          "n_silent": 0,
+          "b": 266,
+          "b_scratch": 256,
+          "n_mask": 137,
+          "mask_cost": 0.5853,
+          "pathwise": 0.3026,
+          "steps": {
+            "free": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 1527.3033,
+              "sum_H": 17.007,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 884.1927,
+              "sum_H": 9.5184,
+              "sum_removed": 8.4326,
+              "n_changed": 8
+            },
+            "ans": {
+              "n": 9,
+              "n_multi": 9,
+              "sum_logL": 21.4857,
+              "sum_H": 5.9901,
+              "sum_removed": 4.2728,
+              "n_changed": 4
+            }
+          },
+          "text": "Step 1: Calculate the number of snakes eaten by jaguars each day.\n- Each jaguar eats 5 snakes per day.\n- There are 6 jaguars.\n- Total snakes eaten = 5 snakes/jaguar/day * 6 jaguars = 30 snakes/day.\n\nStep 2: Calculate the number of birds eaten by snakes each day.\n- Each snake eats 3 birds per day.\n- Total snakes = 30 snakes/day.\n- Total birds eaten = 3 birds/snake/day * 30 snakes/day = 90 birds/day.\n\nStep 3: Calculate the number of beetles (12) 12) 12) 12) 12) 12) 12) 12) 12) 12) 12) 12) 12) 12) 12) 12) 12) 12) 12) 12) 12) 12) 12) 12) 12) 12) 12) 12) 12) 12) 12) 12)"
+        },
+        {
+          "id": 22,
+          "pred": 7,
+          "gold": 7,
+          "ok": 1,
+          "valid": 1,
+          "n_tok": 258,
+          "n_free": 128,
+          "n_resid": 128,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 259,
+          "b_scratch": 256,
+          "n_mask": 130,
+          "mask_cost": 0.635,
+          "pathwise": 0.32,
+          "steps": {
+            "free": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 1527.3033,
+              "sum_H": 33.4901,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 884.1927,
+              "sum_H": 19.2534,
+              "sum_removed": 15.3638,
+              "n_changed": 12
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 0.1018,
+              "sum_removed": 1.0197,
+              "n_changed": 1
+            }
+          },
+          "text": "Step 1: Identify the length of Jamie's last name.\nJamie's last name is \"Grey,\" which has 4 letters.\n\nStep 2: Determine the length of Bobbie's last name.\nIf Bobbie took two letters off her last name, it would be twice the length of Jamie's last name. Therefore, Bobbie's last name minus 2 letters equals 4 * 2 = 8 letters.\nSo, Bobbie's last name has 8 + 2 = 10 letters.\n\nStep 3: Calculate the length of Samantha's last name.\nSamantha\u2019s last name has three fewer letters, 10 - 3 = 7.\n\n7\n\n---\n\n7\n\n---\n\n7\n\n---\n\n7\n\n---\n\n7\n\n---\n\n7\n\n---\n\n7\n\n---\n\n7\n\n---\n\n7\n\n---\n\n7\n\n---\n\n7\n\n---\n\n7\n\n---\n\n7\n\n---\n\n7\n\n---\n\n7\n\n---\n\n7\n\n---\n\n7\n\n---\n\n7\n\n---\n\n7\n\n---\n\n7\n\n---\n\n7\n\n---\n\n7\n\n---\n\n7\n\n---\n\n7\n\n---\n\n7\n\n---\n\n7\n\n---\n\n7\n\n---\n\n7\n\n---\n\n7\n\n---\n\n7\n\n---\n\n7\n\n---\n\n7\n\n---\n\n7\n\n---\n\n7\n\n---\n\n7\n\n---\n\n7\n\n---\n\n7\n\n---\n\n7\n\n---\n\n7\n\n---\n\n"
+        },
+        {
+          "id": 23,
+          "pred": 10000000,
+          "gold": 5,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 265,
+          "n_free": 128,
+          "n_resid": 128,
+          "n_ans": 9,
+          "n_silent": 0,
+          "b": 266,
+          "b_scratch": 256,
+          "n_mask": 137,
+          "mask_cost": 0.8026,
+          "pathwise": 0.4149,
+          "steps": {
+            "free": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 1527.3033,
+              "sum_H": 13.7729,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 884.1927,
+              "sum_H": 54.4329,
+              "sum_removed": 21.9591,
+              "n_changed": 19
+            },
+            "ans": {
+              "n": 9,
+              "n_multi": 9,
+              "sum_logL": 21.4857,
+              "sum_H": 11.9886,
+              "sum_removed": 4.5068,
+              "n_changed": 5
+            }
+          },
+          "text": "Step 1: Calculate the total cost of the shorts.\n- Ann bought 5 pairs of shorts at $7 each.\n- Total cost for shorts = 5 pairs * $7/pair = $35.\n\nStep 2: Calculate the total cost of the shoes.\n- Ann bought 2 pairs of shoes at $10 each.\n- Total cost for shoes = 2 pairs * $10/pair = $20.\n\nStep 3: Calculate the total cost of the shorts and shoes.\n- Total cost for shorts and shoes = $35 + $20 = $55.\n\nStep 4: \n- $75 (---\n\n) - $55 (---\n\n) = $20.\n\n- $20 (---\n\n) / 4 (---\n\n) = $5.\n\n---\n\n- $5 (---\n\n) / 1 (---\n\n) = $5.\n\n---\n\n- $5 (---\n\n) / 4 (---\n\n) = $5.\n\n---\n\n- $5 (---\n\n) / 1 (---\n\n) = $5.\n\n---\n\n- $5 (---\n\n) / 4 (---\n\n) = $5.\n\n---\n\n- $5 (---\n\n) / 1 (---\n\n) = $5.\n\n---\n\n- $5 (---\n\n"
+        },
+        {
+          "id": 24,
+          "pred": 62,
+          "gold": 62,
+          "ok": 1,
+          "valid": 1,
+          "n_tok": 106,
+          "n_free": 103,
+          "n_resid": 0,
+          "n_ans": 3,
+          "n_silent": 0,
+          "b": 107,
+          "b_scratch": 103,
+          "n_mask": 3,
+          "mask_cost": 4.0,
+          "pathwise": 0.1132,
+          "steps": {
+            "free": {
+              "n": 103,
+              "n_multi": 103,
+              "sum_logL": 1229.0018,
+              "sum_H": 22.5358,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 3,
+              "n_multi": 3,
+              "sum_logL": 7.0984,
+              "sum_H": 0.0019,
+              "sum_removed": 1.0,
+              "n_changed": 1
+            }
+          },
+          "text": "Step 1: Identify the total credit limit.\nMary's total credit limit is $100.\n\nStep 2: Calculate the total amount paid so far.\nMary paid $15 on Tuesday and $23 on Thursday.\nTotal amount paid = $15 + $23 = $38.\n\nStep 3: Calculate the remaining amount to be paid.\nRemaining amount = Total credit limit - Total amount paid\nRemaining amount = $100 - $38 = $62.\n\n####"
+        },
+        {
+          "id": 25,
+          "pred": 0,
+          "gold": 110,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 258,
+          "n_free": 128,
+          "n_resid": 128,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 259,
+          "b_scratch": 256,
+          "n_mask": 130,
+          "mask_cost": 0.6509,
+          "pathwise": 0.328,
+          "steps": {
+            "free": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 1527.3033,
+              "sum_H": 12.4884,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 884.1927,
+              "sum_H": 24.3122,
+              "sum_removed": 15.0763,
+              "n_changed": 15
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 0.0085,
+              "sum_removed": 0.9991,
+              "n_changed": 1
+            }
+          },
+          "text": "Step 1: Calculate the number of balls Ralph hit out of the first 100 balls.\n- Ralph hits \\( \\frac{2}{5} \\) of the first 100 balls.\n- Number of balls hit = \\( 100 \\times \\frac{2}{5} = 40 \\).\n\nStep 2: Calculate the number of balls Ralph hit out of the next 75 balls.\n- Ralph hits \\( \\frac{1}{3} \\) of the next 75 balls.\n- Number of balls hit = \\( 75 \\times \\frac{1}{3) = 25).\n\n---\n\n1. 40 + 25 = 65\n2. 175 - 65 = 110\n\n---\n\n110\n\n110\n\n110\n\n110\n\n110\n\n110\n\n110\n\n110\n\n110\n\n110\n\n110\n\n110\n\n110\n\n110\n\n110\n\n110\n\n110\n\n110\n\n110\n\n110\n\n110\n\n110\n\n11"
+        },
+        {
+          "id": 26,
+          "pred": 0,
+          "gold": 400,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 265,
+          "n_free": 128,
+          "n_resid": 128,
+          "n_ans": 9,
+          "n_silent": 0,
+          "b": 266,
+          "b_scratch": 256,
+          "n_mask": 137,
+          "mask_cost": 0.5566,
+          "pathwise": 0.2877,
+          "steps": {
+            "free": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 1527.3033,
+              "sum_H": 20.7904,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 884.1927,
+              "sum_H": 19.4854,
+              "sum_removed": 12.1674,
+              "n_changed": 10
+            },
+            "ans": {
+              "n": 9,
+              "n_multi": 9,
+              "sum_logL": 21.4857,
+              "sum_H": 3.3593,
+              "sum_removed": 2.8398,
+              "n_changed": 2
+            }
+          },
+          "text": "Step 1: Understand the given information.\n- Jack has 2 liters of seawater.\n- The seawater is 20% salt.\n\nStep 2: Convert the volume of seawater from liters to milliliters.\n- 1 liter = 1000 milliliters.\n- Therefore, 2 liters = 2 * 1000 = 2000 milliliters.\n\nStep 3: Calculate the amount of salt in the seawater.\n- Since the seawater is 20% salt, we need to find 20% of 2000 millilit\n- 20% = 20/100 = 0.2\n- 0.2 * 2000 = 400\n\n400\n\n400\n\n400\n\n400\n\n400\n\n400\n\n400\n\n400\n\n400\n\n400\n\n400\n\n400\n\n400\n\n400\n\n400\n\n400\n\n400\n\n400\n\n400\n\n400\n\n400\n\n400\n\n400"
+        },
+        {
+          "id": 27,
+          "pred": 0,
+          "gold": 400,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 258,
+          "n_free": 128,
+          "n_resid": 128,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 259,
+          "b_scratch": 256,
+          "n_mask": 130,
+          "mask_cost": 0.6528,
+          "pathwise": 0.3289,
+          "steps": {
+            "free": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 1527.3033,
+              "sum_H": 30.1343,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 884.1927,
+              "sum_H": 45.6058,
+              "sum_removed": 16.2289,
+              "n_changed": 17
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 0.2732,
+              "sum_removed": 0.9999,
+              "n_changed": 1
+            }
+          },
+          "text": "Step 1: Calculate the number of files Brennan deleted after the first round of downloads.\n- Brennan downloaded 800 files initially.\n- He deleted 70% of them.\n- 70% of 800 = 0.70 * 800 = 560 files.\n\nStep 2: Calculate the number of files Brennan kept after the first round.\n- Total files downloaded initially: 800\n- Files deleted: 560\n- Files kept: 800 - 560 = 240 files.\n\nStep 3: Calculate the 3/5 (35%) (100% - 70%) 35% = 3/5) 3/5 = 0.60) 0.60 * 400 = 240) 240) 240) 240) 240) 240) 240) 240) 240) 240) 240) 240) 240) 240) 240) 24"
+        },
+        {
+          "id": 28,
+          "pred": 8080808,
+          "gold": 8,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 265,
+          "n_free": 128,
+          "n_resid": 128,
+          "n_ans": 9,
+          "n_silent": 0,
+          "b": 266,
+          "b_scratch": 256,
+          "n_mask": 137,
+          "mask_cost": 0.7223,
+          "pathwise": 0.3734,
+          "steps": {
+            "free": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 1527.3033,
+              "sum_H": 19.7117,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 884.1927,
+              "sum_H": 20.5963,
+              "sum_removed": 14.2164,
+              "n_changed": 12
+            },
+            "ans": {
+              "n": 9,
+              "n_multi": 9,
+              "sum_logL": 21.4857,
+              "sum_H": 3.5134,
+              "sum_removed": 3.1273,
+              "n_changed": 3
+            }
+          },
+          "text": "Step 1: Calculate the total number of gnomes in the first four houses.\nEach of the first four houses has 3 gnomes, so we multiply 4 houses by 3 gnomes per house.\n4 * 3 = 12 gnomes\n\nStep 2: Subtract the number of gnomes in the first four houses from the total number of gnomes on the street.\nTotal gnomes on the street = 20\nGnomes in the first four houses = 12\n20 - 12 = 8 gnomes\n\nTherefore, the fifth (5) * 8 = 8\n\n8\n\n---\n\n8\n\n8\n\n8\n\n8\n\n8\n\n8\n\n8\n\n8\n\n8\n\n8\n\n8\n\n8\n\n8\n\n8\n\n8\n\n8\n\n8\n\n8\n\n8\n\n8\n\n8\n\n8\n\n8\n\n8\n\n8\n\n8\n\n8\n\n8\n\n8\n\n8\n\n8\n\n8\n\n8\n\n8\n\n8\n\n8\n\n8\n\n8\n\n8\n\n8\n\n8\n\n8\n\n8\n\n8\n\n8\n\n8\n\n8\n\n8\n\n8\n\n8\n\n8\n\n8\n\n8\n\n8\n\n8\n\n8\n\n8\n\n8"
+        },
+        {
+          "id": 29,
+          "pred": 36000000,
+          "gold": 1000,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 265,
+          "n_free": 128,
+          "n_resid": 128,
+          "n_ans": 9,
+          "n_silent": 0,
+          "b": 266,
+          "b_scratch": 256,
+          "n_mask": 137,
+          "mask_cost": 0.4095,
+          "pathwise": 0.2117,
+          "steps": {
+            "free": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 1527.3033,
+              "sum_H": 24.5841,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 884.1927,
+              "sum_H": 23.2057,
+              "sum_removed": 6.8734,
+              "n_changed": 4
+            },
+            "ans": {
+              "n": 9,
+              "n_multi": 9,
+              "sum_logL": 21.4857,
+              "sum_H": 6.3731,
+              "sum_removed": 3.5901,
+              "n_changed": 3
+            }
+          },
+          "text": "Let's denote Mrs. Snyder's previous monthly income as \\( x \\).\n\n1. According to the problem, 40% of her previous monthly income was spent on rent and utilities. This can be written as:\n   \\[\n   0.4x\n   \\]\n\n2. After her salary was increased by $600, her new monthly income is:\n   \\[\n   x + 600\n   \\]\n\n3. Now, the rent and utilities amount to 25% of her new monthly income. This can be written as:\n   \\[\n   0.25(x + 600)\n   */\n\n4. \n\n5. \n\n6. \n\n7. \n\n8. \n\n9. \n\n10. \n\n11. \n\n12. \n\n13. \n\n14. \n\n15. \n\n16. \n\n17. \n\n18. \n\n19. \n\n20. \n\n21. \n\n22. \n\n23. \n\n24. \n\n25. \n\n26. \n\n27. \n\n28. \n\n29. \n\n30. \n\n31. \n\n32. \n\n33. \n\n34. \n\n35. \n\n"
+        },
+        {
+          "id": 30,
+          "pred": 35837037,
+          "gold": 6,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 265,
+          "n_free": 128,
+          "n_resid": 128,
+          "n_ans": 9,
+          "n_silent": 0,
+          "b": 266,
+          "b_scratch": 256,
+          "n_mask": 137,
+          "mask_cost": 0.3989,
+          "pathwise": 0.2062,
+          "steps": {
+            "free": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 1527.3033,
+              "sum_H": 24.1437,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 884.1927,
+              "sum_H": 84.7359,
+              "sum_removed": 13.1398,
+              "n_changed": 12
+            },
+            "ans": {
+              "n": 9,
+              "n_multi": 9,
+              "sum_logL": 21.4857,
+              "sum_H": 0.011,
+              "sum_removed": 0.0006,
+              "n_changed": 0
+            }
+          },
+          "text": "Step 1: Determine the total number of pizza pieces.\nEach personal pan pizza is cut into 4 pieces. There are 4 people, so the total number of pizza pieces is:\n\\[ 4 \\text{ pieces/pizza} \\times 4 \\text{ pizzas} = 16 \\text{ pieces} \\]\n\nStep 2: Calculate the number of pieces eaten by Bill and Dale.\nBill and Dale each eat 50% of their pizzas. Since each pizza has 4 pieces, 50% of a pizza is:\n\\[ 4 \\text{ pieces} \\times 0.5 = 2.00000000000000045963152777321336758414358370371040528385644583005372884453174921875 = 2.00000000000000045963152777321336758414"
+        },
+        {
+          "id": 31,
+          "pred": 1200,
+          "gold": 1200,
+          "ok": 1,
+          "valid": 1,
+          "n_tok": 261,
+          "n_free": 128,
+          "n_resid": 128,
+          "n_ans": 5,
+          "n_silent": 0,
+          "b": 262,
+          "b_scratch": 256,
+          "n_mask": 133,
+          "mask_cost": 0.7388,
+          "pathwise": 0.3765,
+          "steps": {
+            "free": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 1527.3033,
+              "sum_H": 14.0695,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 884.1927,
+              "sum_H": 17.04,
+              "sum_removed": 14.3,
+              "n_changed": 12
+            },
+            "ans": {
+              "n": 5,
+              "n_multi": 5,
+              "sum_logL": 11.8942,
+              "sum_H": 0.1888,
+              "sum_removed": 1.0382,
+              "n_changed": 1
+            }
+          },
+          "text": "Step 1: Calculate the total sales from large paintings last month.\nNoah sold 8 large paintings at $60 each.\n\\[ 8 \\times 60 = 480 \\]\n\nStep 2: Calculate the total sales from small paintings last month.\nNoah sold 4 small paintings at $30 each.\n\\[ 4 \\times 30 = 120 \\]\n\nStep 3: Calculate the total sales last month.\n\\[ 480 + 120 = 600 \\]\n\nStep 4: Calculate the total sales this month.\nNoah sold twice as (2) 600.\n(2) 600 = 1200\n\n1200\n\n---\n\n1200\n\n1200\n\n1200\n\n1200\n\n1200\n\n1200\n\n1200\n\n1200\n\n1200\n\n1200\n\n1200\n\n1200\n\n1200\n\n1200\n\n1200\n\n1200\n\n1200\n\n1200\n\n1200\n\n1200\n\n"
+        },
+        {
+          "id": 32,
+          "pred": 70123456,
+          "gold": 10,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 265,
+          "n_free": 128,
+          "n_resid": 128,
+          "n_ans": 9,
+          "n_silent": 0,
+          "b": 266,
+          "b_scratch": 256,
+          "n_mask": 137,
+          "mask_cost": 1.1054,
+          "pathwise": 0.5715,
+          "steps": {
+            "free": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 1527.3033,
+              "sum_H": 33.4791,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 884.1927,
+              "sum_H": 65.8206,
+              "sum_removed": 27.4473,
+              "n_changed": 25
+            },
+            "ans": {
+              "n": 9,
+              "n_multi": 9,
+              "sum_logL": 21.4857,
+              "sum_H": 9.6158,
+              "sum_removed": 3.2258,
+              "n_changed": 3
+            }
+          },
+          "text": "Let's break down the problem step by step.\n\n1. **Identify the total distance traveled around the ring:**\n   The car travels a total of 23 meters around the ring.\n\n2. **Identify the distances traveled after each turn:**\n   - After the 1st turn, it travels 5 meters.\n   - After the 2nd turn, it travels 8 meters.\n   - After the 3rd turn, it travels an unknown distance, which we'll call \\( x \\) meters.\n   - After the 4th turn, it exits the tunnel immediately, so it travels 0 meters.\n\n3. $$ 5 + 8 + 0 + 0 + 23 = 23 $$\n   - 5 + 8 + 0 + 0 = 13 (23 - 13 = 10)\n\n4. $$ 5 + 8 + 10 = 23 $$\n   - 5 + 8 + 10 = 23\n\n5. $$ 10 $$\n   - 10 (13 - 3)\n\n6. $$ 10 $$\n   - 10 (13 - 3)\n\n"
+        },
+        {
+          "id": 33,
+          "pred": 34,
+          "gold": 34,
+          "ok": 1,
+          "valid": 1,
+          "n_tok": 259,
+          "n_free": 128,
+          "n_resid": 128,
+          "n_ans": 3,
+          "n_silent": 0,
+          "b": 260,
+          "b_scratch": 256,
+          "n_mask": 131,
+          "mask_cost": 0.3814,
+          "pathwise": 0.1929,
+          "steps": {
+            "free": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 1527.3033,
+              "sum_H": 21.5125,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 884.1927,
+              "sum_H": 16.9184,
+              "sum_removed": 10.2535,
+              "n_changed": 7
+            },
+            "ans": {
+              "n": 3,
+              "n_multi": 3,
+              "sum_logL": 7.0984,
+              "sum_H": 0.2341,
+              "sum_removed": 1.0582,
+              "n_changed": 1
+            }
+          },
+          "text": "Step 1: Identify the quantities needed.\n- Cups of water: 10\n- Cups of flour: 16\n- Teaspoons of salt: 1/2 times the number of cups of flour\n\nStep 2: Calculate the teaspoons of salt.\n- Teaspoons of salt = 1/2 * 16 = 8\n\nStep 3: Calculate the combined total.\n- Combined total = cups of water + cups of flour + teaspoons of salt\n- Combined total = 10 + 16 + 8\n\nStep 4: Add the quantities together.\n- Combined total = 34\n\n34\n\n---\n\n34\n\n34\n\n34\n\n34\n\n34\n\n34\n\n34\n\n34\n\n34\n\n34\n\n34\n\n34\n\n34\n\n34\n\n34\n\n34\n\n34\n\n34\n\n34\n\n34\n\n34\n\n34\n\n34\n\n34\n\n34\n\n34\n\n34\n\n34\n\n34\n\n34\n\n34\n\n34\n\n34\n\n34\n\n34\n\n34\n\n34\n\n34\n\n34\n\n34\n\n"
+        },
+        {
+          "id": 34,
+          "pred": 5250,
+          "gold": 5250,
+          "ok": 1,
+          "valid": 1,
+          "n_tok": 126,
+          "n_free": 121,
+          "n_resid": 0,
+          "n_ans": 5,
+          "n_silent": 0,
+          "b": 127,
+          "b_scratch": 121,
+          "n_mask": 5,
+          "mask_cost": 2.4,
+          "pathwise": 0.0952,
+          "steps": {
+            "free": {
+              "n": 121,
+              "n_multi": 121,
+              "sum_logL": 1443.7789,
+              "sum_H": 23.5299,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 5,
+              "n_multi": 5,
+              "sum_logL": 11.8942,
+              "sum_H": 0.0002,
+              "sum_removed": 1.0,
+              "n_changed": 1
+            }
+          },
+          "text": "Step 1: Identify the amount Ken received.\nKen received $1750.\n\nStep 2: Calculate the amount Tony received.\nTony received twice as much as Ken, so we calculate:\n\\[ 2 \\times 1750 = 3500 \\]\n\nStep 3: Calculate the total amount shared.\nTo find the total amount shared, we add the amounts received by Ken and Tony:\n\\[ 1750 + 3500 = 5250 \\]\n\nTherefore, the total amount of money shared is $5250.\n\n####"
+        },
+        {
+          "id": 35,
+          "pred": 36,
+          "gold": 36,
+          "ok": 1,
+          "valid": 1,
+          "n_tok": 259,
+          "n_free": 128,
+          "n_resid": 128,
+          "n_ans": 3,
+          "n_silent": 0,
+          "b": 260,
+          "b_scratch": 256,
+          "n_mask": 131,
+          "mask_cost": 0.4929,
+          "pathwise": 0.2493,
+          "steps": {
+            "free": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 1527.3033,
+              "sum_H": 20.697,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 884.1927,
+              "sum_H": 9.3713,
+              "sum_removed": 9.3297,
+              "n_changed": 8
+            },
+            "ans": {
+              "n": 3,
+              "n_multi": 3,
+              "sum_logL": 7.0984,
+              "sum_H": 0.0877,
+              "sum_removed": 1.0165,
+              "n_changed": 1
+            }
+          },
+          "text": "Step 1: Determine the number of students who got a final grade below B.\n- 40% of 60 students got a final grade below B.\n- \\( 40\\% \\times 60 = 0.40 \\times 60 = 24 \\) students.\n\nStep 2: Calculate the number of students who got a final grade of B and above.\n- Total students = 60\n- Students below B = 24\n- Students of B and above = Total students - Students below B\n- \\( 60 - 24 = 36 )\n\n36\n\n---\n\n36\n\n36\n\n36\n\n36\n\n36\n\n36\n\n36\n\n36\n\n36\n\n36\n\n36\n\n36\n\n36\n\n36\n\n36\n\n36\n\n36\n\n36\n\n36\n\n36\n\n36\n\n36\n\n36\n\n36\n\n36\n\n36\n\n36\n\n36\n\n36\n\n36\n\n36\n\n36\n\n36\n\n36\n\n36\n\n36\n\n36\n\n36\n\n36\n\n36\n\n36\n\n"
+        },
+        {
+          "id": 36,
+          "pred": 15,
+          "gold": 15,
+          "ok": 1,
+          "valid": 1,
+          "n_tok": 117,
+          "n_free": 114,
+          "n_resid": 0,
+          "n_ans": 3,
+          "n_silent": 0,
+          "b": 118,
+          "b_scratch": 114,
+          "n_mask": 3,
+          "mask_cost": 4.0,
+          "pathwise": 0.1026,
+          "steps": {
+            "free": {
+              "n": 114,
+              "n_multi": 114,
+              "sum_logL": 1360.2545,
+              "sum_H": 14.0136,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 3,
+              "n_multi": 3,
+              "sum_logL": 7.0984,
+              "sum_H": 0.0004,
+              "sum_removed": 1.0,
+              "n_changed": 1
+            }
+          },
+          "text": "Step 1: Determine how much Lisa earned.\n- Lisa earned half of the total $60.\n- Lisa's earnings = $60 / 2 = $30.\n\nStep 2: Determine how much Tommy earned.\n- Tommy earned half of what Lisa earned.\n- Tommy's earnings = $30 / 2 = $15.\n\nStep 3: Calculate the difference between Lisa's and Tommy's earnings.\n- Difference = Lisa's earnings - Tommy's earnings\n- Difference = $30 - $15 = $15.\n\n####"
+        },
+        {
+          "id": 37,
+          "pred": 81515151,
+          "gold": 5,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 265,
+          "n_free": 128,
+          "n_resid": 128,
+          "n_ans": 9,
+          "n_silent": 0,
+          "b": 266,
+          "b_scratch": 256,
+          "n_mask": 137,
+          "mask_cost": 0.5115,
+          "pathwise": 0.2644,
+          "steps": {
+            "free": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 1527.3033,
+              "sum_H": 9.9016,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 884.1927,
+              "sum_H": 19.3258,
+              "sum_removed": 13.4905,
+              "n_changed": 8
+            },
+            "ans": {
+              "n": 9,
+              "n_multi": 9,
+              "sum_logL": 21.4857,
+              "sum_H": 10.0677,
+              "sum_removed": 3.6401,
+              "n_changed": 4
+            }
+          },
+          "text": "Step 1: Calculate the total cost of the hamburgers.\n- 5 pieces of hamburger at $3 each: \\(5 \\times 3 = 15\\) dollars.\n\nStep 2: Calculate the total cost of the French fries.\n- 4 sets of French fries at $1.20 each: \\(4 \\times 1.20 = 4.80\\) dollars.\n\nStep 3: Calculate the total cost of the sodas.\n- 5 cups of soda at $0.50 each: \\(5 \\times 0.50 = 2.50\\) dollars.\n\n* * *\n\n* * *\n\n* * *\n\n* * *\n\n* * *\n\n* * *\n\n* * *\n\n* * *\n\n* * *\n\n* * *\n\n* * *\n\n* * *\n\n* * *\n\n* * *\n\n* * *\n\n* * *\n\n* * *\n\n* * *\n\n* * *\n\n* * *\n\n* * *\n\n* * *\n\n* * *\n\n* * *\n\n* * *\n\n* * *\n\n* * *\n\n* * *\n\n* * *\n\n* * *\n\n* * *\n\n* * *\n\n* * *\n\n* * *\n\n* * *\n\n* * *\n\n* * *\n\n* * *\n\n* * *\n\n* * *\n\n* * *\n\n* * *\n\n* *"
+        },
+        {
+          "id": 38,
+          "pred": 80000000,
+          "gold": 9,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 265,
+          "n_free": 128,
+          "n_resid": 128,
+          "n_ans": 9,
+          "n_silent": 0,
+          "b": 266,
+          "b_scratch": 256,
+          "n_mask": 137,
+          "mask_cost": 0.5381,
+          "pathwise": 0.2782,
+          "steps": {
+            "free": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 1527.3033,
+              "sum_H": 32.8181,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 884.1927,
+              "sum_H": 35.2183,
+              "sum_removed": 13.9302,
+              "n_changed": 10
+            },
+            "ans": {
+              "n": 9,
+              "n_multi": 9,
+              "sum_logL": 21.4857,
+              "sum_H": 6.9282,
+              "sum_removed": 2.2566,
+              "n_changed": 2
+            }
+          },
+          "text": "Step 1: Determine the ratio of tea to water for one cup.\n- Artemis's mom uses 1 ounce of tea for an 8-ounce cup of tea.\n- Therefore, the ratio is 1 ounce of tea for every 8 ounces of water.\n\nStep 2: Calculate the amount of tea needed for one 6-ounce cup of tea.\n- Since the ratio is 1 ounce of tea for 8 ounces of water, we need to find out how much tea is needed for 6 ounces of water.\n- We can set up a proportion: \\(\\frac{1 \\text{ ounce of tea (8-12) 6-12) 12-16) 16-20) 20-24) 24-28) 28-32) 32-36) 36-40) 40-44) 44-48) 48-52) 52-56) 56-60) 60-64) 64-68) 68-72) 72-76) 76-"
+        },
+        {
+          "id": 39,
+          "pred": 0,
+          "gold": 15,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 265,
+          "n_free": 128,
+          "n_resid": 128,
+          "n_ans": 9,
+          "n_silent": 0,
+          "b": 266,
+          "b_scratch": 256,
+          "n_mask": 137,
+          "mask_cost": 0.1795,
+          "pathwise": 0.0928,
+          "steps": {
+            "free": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 1527.3033,
+              "sum_H": 12.6351,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 884.1927,
+              "sum_H": 19.1628,
+              "sum_removed": 5.2698,
+              "n_changed": 4
+            },
+            "ans": {
+              "n": 9,
+              "n_multi": 9,
+              "sum_logL": 21.4857,
+              "sum_H": 0.0196,
+              "sum_removed": 0.0012,
+              "n_changed": 0
+            }
+          },
+          "text": "Step 1: Calculate the total number of pieces of candy Anna gets.\n- Anna gets 14 pieces of candy per house.\n- The first subdivision has 60 houses.\n- Total candy for Anna = 14 pieces/house * 60 houses = 840 pieces.\n\nStep 2: Calculate the total number of pieces of candy Billy gets.\n- Billy gets 11 pieces of candy per house.\n- The second subdivision has 75 houses.\n- Total candy for Billy = 11 pieces/house * 75 houses = 825 pieces.\n\nStep 3: Calculate the 1000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "id": 40,
+          "pred": 1000,
+          "gold": 476,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 261,
+          "n_free": 128,
+          "n_resid": 128,
+          "n_ans": 5,
+          "n_silent": 0,
+          "b": 262,
+          "b_scratch": 256,
+          "n_mask": 133,
+          "mask_cost": 1.0965,
+          "pathwise": 0.5587,
+          "steps": {
+            "free": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 1527.3033,
+              "sum_H": 46.3373,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 884.1927,
+              "sum_H": 59.8165,
+              "sum_removed": 33.6957,
+              "n_changed": 26
+            },
+            "ans": {
+              "n": 5,
+              "n_multi": 5,
+              "sum_logL": 11.8942,
+              "sum_H": 5.011,
+              "sum_removed": 4.1471,
+              "n_changed": 4
+            }
+          },
+          "text": "Step 1: Calculate the cost of the first 10 tickets.\n- Each ticket costs $40.\n- For the first 10 tickets, there is no discount.\n- Total cost for the first 10 tickets = 10 tickets * $40/ticket = $400.\n\nStep 2: Calculate the cost of the additional 2 tickets with a 5% discount.\n- The discount applies to each ticket bought that exceeds 10.\n- There are 2 additional tickets.\n- The discount is 5% of $40, which is $40 * 0.05 = $2.\n- $40 - $2 = $38, (100% - 5% = 95% = 0.95, $40 * 0.95 = $38).\n- 2 * $38 = $76.\n\n  \n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n  \n\n  \n"
+        },
+        {
+          "id": 41,
+          "pred": 500,
+          "gold": 500,
+          "ok": 1,
+          "valid": 1,
+          "n_tok": 102,
+          "n_free": 98,
+          "n_resid": 0,
+          "n_ans": 4,
+          "n_silent": 0,
+          "b": 103,
+          "b_scratch": 98,
+          "n_mask": 4,
+          "mask_cost": 3.0,
+          "pathwise": 0.1176,
+          "steps": {
+            "free": {
+              "n": 98,
+              "n_multi": 98,
+              "sum_logL": 1169.3416,
+              "sum_H": 17.8849,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 4,
+              "n_multi": 4,
+              "sum_logL": 9.4963,
+              "sum_H": 0.0004,
+              "sum_removed": 1.0,
+              "n_changed": 1
+            }
+          },
+          "text": "Step 1: Calculate the total amount Sara spent.\n- Sara's shoes cost $50.\n- Sara's dress costs $200.\n- Total spent by Sara = $50 + $200 = $250.\n\nStep 2: Calculate how much Rachel should budget.\n- Rachel wants to spend twice as much as Sara.\n- Rachel's budget = 2 * Sara's total = 2 * $250 = $500.\n\n####"
+        },
+        {
+          "id": 42,
+          "pred": 0,
+          "gold": 99,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 265,
+          "n_free": 128,
+          "n_resid": 128,
+          "n_ans": 9,
+          "n_silent": 0,
+          "b": 266,
+          "b_scratch": 256,
+          "n_mask": 137,
+          "mask_cost": 0.3477,
+          "pathwise": 0.1798,
+          "steps": {
+            "free": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 1527.3033,
+              "sum_H": 15.9955,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 884.1927,
+              "sum_H": 19.7139,
+              "sum_removed": 8.6965,
+              "n_changed": 8
+            },
+            "ans": {
+              "n": 9,
+              "n_multi": 9,
+              "sum_logL": 21.4857,
+              "sum_H": 2.567,
+              "sum_removed": 2.101,
+              "n_changed": 2
+            }
+          },
+          "text": "Step 1: Calculate the total number of bananas in the 6 piles with 9 hands each.\n- Each hand has 14 bananas.\n- Therefore, each pile has \\(9 \\times 14 = 126\\) bananas.\n- For 6 piles, the total is \\(6 \\times 126 = 756\\) bananas.\n\nStep 2: Calculate the total number of bananas in the remaining 4 piles.\n- Each hand has 9 bananas.\n- Therefore, each pile has \\(12 \\times 9 = 108\\) bananas.\n- For 4 piles, 480,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000"
+        },
+        {
+          "id": 43,
+          "pred": 23052204,
+          "gold": 60,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 265,
+          "n_free": 128,
+          "n_resid": 128,
+          "n_ans": 9,
+          "n_silent": 0,
+          "b": 266,
+          "b_scratch": 256,
+          "n_mask": 137,
+          "mask_cost": 0.5683,
+          "pathwise": 0.2938,
+          "steps": {
+            "free": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 1527.3033,
+              "sum_H": 18.0244,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 884.1927,
+              "sum_H": 20.7416,
+              "sum_removed": 11.0836,
+              "n_changed": 8
+            },
+            "ans": {
+              "n": 9,
+              "n_multi": 9,
+              "sum_logL": 21.4857,
+              "sum_H": 8.3074,
+              "sum_removed": 2.476,
+              "n_changed": 2
+            }
+          },
+          "text": "Let's break down the problem step by step.\n\n1. **First Earthquake:**\n   - Number of buildings that collapsed: 4\n\n2. **Second Earthquake:**\n   - According to the problem, each following earthquake would have double the number of collapsing buildings as the previous one.\n   - Number of buildings that collapsed: \\(4 \\times 2 = 8\\)\n\n3. **Third Earthquake:**\n   - Number of buildings that collapsed: \\(8 \\times 2 = 16\\)\n\n4. **Fourth Earthquake:**\n   - Number of buildings that collapsed: \\(16 \\times 2 = 32)\n\n5. * * * \n\n6. * * * \n\n7. * * * \n\n8. * * * \n\n9. * * * \n\n10. * * * \n\n11. * * * \n\n12. * * * \n\n13. * * * \n\n14. * * * \n\n15. * * * \n\n16. * * * \n\n17. * * * \n\n18. * * * \n\n19. * * * \n\n20. * * * \n\n21. * * * \n\n22. * * * \n\n"
+        },
+        {
+          "id": 44,
+          "pred": 300,
+          "gold": 300,
+          "ok": 1,
+          "valid": 1,
+          "n_tok": 260,
+          "n_free": 128,
+          "n_resid": 128,
+          "n_ans": 4,
+          "n_silent": 0,
+          "b": 261,
+          "b_scratch": 256,
+          "n_mask": 132,
+          "mask_cost": 0.7972,
+          "pathwise": 0.4047,
+          "steps": {
+            "free": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 1527.3033,
+              "sum_H": 10.8686,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 884.1927,
+              "sum_H": 25.1527,
+              "sum_removed": 18.8569,
+              "n_changed": 19
+            },
+            "ans": {
+              "n": 4,
+              "n_multi": 4,
+              "sum_logL": 9.4963,
+              "sum_H": 0.331,
+              "sum_removed": 1.0901,
+              "n_changed": 1
+            }
+          },
+          "text": "Step 1: Calculate the amount spent on food.\n- James spends 30% of his $1000 budget on food.\n- \\( 1000 \\times 0.30 = 300 \\)\n\nStep 2: Calculate the amount spent on accommodation.\n- James spends 15% of his $1000 budget on accommodation.\n- \\( 1000 \\times 0.15 = 150 \\)\n\nStep 3: Calculate the amount spent on entertainment.\n- James spends 25% of his $1000 budget on entertainment.\n- 25% = 0.25\n- 1000 * 0.25 = 250\n\n- 300 (30%)\n- 150 (15%)\n- 250 (25%)\n\n- 300 + 150 + 250 = 700\n\n- 1000 - 700 = 300\n\n- 300\n\n300\n\n300\n\n300\n\n300\n\n300\n\n300\n\n"
+        },
+        {
+          "id": 45,
+          "pred": 13000000,
+          "gold": 99,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 265,
+          "n_free": 128,
+          "n_resid": 128,
+          "n_ans": 9,
+          "n_silent": 0,
+          "b": 266,
+          "b_scratch": 256,
+          "n_mask": 137,
+          "mask_cost": 0.7094,
+          "pathwise": 0.3667,
+          "steps": {
+            "free": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 1527.3033,
+              "sum_H": 10.9832,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 884.1927,
+              "sum_H": 21.79,
+              "sum_removed": 15.5474,
+              "n_changed": 10
+            },
+            "ans": {
+              "n": 9,
+              "n_multi": 9,
+              "sum_logL": 21.4857,
+              "sum_H": 7.9452,
+              "sum_removed": 4.542,
+              "n_changed": 4
+            }
+          },
+          "text": "Step 1: Calculate the cost of the Reese's.\n- They bought 4 bags of Reese's at $9 per bag.\n- Cost of Reese's = 4 bags * $9/bag = $36\n\nStep 2: Calculate the cost of the Snickers.\n- They bought 3 bags of Snickers at $5 per bag.\n- Cost of Snickers = 3 bags * $5/bag = $15\n\nStep 3: Calculate the cost of the Skittles.\n- They bought 5 bags of Skittles at $7 per bag.\n- Cost of Skittles = 5 * $7 = $35\n\n* * *\n\n* * *\n\n* * *\n\n* * *\n\n* * *\n\n* * *\n\n* * *\n\n* * *\n\n* * *\n\n* * *\n\n* * *\n\n* * *\n\n* * *\n\n* * *\n\n* * *\n\n* * *\n\n* * *\n\n* * *\n\n* * *\n\n* * *\n\n* * *\n\n* * *\n\n* * *\n\n* * *\n\n* * *\n\n* * *\n\n* * *\n\n* * *\n\n* * *\n\n* * *\n\n* * *\n\n* * *\n\n* * *\n\n* * *\n\n* * *\n\n* * *\n\n* * *\n\n* * *\n\n* * *\n\n*"
+        },
+        {
+          "id": 46,
+          "pred": 80008000,
+          "gold": 1920,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 265,
+          "n_free": 128,
+          "n_resid": 128,
+          "n_ans": 9,
+          "n_silent": 0,
+          "b": 266,
+          "b_scratch": 256,
+          "n_mask": 137,
+          "mask_cost": 0.3883,
+          "pathwise": 0.2007,
+          "steps": {
+            "free": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 1527.3033,
+              "sum_H": 18.3303,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 884.1927,
+              "sum_H": 13.1915,
+              "sum_removed": 6.6102,
+              "n_changed": 6
+            },
+            "ans": {
+              "n": 9,
+              "n_multi": 9,
+              "sum_logL": 21.4857,
+              "sum_H": 5.7137,
+              "sum_removed": 3.6193,
+              "n_changed": 4
+            }
+          },
+          "text": "Step 1: Calculate the daily practice time for the violin.\nCarolyn practices the violin for three times as long as she practices the piano. Since she practices the piano for 20 minutes a day, the violin practice time is:\n\\[ 20 \\times 3 = 60 \\text{ minutes a day} \\]\n\nStep 2: Calculate the total daily practice time.\nThe total daily practice time is the sum of the piano and violin practice times:\n\\[ 20 + 60 = 80 \\text{ minutes a day} \\]\n\nStep 3: Calculate the weekly practice time.\nCarol  80 80 80 80 80 80 80 80 80 80 80 80 80 80 80 80 80 80 80 80 80 80 80 80 80 80 80 80 80 80 80 80 80 80 80 80 80 80 80 80 80 80 "
+        },
+        {
+          "id": 47,
+          "pred": 0,
+          "gold": 15,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 258,
+          "n_free": 128,
+          "n_resid": 128,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 259,
+          "b_scratch": 256,
+          "n_mask": 130,
+          "mask_cost": 0.8733,
+          "pathwise": 0.44,
+          "steps": {
+            "free": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 1527.3033,
+              "sum_H": 18.6171,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 884.1927,
+              "sum_H": 17.6829,
+              "sum_removed": 18.5212,
+              "n_changed": 19
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 1.2093,
+              "sum_removed": 1.8425,
+              "n_changed": 2
+            }
+          },
+          "text": "Step 1: Calculate the time to download the first 60 megabytes.\n- The download rate for the first 60 megabytes is 5 megabytes per second.\n- Time = Size / Rate = 60 MB / 5 MB/s = 12 seconds.\n\nStep 2: Calculate the remaining size to be downloaded.\n- Total size = 90 MB\n- Size downloaded in the first part = 60 MB\n- Remaining size = 90 MB - 60 MB = 30 MB\n\nStep 3: Calculate the time to download the remaining 30 megabytes.\n- 30 / 10 = 3.0\n\n---\n12 (12) + 3 (3) = 15\n\n15\n\n15\n\n15\n\n15\n\n15\n\n15\n\n15\n\n15\n\n15\n\n15\n\n15\n\n15\n\n15\n\n15\n\n15\n\n15\n\n15\n\n15\n\n15\n\n15\n\n15\n\n15\n\n15\n\n15\n\n15\n\n15\n\n15\n\n15\n\n15\n\n15\n\n15\n\n15"
+        },
+        {
+          "id": 48,
+          "pred": 0,
+          "gold": 10,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 265,
+          "n_free": 128,
+          "n_resid": 128,
+          "n_ans": 9,
+          "n_silent": 0,
+          "b": 266,
+          "b_scratch": 256,
+          "n_mask": 137,
+          "mask_cost": 0.2063,
+          "pathwise": 0.1066,
+          "steps": {
+            "free": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 1527.3033,
+              "sum_H": 26.2841,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 884.1927,
+              "sum_H": 26.0643,
+              "sum_removed": 7.7871,
+              "n_changed": 7
+            },
+            "ans": {
+              "n": 9,
+              "n_multi": 9,
+              "sum_logL": 21.4857,
+              "sum_H": 0.1627,
+              "sum_removed": 0.0138,
+              "n_changed": 0
+            }
+          },
+          "text": "Step 1: Identify the number of digits Carlos memorized.\n- We know Mina memorized 24 digits of pi, and Mina memorized six times as many digits as Carlos.\n- Let \\( C \\) represent the number of digits Carlos memorized.\n- Therefore, \\( 6C = 24 \\).\n\nStep 2: Solve for \\( C \\).\n- \\( 6C = 24 \\)\n- \\( C = \\frac{24}{6} \\)\n- \\( C = 4 \\)\n\nCarlos memorized 4 digits of pi.\n\nStep 3: Determine the number of 1000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "id": 49,
+          "pred": 48,
+          "gold": 48,
+          "ok": 1,
+          "valid": 1,
+          "n_tok": 109,
+          "n_free": 106,
+          "n_resid": 0,
+          "n_ans": 3,
+          "n_silent": 0,
+          "b": 110,
+          "b_scratch": 106,
+          "n_mask": 3,
+          "mask_cost": 4.0001,
+          "pathwise": 0.1101,
+          "steps": {
+            "free": {
+              "n": 106,
+              "n_multi": 106,
+              "sum_logL": 1264.798,
+              "sum_H": 13.657,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 3,
+              "n_multi": 3,
+              "sum_logL": 7.0984,
+              "sum_H": 0.0017,
+              "sum_removed": 1.0002,
+              "n_changed": 1
+            }
+          },
+          "text": "Step 1: Determine how many shells Ben collected.\n- Laurie collected 36 shells.\n- Ben collected a third of what Laurie did.\n- Therefore, Ben collected \\( \\frac{1}{3} \\times 36 = 12 \\) shells.\n\nStep 2: Determine how many shells Alan collected.\n- Alan collected four times as many shells as Ben did.\n- Since Ben collected 12 shells, Alan collected \\( 4 \\times 12 = 48 \\) shells.\n\n####"
+        },
+        {
+          "id": 50,
+          "pred": 10000000,
+          "gold": 5,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 265,
+          "n_free": 128,
+          "n_resid": 128,
+          "n_ans": 9,
+          "n_silent": 0,
+          "b": 266,
+          "b_scratch": 256,
+          "n_mask": 137,
+          "mask_cost": 0.5035,
+          "pathwise": 0.2603,
+          "steps": {
+            "free": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 1527.3033,
+              "sum_H": 30.8692,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 884.1927,
+              "sum_H": 21.3021,
+              "sum_removed": 8.9253,
+              "n_changed": 7
+            },
+            "ans": {
+              "n": 9,
+              "n_multi": 9,
+              "sum_logL": 21.4857,
+              "sum_H": 11.8546,
+              "sum_removed": 4.9058,
+              "n_changed": 4
+            }
+          },
+          "text": "Step 1: Calculate the total cost of baseball supplies for the season.\n- Gerald spends $100 a month on baseball supplies.\n- His season is 4 months long.\n- Total cost = $100/month * 4 months = $400.\n\nStep 2: Determine the number of months he has to save.\n- His baseball season is 4 months long.\n- There are 12 months in a year.\n- Months not playing baseball = 12 months - 4 months = 8 months.\n\nStep 3: Calculate the total amount he needs to save.\n- Total amount needed = $400.\n\n- \n- \n\n- \n\n- \n\n- \n\n- \n\n- \n\n- \n\n- \n\n- \n\n- \n\n- \n\n- \n\n- \n\n- \n\n- \n\n- \n\n- \n\n- \n\n- \n\n- \n\n- \n\n- \n\n- \n\n- \n\n- \n\n- \n\n- \n\n- \n\n- \n\n- \n\n- \n\n- \n\n- \n\n- \n\n- \n\n- \n\n- \n\n- \n\n- \n\n- \n\n- \n\n- \n\n- \n\n- \n\n- \n\n- \n\n- \n\n- \n\n- \n\n- \n\n- \n\n- \n\n- \n\n- \n\n- \n\n- \n\n- \n\n- \n\n- \n\n- \n\n-"
+        },
+        {
+          "id": 51,
+          "pred": 160,
+          "gold": 160,
+          "ok": 1,
+          "valid": 1,
+          "n_tok": 260,
+          "n_free": 128,
+          "n_resid": 128,
+          "n_ans": 4,
+          "n_silent": 0,
+          "b": 261,
+          "b_scratch": 256,
+          "n_mask": 132,
+          "mask_cost": 0.9235,
+          "pathwise": 0.4689,
+          "steps": {
+            "free": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 1527.3033,
+              "sum_H": 15.0217,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 884.1927,
+              "sum_H": 50.6164,
+              "sum_removed": 23.7528,
+              "n_changed": 18
+            },
+            "ans": {
+              "n": 4,
+              "n_multi": 4,
+              "sum_logL": 9.4963,
+              "sum_H": 3.638,
+              "sum_removed": 2.9758,
+              "n_changed": 3
+            }
+          },
+          "text": "Step 1: Calculate the area of the fabric used for the living room curtains.\n- The dimensions are 4 feet by 6 feet.\n- Area = length \u00d7 width = 4 feet \u00d7 6 feet = 24 square feet.\n\nStep 2: Calculate the area of the fabric used for the bedroom curtains.\n- The dimensions are 2 feet by 4 feet.\n- Area = length \u00d7 width = 2 feet \u00d7 4 feet = 8 square feet.\n\nStep 3: Calculate the total area of fabric used.\n- Total area used = area for living room + area for bedroom = 24 square + 8 = 32.\n\n  \n  \n  32\n\n  \n\n  \n  32\n\n  \n\n  \n\n  \n\n  \n\n  \n\n  \n\n  \n\n  \n\n  \n\n  \n\n  \n\n  \n\n  \n\n  \n\n  \n\n  \n\n  \n\n  \n\n  \n\n  \n\n  \n\n  \n\n  \n\n  \n\n  \n\n  \n\n  \n\n  \n\n  \n\n  \n\n  \n\n  \n\n  \n\n  \n\n  \n\n  \n\n  \n\n  \n\n  \n\n  \n\n  \n\n  \n\n  \n\n  \n\n  \n\n  \n\n  \n\n  \n\n  \n\n  \n\n  \n\n  \n\n  \n\n  \n\n  \n\n  \n\n  \n\n  \n\n  \n\n  \n\n  \n\n  \n\n  \n\n  \n\n  \n\n  \n\n  \n\n  \n\n  \n\n  \n\n  \n\n  \n\n  \n\n  \n\n  \n\n  \n\n  \n\n  \n\n  \n\n  \n\n  \n\n  \n\n  \n\n  \n\n  \n\n  \n\n  \n\n  \n\n  \n\n  \n\n  \n\n  \n\n  \n\n  \n\n  \n\n  \n\n  \n\n  \n\n  \n\n  \n\n  \n\n  \n\n  \n\n  \n\n  \n\n  \n\n"
+        },
+        {
+          "id": 52,
+          "pred": 0,
+          "gold": 5,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 265,
+          "n_free": 128,
+          "n_resid": 128,
+          "n_ans": 9,
+          "n_silent": 0,
+          "b": 266,
+          "b_scratch": 256,
+          "n_mask": 137,
+          "mask_cost": 0.4121,
+          "pathwise": 0.213,
+          "steps": {
+            "free": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 1527.3033,
+              "sum_H": 27.2171,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 884.1927,
+              "sum_H": 41.3601,
+              "sum_removed": 9.6168,
+              "n_changed": 8
+            },
+            "ans": {
+              "n": 9,
+              "n_multi": 9,
+              "sum_logL": 21.4857,
+              "sum_H": 7.4735,
+              "sum_removed": 3.3083,
+              "n_changed": 2
+            }
+          },
+          "text": "Let's denote the number of pencils in each box as \\( x \\).\n\n1. Arnel had 10 boxes of pencils, so the total number of pencils he had is \\( 10x \\).\n2. He kept 10 pencils for himself, so the number of pencils left to share with his friends is \\( 10x - 10 \\).\n3. He shared these pencils equally among his five friends, and each friend got 8 pencils. Therefore, the total number of pencils shared is \\( 5 \\times 8 = 40 \\).\n\nWe can set up the equation based on the 2000+1000=3000+1000=4000+1000=5000+1000=6000+1000=7000+1000=8000+1000=9000+1000=10000+1000=11000+1000=12000+1000=13000+1000=140"
+        },
+        {
+          "id": 53,
+          "pred": 10000000,
+          "gold": 36,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 265,
+          "n_free": 128,
+          "n_resid": 128,
+          "n_ans": 9,
+          "n_silent": 0,
+          "b": 266,
+          "b_scratch": 256,
+          "n_mask": 137,
+          "mask_cost": 0.3592,
+          "pathwise": 0.1857,
+          "steps": {
+            "free": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 1527.3033,
+              "sum_H": 9.0213,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 884.1927,
+              "sum_H": 38.9198,
+              "sum_removed": 6.5311,
+              "n_changed": 5
+            },
+            "ans": {
+              "n": 9,
+              "n_multi": 9,
+              "sum_logL": 21.4857,
+              "sum_H": 12.8793,
+              "sum_removed": 3.917,
+              "n_changed": 3
+            }
+          },
+          "text": "Step 1: Calculate the total cost of ice cream.\n- Caleb bought 10 cartons of ice cream.\n- Each carton of ice cream costs $4.\n- Total cost of ice cream = 10 cartons * $4/carton = $40.\n\nStep 2: Calculate the total cost of frozen yoghurt.\n- Caleb bought 4 cartons of frozen yoghurt.\n- Each carton of frozen yoghurt costs $1.\n- Total cost of frozen yoghurt = 4 cartons * $1/carton = $4.\n\nStep 3: Calculate the difference in cost.\n- $40 (//===//=//=//=//=//=//=//=//=//=//=//=//=//=//=//=//=//=//=//=//=//=//=//=//=//=//=//=//=//=//=//=//=//=//=//=//=//=//=//=//=//=//=//=//=//=//=//=//=//=//=//=//=//=//=//=//=//=//=//=//=//"
+        },
+        {
+          "id": 54,
+          "pred": 0,
+          "gold": 11,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 265,
+          "n_free": 128,
+          "n_resid": 128,
+          "n_ans": 9,
+          "n_silent": 0,
+          "b": 266,
+          "b_scratch": 256,
+          "n_mask": 137,
+          "mask_cost": 0.5306,
+          "pathwise": 0.2743,
+          "steps": {
+            "free": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 1527.3033,
+              "sum_H": 16.1232,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 884.1927,
+              "sum_H": 21.1127,
+              "sum_removed": 15.0118,
+              "n_changed": 15
+            },
+            "ans": {
+              "n": 9,
+              "n_multi": 9,
+              "sum_logL": 21.4857,
+              "sum_H": 0.94,
+              "sum_removed": 1.1971,
+              "n_changed": 1
+            }
+          },
+          "text": "Step 1: Calculate the cost of the milkshake.\nLeah spent a seventh of her $28 on a milkshake.\n\\[ \\text{Cost of milkshake} = \\frac{28}{7} = 4 \\text{ dollars} \\]\n\nStep 2: Calculate the remaining money after buying the milkshake.\n\\[ \\text{Remaining money} = 28 - 4 = 24 \\text{ dollars} \\]\n\nStep 3: Calculate the amount put into the savings account.\nLeah put half of the remaining money into her savings account.\n\\[ \\text{Amount in savings} = 24 / 2 = 12 12.000000000000002 12.000000000000002 12.000000000000002 12.000000000000002 12.000000000000002 12.000000000000002 12"
+        },
+        {
+          "id": 55,
+          "pred": 75,
+          "gold": 75,
+          "ok": 1,
+          "valid": 1,
+          "n_tok": 259,
+          "n_free": 128,
+          "n_resid": 128,
+          "n_ans": 3,
+          "n_silent": 0,
+          "b": 260,
+          "b_scratch": 256,
+          "n_mask": 131,
+          "mask_cost": 0.7777,
+          "pathwise": 0.3933,
+          "steps": {
+            "free": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 1527.3033,
+              "sum_H": 9.4305,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 884.1927,
+              "sum_H": 19.4327,
+              "sum_removed": 13.9407,
+              "n_changed": 13
+            },
+            "ans": {
+              "n": 3,
+              "n_multi": 3,
+              "sum_logL": 7.0984,
+              "sum_H": 0.933,
+              "sum_removed": 1.9956,
+              "n_changed": 2
+            }
+          },
+          "text": "Step 1: Calculate the total number of flowers.\n- Roses: 25\n- Tulips: 40\n- Daisies: 35\nTotal flowers = 25 + 40 + 35 = 100\n\nStep 2: Calculate the number of flowers that are not roses.\nNumber of flowers that are not roses = Total flowers - Number of roses\n= 100 - 25 = 75\n\nStep 3: Calculate the percentage of flowers that are not roses.\nPercentage of flowers that are not roses = (Number of flowers that are not roses / \n                                           * 100)\n= (75 / 100) * 100 = 75%\n\n75% \n\n---\n\n75% \n\n---\n\n75% \n\n---\n\n75% \n\n---\n\n75% \n\n---\n\n75% \n\n---\n\n75% \n\n---\n\n75% \n\n---\n\n75% \n\n---\n\n75% \n\n---\n\n75% \n\n---\n\n75% \n\n---\n\n75% \n\n---\n\n75% \n\n---\n\n75% \n\n---\n\n75% \n\n---\n\n75% \n\n---\n\n75% \n\n---\n\n75% \n\n---\n\n75% \n\n"
+        },
+        {
+          "id": 56,
+          "pred": 5,
+          "gold": 45,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 258,
+          "n_free": 128,
+          "n_resid": 128,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 259,
+          "b_scratch": 256,
+          "n_mask": 130,
+          "mask_cost": 0.6542,
+          "pathwise": 0.3296,
+          "steps": {
+            "free": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 1527.3033,
+              "sum_H": 24.9183,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 884.1927,
+              "sum_H": 18.4128,
+              "sum_removed": 13.7317,
+              "n_changed": 14
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 0.0021,
+              "sum_removed": 0.9999,
+              "n_changed": 1
+            }
+          },
+          "text": "Step 1: Convert the total time Leo spent on his assignment into minutes.\n2 hours = 2 \u00d7 60 minutes = 120 minutes\n\nStep 2: Calculate the time spent on the second part of the assignment.\nIt took Leo twice as long to finish the second part as the first part.\nTime for the first part = 25 minutes\nTime for the second part = 2 \u00d7 25 minutes = 50 minutes\n\nStep 3: Calculate the total time spent on the first and second parts.\nTotal time for the first and second parts = 25 minutes + 50 = 75\n\n---\n\n75 + (30) = 105\n\n120 - 75 = 45\n\n45\n\n45\n\n45\n\n45\n\n45\n\n45\n\n45\n\n45\n\n45\n\n45\n\n45\n\n45\n\n45\n\n45\n\n45\n\n45\n\n45\n\n45\n\n45\n\n45\n\n45\n\n45\n\n45\n\n45\n\n45\n\n45\n\n45\n\n45\n\n45\n\n45\n\n45\n\n45\n\n4"
+        },
+        {
+          "id": 57,
+          "pred": 0,
+          "gold": 2,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 265,
+          "n_free": 128,
+          "n_resid": 128,
+          "n_ans": 9,
+          "n_silent": 0,
+          "b": 266,
+          "b_scratch": 256,
+          "n_mask": 137,
+          "mask_cost": 0.5737,
+          "pathwise": 0.2966,
+          "steps": {
+            "free": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 1527.3033,
+              "sum_H": 14.2665,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 884.1927,
+              "sum_H": 32.2301,
+              "sum_removed": 12.3258,
+              "n_changed": 10
+            },
+            "ans": {
+              "n": 9,
+              "n_multi": 9,
+              "sum_logL": 21.4857,
+              "sum_H": 6.146,
+              "sum_removed": 2.9669,
+              "n_changed": 3
+            }
+          },
+          "text": "Step 1: Calculate the amount of butter used for chocolate chip cookies.\nLiza used one-half of the 10 kilograms of butter for chocolate chip cookies.\n\\[ \\frac{1}{2} \\times 10 = 5 \\text{ kilograms} \\]\n\nStep 2: Calculate the amount of butter remaining after making chocolate chip cookies.\n\\[ 10 - 5 = 5 \\text{ kilograms} \\]\n\nStep 3: Calculate the amount of butter used for peanut butter cookies.\nLiza used one-fifth of the original 10 kilograms of butter for peanut butter cookies.\n\\[ \\frac{10 - 5 + 5 - 5/5 = 5 - 1 = 4 - 1 = 3 - 1 = 2 - 1 = 1 - 1 = 0 - 1 = -1 + 1 = 0 - 1 = -1 + 1 = 0 - 1 = -1 + 1 = 0 - 1 = -1 + 1 = 0 - 1 = -1 + 1 = 0 - 1 = -1 + 1 = 0 - 1 = -1 + 1 ="
+        },
+        {
+          "id": 58,
+          "pred": 32000000,
+          "gold": 320,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 265,
+          "n_free": 128,
+          "n_resid": 128,
+          "n_ans": 9,
+          "n_silent": 0,
+          "b": 266,
+          "b_scratch": 256,
+          "n_mask": 137,
+          "mask_cost": 0.606,
+          "pathwise": 0.3133,
+          "steps": {
+            "free": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 1527.3033,
+              "sum_H": 30.1822,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 884.1927,
+              "sum_H": 19.691,
+              "sum_removed": 12.1421,
+              "n_changed": 12
+            },
+            "ans": {
+              "n": 9,
+              "n_multi": 9,
+              "sum_logL": 21.4857,
+              "sum_H": 5.8205,
+              "sum_removed": 3.0065,
+              "n_changed": 2
+            }
+          },
+          "text": "Step 1: Calculate the number of students receiving $6 allowance.\n- 2/3 of the 60 students receive $6 allowance.\n- Number of students receiving $6 = \\( \\frac{2}{3} \\times 60 = 40 \\) students.\n\nStep 2: Calculate the number of students receiving $4 allowance.\n- The rest of the students receive $4 allowance.\n- Number of students receiving $4 = Total students - Students receiving $6 = 60 - 40 = 20 students.\n\nStep 3: Calculate the total amount of money received by students receiving $6.\n- 40 * $6 = $240.\n\n- 20 * $4 = $80.\n\n- $240 + $80 = $320.\n\n- 320 + 0 = 320.\n\n- 320 + 0 = 320.\n\n- 320 + 0 = 320.\n\n- 320 + 0 = 320.\n\n- 320 + 0 = 320.\n\n- 320 + 0 = 320.\n\n- "
+        },
+        {
+          "id": 59,
+          "pred": 15015015,
+          "gold": 120,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 265,
+          "n_free": 128,
+          "n_resid": 128,
+          "n_ans": 9,
+          "n_silent": 0,
+          "b": 266,
+          "b_scratch": 256,
+          "n_mask": 137,
+          "mask_cost": 0.502,
+          "pathwise": 0.2595,
+          "steps": {
+            "free": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 1527.3033,
+              "sum_H": 12.91,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 884.1927,
+              "sum_H": 22.8595,
+              "sum_removed": 10.3431,
+              "n_changed": 11
+            },
+            "ans": {
+              "n": 9,
+              "n_multi": 9,
+              "sum_logL": 21.4857,
+              "sum_H": 7.1418,
+              "sum_removed": 4.1513,
+              "n_changed": 4
+            }
+          },
+          "text": "Let's break down the problem step by step:\n\n1. **First Hour:**\n   - Joanne collected 15 coins.\n   - Total coins after the first hour: \\(15\\).\n\n2. **Second Hour:**\n   - Joanne collected 35 coins.\n   - Total coins after the second hour: \\(15 + 35 = 50\\).\n\n3. **Third Hour:**\n   - Joanne collected another 35 coins.\n   - Total coins after the third hour: \\(50 + 35 = 85\\).\n\n4. **Fourth Hour:**\n   - -150 - 15 = -165\n   - -150 - 15 = -165\n   - -150 - 15 = -165\n   - -150 - 15 = -165\n   - -150 - 15 = -165\n   - -150 - 15 = -165\n   - -150 - 15 = -165\n   - -150 - 15 = -165\n  "
+        },
+        {
+          "id": 60,
+          "pred": 0,
+          "gold": 96,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 265,
+          "n_free": 128,
+          "n_resid": 128,
+          "n_ans": 9,
+          "n_silent": 0,
+          "b": 266,
+          "b_scratch": 256,
+          "n_mask": 137,
+          "mask_cost": 0.8438,
+          "pathwise": 0.4362,
+          "steps": {
+            "free": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 1527.3033,
+              "sum_H": 17.8755,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 884.1927,
+              "sum_H": 25.4376,
+              "sum_removed": 17.8844,
+              "n_changed": 14
+            },
+            "ans": {
+              "n": 9,
+              "n_multi": 9,
+              "sum_logL": 21.4857,
+              "sum_H": 5.3672,
+              "sum_removed": 3.165,
+              "n_changed": 3
+            }
+          },
+          "text": "Step 1: Calculate the total number of games.\n- Each daughter has 8 games.\n- Total games = 8 games/daughter \u00d7 2 daughters = 16 games.\n\nStep 2: Calculate the total practice hours.\n- Each team practices 4 hours for every game.\n- Total practice hours = 4 hours/game \u00d7 16 games = 64 hours.\n\nStep 3: Calculate the total game hours.\n- Each game lasts for 2 hours.\n- Total game hours = 2 hours/game \u00d7 16 games = 32 hours.\n\nStep 4: Calculate the total hours spent at (1) + (2).\n- 64 (16 * 4) + 32 (16 * 2) = 96.\n\n96\n\n---\n\n96\n\n---\n\n96\n\n---\n\n96\n\n---\n\n96\n\n---\n\n96\n\n---\n\n96\n\n---\n\n96\n\n---\n\n96\n\n---\n\n96\n\n---\n\n96\n\n---\n\n96\n\n---\n\n96\n\n---\n\n96\n\n---\n\n96\n\n---\n\n96\n\n---\n\n96\n\n---\n\n96\n\n---\n\n96\n\n---\n\n96\n\n---\n\n96\n\n---\n\n96\n\n---\n\n96\n\n---\n\n96"
+        },
+        {
+          "id": 61,
+          "pred": 40040040,
+          "gold": 200,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 265,
+          "n_free": 128,
+          "n_resid": 128,
+          "n_ans": 9,
+          "n_silent": 0,
+          "b": 266,
+          "b_scratch": 256,
+          "n_mask": 137,
+          "mask_cost": 0.4956,
+          "pathwise": 0.2562,
+          "steps": {
+            "free": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 1527.3033,
+              "sum_H": 20.8153,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 884.1927,
+              "sum_H": 14.5513,
+              "sum_removed": 12.8036,
+              "n_changed": 10
+            },
+            "ans": {
+              "n": 9,
+              "n_multi": 9,
+              "sum_logL": 21.4857,
+              "sum_H": 1.9419,
+              "sum_removed": 2.1907,
+              "n_changed": 2
+            }
+          },
+          "text": "Let's break down the problem step by step.\n\n1. **Total weight the bear needs to gain**: 1000 pounds.\n\n2. **Weight gained from berries**:\n   - The bear gained a fifth of the weight it needed from berries.\n   - So, the weight gained from berries = \\(\\frac{1}{5} \\times 1000 = 200\\) pounds.\n\n3. **Weight gained from acorns**:\n   - The bear gained twice the amount it gained from berries from acorns.\n   - So, the weight gained from acorns = \\(2 \\times 200 = 400) 400) 400) 400) 400) 400) 400) 400) 400) 400) 400) 400) 400) 400) 400) 400) 400) 400) 400) 400) 400) 400) 400) 400) 400)"
+        },
+        {
+          "id": 62,
+          "pred": 14,
+          "gold": 15,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 259,
+          "n_free": 128,
+          "n_resid": 128,
+          "n_ans": 3,
+          "n_silent": 0,
+          "b": 260,
+          "b_scratch": 256,
+          "n_mask": 131,
+          "mask_cost": 0.4444,
+          "pathwise": 0.2248,
+          "steps": {
+            "free": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 1527.3033,
+              "sum_H": 13.9393,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 884.1927,
+              "sum_H": 25.0613,
+              "sum_removed": 10.0758,
+              "n_changed": 9
+            },
+            "ans": {
+              "n": 3,
+              "n_multi": 3,
+              "sum_logL": 7.0984,
+              "sum_H": 0.0538,
+              "sum_removed": 1.0001,
+              "n_changed": 1
+            }
+          },
+          "text": "Step 1: Calculate the total amount of oil in the 10 cans.\n10 cans * 8 liters/can = 80 liters\n\nStep 2: Subtract the amount of oil in the 10 cans from the total amount of oil to find the amount in the remaining cans.\n290 liters - 80 liters = 210 liters\n\nStep 3: Calculate the number of remaining cans.\n24 cans - 10 cans = 14 cans\n\nStep 4: Divide the amount of oil in the remaining cans by the number of remaining cans to find how much oil each, 14, 14-10=14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, "
+        },
+        {
+          "id": 63,
+          "pred": 30000000,
+          "gold": 59,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 265,
+          "n_free": 128,
+          "n_resid": 128,
+          "n_ans": 9,
+          "n_silent": 0,
+          "b": 266,
+          "b_scratch": 256,
+          "n_mask": 137,
+          "mask_cost": 0.7579,
+          "pathwise": 0.3918,
+          "steps": {
+            "free": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 1527.3033,
+              "sum_H": 15.2213,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 884.1927,
+              "sum_H": 55.2313,
+              "sum_removed": 17.4813,
+              "n_changed": 17
+            },
+            "ans": {
+              "n": 9,
+              "n_multi": 9,
+              "sum_logL": 21.4857,
+              "sum_H": 4.4941,
+              "sum_removed": 3.9525,
+              "n_changed": 4
+            }
+          },
+          "text": "Step 1: Calculate the total number of situps Shawna aimed to do.\nShawna's goal is 30 situps.\n\nStep 2: Calculate the number of situps Shawna did on Monday.\nShawna did 12 situps on Monday.\n\nStep 3: Calculate the number of situps Shawna did on Tuesday.\nShawna did 19 situps on Tuesday.\n\nStep 4: Calculate the total number of situps Shawna did on Monday and Tuesday.\nTotal situps done = 12 (Monday) + 19 (Tuesday) = 31 situps.\n\n- *31* (12 + 19) - *30* (31 - 30) = 1\n\n- *1* (30 - (12 + 19)) = 1\n\n- *1* (30 - 31) = -1\n\n- *1* (31 - 30) = 1\n\n- *1* (30 - 31 + 30) = 1\n\n- *1* (30 - 31 + 30) = 1\n\n- *1* ("
+        },
+        {
+          "id": 64,
+          "pred": 15000000,
+          "gold": 840,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 265,
+          "n_free": 128,
+          "n_resid": 128,
+          "n_ans": 9,
+          "n_silent": 0,
+          "b": 266,
+          "b_scratch": 256,
+          "n_mask": 137,
+          "mask_cost": 0.4167,
+          "pathwise": 0.2154,
+          "steps": {
+            "free": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 1527.3033,
+              "sum_H": 22.0676,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 884.1927,
+              "sum_H": 8.3774,
+              "sum_removed": 5.0121,
+              "n_changed": 4
+            },
+            "ans": {
+              "n": 9,
+              "n_multi": 9,
+              "sum_logL": 21.4857,
+              "sum_H": 4.805,
+              "sum_removed": 2.993,
+              "n_changed": 3
+            }
+          },
+          "text": "Step 1: Calculate James' hourly wage at his second job.\n- James earns 20% less at his second job.\n- 20% of $20 is \\(0.20 \\times 20 = 4\\).\n- Therefore, his hourly wage at the second job is \\(20 - 4 = 16\\) dollars.\n\nStep 2: Calculate the number of hours James works at his second job.\n- He works half as many hours at his second job as at his main job.\n- He works 30 hours at his main job.\n- Therefore, he works \\(30 / 2 = 15) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) )"
+        },
+        {
+          "id": 65,
+          "pred": 28,
+          "gold": 558,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 259,
+          "n_free": 128,
+          "n_resid": 128,
+          "n_ans": 3,
+          "n_silent": 0,
+          "b": 260,
+          "b_scratch": 256,
+          "n_mask": 131,
+          "mask_cost": 0.5014,
+          "pathwise": 0.2536,
+          "steps": {
+            "free": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 1527.3033,
+              "sum_H": 29.7582,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 884.1927,
+              "sum_H": 30.9091,
+              "sum_removed": 11.8288,
+              "n_changed": 11
+            },
+            "ans": {
+              "n": 3,
+              "n_multi": 3,
+              "sum_logL": 7.0984,
+              "sum_H": 0.0879,
+              "sum_removed": 1.0,
+              "n_changed": 1
+            }
+          },
+          "text": "Step 1: Calculate the earnings from mowing lawns.\n- Lee charges $33 per lawn.\n- He mowed 16 lawns.\n- Therefore, the earnings from mowing lawns = $33 * 16.\n\nStep 2: Calculate the total tips received.\n- Three customers each gave him a $10 tip.\n- Therefore, the total tips = $10 * 3.\n\nStep 3: Calculate the total earnings.\n- Total earnings = Earnings from mowing lawns + Total tips.\n\nLet's do the calculations:\n\nStep 1: Earnings from mowing lawns = $33 * 16 = $528.\n   \n   (33 * 16 = 528)\n\n   - 33 * 16 = 528\n\n   (33 * 16 = 528)\n\n   - 33 * 16 = 528\n\n   (33 * 16 = 528)\n\n   - 33 * 16 = 528\n\n   (33 * 16 = 528)\n\n   - 33 * 16 = 5"
+        },
+        {
+          "id": 66,
+          "pred": 4,
+          "gold": 520,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 258,
+          "n_free": 128,
+          "n_resid": 128,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 259,
+          "b_scratch": 256,
+          "n_mask": 130,
+          "mask_cost": 0.5786,
+          "pathwise": 0.2915,
+          "steps": {
+            "free": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 1527.3033,
+              "sum_H": 25.0005,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 884.1927,
+              "sum_H": 29.6979,
+              "sum_removed": 10.5717,
+              "n_changed": 10
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 0.9201,
+              "sum_removed": 1.9901,
+              "n_changed": 2
+            }
+          },
+          "text": "Step 1: Calculate the down payment.\n- The laptop costs $1000.\n- The down payment is 20% of $1000.\n- Down payment = 20% of $1000 = 0.20 * $1000 = $200.\n\nStep 2: Add the additional $20 Tara wants to pay for the down payment.\n- Total down payment = $200 + $20 = $220.\n\nStep 3: Calculate the remaining balance after the down payment.\n- Remaining balance = Total cost - Total down payment = $1000 - $220 = $780.\n\n---\n\n*4* (4) * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * *"
+        },
+        {
+          "id": 67,
+          "pred": 10000000,
+          "gold": 6,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 20,
+          "n_free": 11,
+          "n_resid": 0,
+          "n_ans": 9,
+          "n_silent": 0,
+          "b": 21,
+          "b_scratch": 11,
+          "n_mask": 9,
+          "mask_cost": 3.6593,
+          "pathwise": 1.6467,
+          "steps": {
+            "free": {
+              "n": 11,
+              "n_multi": 11,
+              "sum_logL": 131.2526,
+              "sum_H": 5.2604,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 9,
+              "n_multi": 9,
+              "sum_logL": 21.4857,
+              "sum_H": 11.6626,
+              "sum_removed": 5.6818,
+              "n_changed": 6
+            }
+          },
+          "text": "Let's break down the problem step by step.\n\n####"
+        },
+        {
+          "id": 68,
+          "pred": 0,
+          "gold": 90,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 265,
+          "n_free": 128,
+          "n_resid": 128,
+          "n_ans": 9,
+          "n_silent": 0,
+          "b": 266,
+          "b_scratch": 256,
+          "n_mask": 137,
+          "mask_cost": 0.9084,
+          "pathwise": 0.4696,
+          "steps": {
+            "free": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 1527.3033,
+              "sum_H": 39.0853,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 884.1927,
+              "sum_H": 48.4564,
+              "sum_removed": 22.5928,
+              "n_changed": 23
+            },
+            "ans": {
+              "n": 9,
+              "n_multi": 9,
+              "sum_logL": 21.4857,
+              "sum_H": 10.6267,
+              "sum_removed": 4.9897,
+              "n_changed": 4
+            }
+          },
+          "text": "Step 1: Understand the ratio and total number of coins.\nThe ratio of coins that Elsa has to that which Amalie has is 10:45. This can be simplified to 2:9 since both numbers are divisible by 5.\n\nStep 2: Calculate the total parts of the ratio.\nThe total parts of the ratio are 2 (for Elsa) + 9 (for Amalie) = 11 parts.\n\nStep 3: Determine the value of one part.\nSince the total number of coins is 440, and the total parts of the ratio are 11, one part = 440 / 11 = 40.\n\n- 11 (11) = 440\n- 2 (2) = 80 (11 * 2 / 11 = 80)\n- 9 (9) = 360 (11 * 9 / 11 = 360)\n\n- 80 (80) = 2 (2 * 40)\n- 360 (360) = 9 (9 * 40)\n\n- 2 (2) = 80"
+        },
+        {
+          "id": 69,
+          "pred": 0,
+          "gold": 49,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 265,
+          "n_free": 128,
+          "n_resid": 128,
+          "n_ans": 9,
+          "n_silent": 0,
+          "b": 266,
+          "b_scratch": 256,
+          "n_mask": 137,
+          "mask_cost": 0.6617,
+          "pathwise": 0.3421,
+          "steps": {
+            "free": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 1527.3033,
+              "sum_H": 10.1373,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 884.1927,
+              "sum_H": 20.4337,
+              "sum_removed": 14.7754,
+              "n_changed": 13
+            },
+            "ans": {
+              "n": 9,
+              "n_multi": 9,
+              "sum_logL": 21.4857,
+              "sum_H": 3.8345,
+              "sum_removed": 2.9982,
+              "n_changed": 3
+            }
+          },
+          "text": "Step 1: Calculate the total number of arms from the starfish.\n- Carly collected 7 starfish.\n- Each starfish has 5 arms.\n- Total arms from starfish = 7 starfish * 5 arms/starfish = 35 arms.\n\nStep 2: Calculate the total number of arms from the seastar.\n- Carly collected 1 seastar.\n- The seastar has 14 arms.\n- Total arms from seastar = 1 seastar * 14 arms/seastar = 14 arms.\n\nStep 3: Calculate the total number of arms.\n- 35 (14) = 35 + 14 = 49.\n\n49\n\n---\n\n49\n\n---\n\n49\n\n---\n\n49\n\n---\n\n49\n\n---\n\n49\n\n---\n\n49\n\n---\n\n49\n\n---\n\n49\n\n---\n\n49\n\n---\n\n49\n\n---\n\n49\n\n---\n\n49\n\n---\n\n49\n\n---\n\n49\n\n---\n\n49\n\n---\n\n49\n\n---\n\n49\n\n---\n\n49\n\n---\n\n49\n\n---\n\n49\n\n---\n\n49\n\n---\n\n49\n\n---\n\n49\n\n---\n\n49\n\n---\n\n49\n\n---\n\n49"
+        },
+        {
+          "id": 70,
+          "pred": 19,
+          "gold": 19,
+          "ok": 1,
+          "valid": 1,
+          "n_tok": 93,
+          "n_free": 90,
+          "n_resid": 0,
+          "n_ans": 3,
+          "n_silent": 0,
+          "b": 94,
+          "b_scratch": 90,
+          "n_mask": 3,
+          "mask_cost": 4.0,
+          "pathwise": 0.129,
+          "steps": {
+            "free": {
+              "n": 90,
+              "n_multi": 90,
+              "sum_logL": 1073.8851,
+              "sum_H": 8.2671,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 3,
+              "n_multi": 3,
+              "sum_logL": 7.0984,
+              "sum_H": 0.0003,
+              "sum_removed": 1.0,
+              "n_changed": 1
+            }
+          },
+          "text": "Step 1: Determine how many apples Tim has.\n- Martha has 68 apples.\n- Tim has 30 less apples than Martha.\n- Therefore, Tim has \\(68 - 30 = 38\\) apples.\n\nStep 2: Determine how many apples Harry has.\n- Harry has half as many apples as Tim.\n- Therefore, Harry has \\(38 \\div 2 = 19\\) apples.\n\n####"
+        },
+        {
+          "id": 71,
+          "pred": 25,
+          "gold": 25,
+          "ok": 1,
+          "valid": 1,
+          "n_tok": 121,
+          "n_free": 118,
+          "n_resid": 0,
+          "n_ans": 3,
+          "n_silent": 0,
+          "b": 122,
+          "b_scratch": 118,
+          "n_mask": 3,
+          "mask_cost": 4.0,
+          "pathwise": 0.0992,
+          "steps": {
+            "free": {
+              "n": 118,
+              "n_multi": 118,
+              "sum_logL": 1407.9827,
+              "sum_H": 15.9976,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 3,
+              "n_multi": 3,
+              "sum_logL": 7.0984,
+              "sum_H": 0.0005,
+              "sum_removed": 1.0,
+              "n_changed": 1
+            }
+          },
+          "text": "Step 1: Calculate the total earnings from selling crafts.\nHillary sells 3 crafts at 12 dollars each.\n\\[ 3 \\times 12 = 36 \\text{ dollars} \\]\n\nStep 2: Add the extra 7 dollars from the appreciative customer.\n\\[ 36 + 7 = 43 \\text{ dollars} \\]\n\nStep 3: Subtract the amount Hillary deposits into her bank account.\nHillary deposits 18 dollars.\n\\[ 43 - 18 = 25 \\text{ dollars} \\]\n\n####"
+        },
+        {
+          "id": 72,
+          "pred": 33333333,
+          "gold": 54,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 265,
+          "n_free": 128,
+          "n_resid": 128,
+          "n_ans": 9,
+          "n_silent": 0,
+          "b": 266,
+          "b_scratch": 256,
+          "n_mask": 137,
+          "mask_cost": 0.9974,
+          "pathwise": 0.5156,
+          "steps": {
+            "free": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 1527.3033,
+              "sum_H": 19.5632,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 884.1927,
+              "sum_H": 46.6843,
+              "sum_removed": 23.684,
+              "n_changed": 24
+            },
+            "ans": {
+              "n": 9,
+              "n_multi": 9,
+              "sum_logL": 21.4857,
+              "sum_H": 4.8797,
+              "sum_removed": 2.7301,
+              "n_changed": 2
+            }
+          },
+          "text": "Step 1: Calculate the total volume of the aquarium.\nThe volume \\( V \\) of a rectangular prism (aquarium) is given by the formula:\n\\[ V = \\text{length} \\times \\text{width} \\times \\text{height} \\]\nSubstituting the given dimensions:\n\\[ V = 4 \\, \\text{feet} \\times 6 \\, \\text{feet} \\times 3 \\, \\text{feet} = 72 \\, \\text{cubic feet} \\]\n\nStep 2: Determine the volume of water after Nancy fills the 40%.\n- 40% (0.4) * 72 = 28.8\n- 28.8 / 2 = 14.4\n- 14.4 * 3 = 43.2\n\n- 43.2\n\n---\n\n1. 72 (100%)\n2. 72 * 0.4 = 28.8 (40%)\n3. 28.8 * 0.5 = 14.4 (50%)\n4. 14.4"
+        },
+        {
+          "id": 73,
+          "pred": 3030303,
+          "gold": 3,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 265,
+          "n_free": 128,
+          "n_resid": 128,
+          "n_ans": 9,
+          "n_silent": 0,
+          "b": 266,
+          "b_scratch": 256,
+          "n_mask": 137,
+          "mask_cost": 1.0076,
+          "pathwise": 0.5209,
+          "steps": {
+            "free": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 1527.3033,
+              "sum_H": 25.5437,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 884.1927,
+              "sum_H": 55.0487,
+              "sum_removed": 25.902,
+              "n_changed": 23
+            },
+            "ans": {
+              "n": 9,
+              "n_multi": 9,
+              "sum_logL": 21.4857,
+              "sum_H": 4.7017,
+              "sum_removed": 2.6817,
+              "n_changed": 3
+            }
+          },
+          "text": "Step 1: Calculate the total number of people who need trail mix.\n- Roger has 13 members on his baseball team.\n- There are 3 coaches.\n- There are 2 helpers.\n- Total number of people = 13 + 3 + 2 = 18.\n\nStep 2: Determine how many packs of trail mix are needed.\n- Each pack contains 6 individual pouches.\n- To find out how many packs are needed, divide the total number of people by the number of pouches per pack.\n- 18 \ufffd\ufffd 6 = 3.\n\nStep 3: Since the 18 (13 + 3 + 2) = 18, 18 / 6 = 3, 3.\n- 3.\n\n3.0 (3.0) = 3 (3).\n\n3.\n\n3.\n\n3.\n\n3.\n\n3.\n\n3.\n\n3.\n\n3.\n\n3.\n\n3.\n\n3.\n\n3.\n\n3.\n\n3.\n\n3.\n\n3.\n\n3.\n\n3.\n\n3.\n\n3.\n\n3.\n\n3.\n\n3.\n\n3.\n\n3.\n\n3.\n\n3.\n\n3.\n\n3.\n\n3.\n\n3.\n\n3.\n\n3.\n\n3.\n\n3.\n\n3.\n\n3.\n\n3.\n\n3.\n\n3"
+        },
+        {
+          "id": 74,
+          "pred": 90311031,
+          "gold": 28,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 265,
+          "n_free": 128,
+          "n_resid": 128,
+          "n_ans": 9,
+          "n_silent": 0,
+          "b": 266,
+          "b_scratch": 256,
+          "n_mask": 137,
+          "mask_cost": 0.753,
+          "pathwise": 0.3893,
+          "steps": {
+            "free": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 1527.3033,
+              "sum_H": 22.3861,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 884.1927,
+              "sum_H": 49.8743,
+              "sum_removed": 15.604,
+              "n_changed": 13
+            },
+            "ans": {
+              "n": 9,
+              "n_multi": 9,
+              "sum_logL": 21.4857,
+              "sum_H": 11.9204,
+              "sum_removed": 4.7639,
+              "n_changed": 4
+            }
+          },
+          "text": "Let's break down the problem step by step.\n\n1. **Total weight loss**: The four people lost a total of 103 kilograms.\n2. **Weight loss of the first person**: The first person lost 27 kilograms.\n3. **Weight loss of the second person**: The second person lost 7 kilograms less than the first person. So, the second person lost \\(27 - 7 = 20\\) kilograms.\n4. **Weight loss of the remaining two people**: Let the weight loss of each of the last two people be \\(x\\) kilograms. Since the two remaining people lost the same amount, 20 + 20 + 2 * 27 + 2 * 20 = 103.\n\n5. *20 + 20 + 2 * 27 + 2 * 20 = 103*.\n6. *20 + 20 + 54 + 40 = 103*.\n7. *134 - 103 = 31*.\n8. *2 * 27 + 2 * 20 = 54 + 40 = 94*.\n"
+        }
+      ],
+      "mean_steps": {
+        "free": {
+          "n": 124.13333333333334,
+          "n_multi": 124.13333333333334,
+          "sum_logL": 1481.166009333333,
+          "sum_H": 21.130838666666673,
+          "sum_removed": 0.0,
+          "n_changed": 0.0
+        },
+        "mask": {
+          "n": 110.93333333333334,
+          "n_multi": 110.93333333333334,
+          "sum_logL": 766.3003399999998,
+          "sum_H": 25.293828000000005,
+          "sum_removed": 12.273578666666669,
+          "n_changed": 10.68
+        },
+        "ans": {
+          "n": 6.64,
+          "n_multi": 6.64,
+          "sum_logL": 15.826695999999986,
+          "sum_H": 4.027850666666667,
+          "sum_removed": 2.431036,
+          "n_changed": 2.2266666666666666
+        }
+      }
+    }
+  },
+  "run_sig": {
+    "model": "Qwen/Qwen2.5-7B-Instruct",
+    "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+    "n": 150,
+    "data_sha256": "6ffc969f3cf049a5b8386e5cd2b1997bc514ad63a87215c95b70e54ba229a461",
+    "R_default": 160,
+    "filler": " .",
+    "filler2": " -",
+    "version": "p1-v2-2026-10-10",
+    "expr_no_bold": true,
+    "configs_run": [
+      "R128L256"
+    ],
+    "items": [
+      0,
+      75
+    ],
+    "log_steps": true,
+    "save_text": true
+  },
+  "env": {
+    "python": "3.11.18",
+    "torch": "2.6.0",
+    "transformers": "5.15.0",
+    "xgrammar": "0.2.3",
+    "tokenizers": "0.22.2",
+    "accelerate": "1.13.0",
+    "safetensors": "0.8.0",
+    "huggingface_hub": "1.33.0",
+    "numpy": "2.4.6",
+    "cuda": "12.4",
+    "gpu": "NVIDIA RTX A6000"
+  },
+  "resolved_revisions": {
+    "Qwen/Qwen2.5-7B-Instruct": "a09a35458c702b33eeacc393d103063234e8bc28"
+  },
+  "unit_seconds_total": 465.7,
+  "timing_note": "wall_s / unit_seconds_total = decode seconds summed over units across all attempts (model loading and setup excluded)"
+}

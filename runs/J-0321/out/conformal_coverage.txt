@@ -1,0 +1,12 @@
+======================================================================
+CRUX-2 LIGHT SANITY: split-conformal coverage on bounded surrogate score
+======================================================================
+  score=         TV  eps=0.05  tau=0.3773  empirical_coverage=0.960  (target>=0.95)  OK
+  score= clipped-KL  eps=0.05  tau=3.6811  empirical_coverage=0.969  (target>=0.95)  OK
+  score=         TV  eps=0.10  tau=0.3437  empirical_coverage=0.902  (target>=0.90)  OK
+  score= clipped-KL  eps=0.10  tau=2.6225  empirical_coverage=0.901  (target>=0.90)  OK
+  score=         TV  eps=0.20  tau=0.3034  empirical_coverage=0.798  (target>=0.80)  OK
+  score= clipped-KL  eps=0.20  tau=1.9058  empirical_coverage=0.756  (target>=0.80)  LOW
+
+  NOTE: validates split-conformal plumbing on a BOUNDED surrogate only. Does NOT certify the
+  exact answer-conditional distribution (barrier B2) and assumes exchangeability (R3).

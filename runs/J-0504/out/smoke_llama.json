@@ -1,0 +1,490 @@
+{
+  "model": "NousResearch/Meta-Llama-3.1-8B-Instruct",
+  "revision": null,
+  "n": 2,
+  "data_sha256": "88d107f665f7188f8a5fac40e244dba408a6150bb1569ffe102a9db35aa1d5c9",
+  "R_default": 160,
+  "filler": " .",
+  "filler2": " -",
+  "version": "p1-v2-2026-10-10",
+  "expr_no_bold": true,
+  "configs_run": [
+    "F0",
+    "S128",
+    "R128"
+  ],
+  "data": {
+    "source": "github:openai/grade-school-math@b0bb162abedc65e1fdd8e93ed090fd7598ee68bc:grade_school_math/data/test.jsonl",
+    "git_blob_sha1": "e4c2ff4942b9a78bd74f04141224c11e28d12dc9",
+    "split_size": 1319,
+    "selection": "first 2 problems in file order"
+  },
+  "single_digit_answer": true,
+  "log_steps": true,
+  "save_text": true,
+  "configs": {
+    "F0": {
+      "arm": "F",
+      "k": 0,
+      "R": 160,
+      "filler_id": 662,
+      "items": [
+        0,
+        2
+      ],
+      "accuracy": 0.0,
+      "validity": 1.0,
+      "errors": 0,
+      "mean_b": 3.0,
+      "mean_b_scratch": 0.0,
+      "mean_answer_steps": 2.0,
+      "mean_resid": 0.0,
+      "mean_tokens": 2.0,
+      "mean_free": 0.0,
+      "mean_silent": 0.0,
+      "intervention_rate": 1.0,
+      "mean_mask_cost": 10.010135531425476,
+      "mean_pathwise": 10.010135531425476,
+      "wall_s": 0.7,
+      "examples": [
+        {
+          "id": 0,
+          "pred": 1,
+          "gold": 18,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 10.5906,
+          "pathwise": 10.5906,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 0.7871,
+              "sum_removed": 1.9999,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 1,
+          "pred": 1,
+          "gold": 3,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 9.4297,
+          "pathwise": 9.4297,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 1.3305,
+              "sum_removed": 1.999,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        }
+      ],
+      "mean_steps": {
+        "free": {
+          "n": 0.0,
+          "n_multi": 0.0,
+          "sum_logL": 0.0,
+          "sum_H": 0.0,
+          "sum_removed": 0.0,
+          "n_changed": 0.0
+        },
+        "mask": {
+          "n": 0.0,
+          "n_multi": 0.0,
+          "sum_logL": 0.0,
+          "sum_H": 0.0,
+          "sum_removed": 0.0,
+          "n_changed": 0.0
+        },
+        "ans": {
+          "n": 2.0,
+          "n_multi": 2.0,
+          "sum_logL": 4.7005,
+          "sum_H": 1.0588,
+          "sum_removed": 1.99945,
+          "n_changed": 2.0
+        }
+      }
+    },
+    "S128": {
+      "arm": "S",
+      "k": 128,
+      "R": 160,
+      "filler_id": 662,
+      "items": [
+        0,
+        2
+      ],
+      "accuracy": 0.5,
+      "validity": 1.0,
+      "errors": 0,
+      "mean_b": 119.0,
+      "mean_b_scratch": 116.0,
+      "mean_answer_steps": 2.0,
+      "mean_resid": 0.0,
+      "mean_tokens": 134.0,
+      "mean_free": 116.0,
+      "mean_silent": 16.0,
+      "intervention_rate": 0.11437223386908921,
+      "mean_mask_cost": 0.8864085826253358,
+      "mean_pathwise": 0.12149905152751392,
+      "wall_s": 7.3,
+      "examples": [
+        {
+          "id": 0,
+          "pred": 9,
+          "gold": 18,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 162,
+          "n_free": 128,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 32,
+          "b": 131,
+          "b_scratch": 128,
+          "n_mask": 34,
+          "mask_cost": 1.0971,
+          "pathwise": 0.2302,
+          "steps": {
+            "free": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 1505.5083,
+              "sum_H": 41.0135,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 32,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 40.825,
+              "sum_removed": 8.8658,
+              "n_changed": 3
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 2.4897,
+              "sum_removed": 1.9949,
+              "n_changed": 2
+            }
+          },
+          "text": "Step 1: Calculate the total number of eggs laid by the ducks per day.\nJanet's ducks lay 16 eggs per day.\n\nStep 2: Calculate the number of eggs eaten for breakfast.\nJanet eats 3 eggs for breakfast every morning.\n\nStep 3: Calculate the number of eggs used to bake muffins.\nJanet bakes muffins for her friends every day with 4 eggs.\n\nStep 4: Calculate the number of eggs left for the market.\nTotal eggs laid - (eggs eaten for breakfast + eggs used for muffins) = 16 - (3 + 4) = 16 - . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ."
+        },
+        {
+          "id": 1,
+          "pred": 3,
+          "gold": 3,
+          "ok": 1,
+          "valid": 1,
+          "n_tok": 106,
+          "n_free": 104,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 107,
+          "b_scratch": 104,
+          "n_mask": 2,
+          "mask_cost": 0.6758,
+          "pathwise": 0.0128,
+          "steps": {
+            "free": {
+              "n": 104,
+              "n_multi": 104,
+              "sum_logL": 1223.2255,
+              "sum_H": 34.2234,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 0.7492,
+              "sum_removed": 0.7412,
+              "n_changed": 1
+            }
+          },
+          "text": "Step 1: Determine the amount of blue fiber needed.\nThe robe takes 2 bolts of blue fiber.\n\nStep 2: Determine the amount of white fiber needed.\nThe robe takes half the amount of blue fiber in white fiber, so it takes 2 / 2 = 1 bolt of white fiber.\n\nStep 3: Calculate the total amount of fiber needed.\nAdd the amount of blue fiber and white fiber together: 2 + 1 = 3 bolts.\n\nThe final answer is: 3####"
+        }
+      ],
+      "mean_steps": {
+        "free": {
+          "n": 116.0,
+          "n_multi": 116.0,
+          "sum_logL": 1364.3669,
+          "sum_H": 37.618449999999996,
+          "sum_removed": 0.0,
+          "n_changed": 0.0
+        },
+        "mask": {
+          "n": 16.0,
+          "n_multi": 0.0,
+          "sum_logL": 0.0,
+          "sum_H": 20.4125,
+          "sum_removed": 4.4329,
+          "n_changed": 1.5
+        },
+        "ans": {
+          "n": 2.0,
+          "n_multi": 2.0,
+          "sum_logL": 4.7005,
+          "sum_H": 1.61945,
+          "sum_removed": 1.36805,
+          "n_changed": 1.5
+        }
+      }
+    },
+    "R128": {
+      "arm": "R",
+      "k": 128,
+      "R": 160,
+      "filler_id": 662,
+      "items": [
+        0,
+        2
+      ],
+      "accuracy": 0.5,
+      "validity": 1.0,
+      "errors": 0,
+      "mean_b": 135.0,
+      "mean_b_scratch": 132.0,
+      "mean_answer_steps": 2.0,
+      "mean_resid": 16.0,
+      "mean_tokens": 134.0,
+      "mean_free": 116.0,
+      "mean_silent": 0.0,
+      "intervention_rate": 0.11437223386908921,
+      "mean_mask_cost": 0.9533653492301388,
+      "mean_pathwise": 0.1355517062470405,
+      "wall_s": 7.2,
+      "examples": [
+        {
+          "id": 0,
+          "pred": 9,
+          "gold": 18,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 162,
+          "n_free": 128,
+          "n_resid": 32,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 163,
+          "b_scratch": 160,
+          "n_mask": 34,
+          "mask_cost": 1.231,
+          "pathwise": 0.2584,
+          "steps": {
+            "free": {
+              "n": 128,
+              "n_multi": 128,
+              "sum_logL": 1505.5083,
+              "sum_H": 41.0135,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 32,
+              "n_multi": 32,
+              "sum_logL": 244.8663,
+              "sum_H": 31.1813,
+              "sum_removed": 9.8948,
+              "n_changed": 9
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 0.9756,
+              "sum_removed": 1.2286,
+              "n_changed": 1
+            }
+          },
+          "text": "Step 1: Calculate the total number of eggs laid by the ducks per day.\nJanet's ducks lay 16 eggs per day.\n\nStep 2: Calculate the number of eggs eaten for breakfast.\nJanet eats 3 eggs for breakfast every morning.\n\nStep 3: Calculate the number of eggs used to bake muffins.\nJanet bakes muffins for her friends every day with 4 eggs.\n\nStep 4: Calculate the number of eggs left for the market.\nTotal eggs laid - (eggs eaten for breakfast + eggs used for muffins) = 16 - (3 + 4) = 16 - 7 = 9\n\n5. 9 * 2 = 18\n\n6. 18\n\n7. 18\n\n8. 18\n\n"
+        },
+        {
+          "id": 1,
+          "pred": 3,
+          "gold": 3,
+          "ok": 1,
+          "valid": 1,
+          "n_tok": 106,
+          "n_free": 104,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 107,
+          "b_scratch": 104,
+          "n_mask": 2,
+          "mask_cost": 0.6758,
+          "pathwise": 0.0128,
+          "steps": {
+            "free": {
+              "n": 104,
+              "n_multi": 104,
+              "sum_logL": 1223.2255,
+              "sum_H": 34.2234,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 0.7492,
+              "sum_removed": 0.7412,
+              "n_changed": 1
+            }
+          },
+          "text": "Step 1: Determine the amount of blue fiber needed.\nThe robe takes 2 bolts of blue fiber.\n\nStep 2: Determine the amount of white fiber needed.\nThe robe takes half the amount of blue fiber in white fiber, so it takes 2 / 2 = 1 bolt of white fiber.\n\nStep 3: Calculate the total amount of fiber needed.\nAdd the amount of blue fiber and white fiber together: 2 + 1 = 3 bolts.\n\nThe final answer is: 3####"
+        }
+      ],
+      "mean_steps": {
+        "free": {
+          "n": 116.0,
+          "n_multi": 116.0,
+          "sum_logL": 1364.3669,
+          "sum_H": 37.618449999999996,
+          "sum_removed": 0.0,
+          "n_changed": 0.0
+        },
+        "mask": {
+          "n": 16.0,
+          "n_multi": 16.0,
+          "sum_logL": 122.43315,
+          "sum_H": 15.59065,
+          "sum_removed": 4.9474,
+          "n_changed": 4.5
+        },
+        "ans": {
+          "n": 2.0,
+          "n_multi": 2.0,
+          "sum_logL": 4.7005,
+          "sum_H": 0.8624,
+          "sum_removed": 0.9848999999999999,
+          "n_changed": 1.0
+        }
+      }
+    }
+  },
+  "run_sig": {
+    "model": "NousResearch/Meta-Llama-3.1-8B-Instruct",
+    "revision": null,
+    "n": 2,
+    "data_sha256": "88d107f665f7188f8a5fac40e244dba408a6150bb1569ffe102a9db35aa1d5c9",
+    "R_default": 160,
+    "filler": " .",
+    "filler2": " -",
+    "version": "p1-v2-2026-10-10",
+    "expr_no_bold": true,
+    "configs_run": [
+      "F0",
+      "S128",
+      "R128"
+    ],
+    "data": {
+      "source": "github:openai/grade-school-math@b0bb162abedc65e1fdd8e93ed090fd7598ee68bc:grade_school_math/data/test.jsonl",
+      "git_blob_sha1": "e4c2ff4942b9a78bd74f04141224c11e28d12dc9",
+      "split_size": 1319,
+      "selection": "first 2 problems in file order"
+    },
+    "single_digit_answer": true,
+    "log_steps": true,
+    "save_text": true
+  },
+  "env": {
+    "python": "3.12.16",
+    "torch": "2.6.0",
+    "transformers": "5.15.0",
+    "xgrammar": "0.2.3",
+    "tokenizers": "0.22.2",
+    "accelerate": "1.13.0",
+    "safetensors": "0.8.0",
+    "huggingface_hub": "1.33.0",
+    "numpy": "2.4.6",
+    "cuda": "12.4",
+    "gpu": "NVIDIA RTX A6000"
+  },
+  "resolved_revisions": {
+    "NousResearch/Meta-Llama-3.1-8B-Instruct": "d10aef7999a2b5ba950ab3974312feeedbfe0b77"
+  },
+  "unit_seconds_total": 15.2,
+  "timing_note": "wall_s / unit_seconds_total = decode seconds summed over units across all attempts (model loading and setup excluded)"
+}

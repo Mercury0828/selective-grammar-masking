@@ -1,0 +1,97 @@
+{
+  "job": "E",
+  "sources": [
+    "J-0330",
+    "J-0488"
+  ],
+  "result": {
+    "model": [
+      "Qwen/Qwen3-8B",
+      "b968826d9c46dd6066d109eabc6255188de91218"
+    ],
+    "data": "frozen 150 training problems",
+    "configs": {
+      "OFF-hash": {
+        "n": 150,
+        "errors": 0,
+        "accuracy": 0.94,
+        "mean_b": 271.29333333333335,
+        "mean_tokens": 270.29333333333335
+      },
+      "ON-hash": {
+        "n": 150,
+        "errors": 0,
+        "accuracy": 0.4533333333333333,
+        "mean_b": 989.82,
+        "mean_tokens": 988.82
+      },
+      "OFF-struct": {
+        "n": 150,
+        "errors": 0,
+        "accuracy": 0.08666666666666667,
+        "mean_b": 168.23333333333332,
+        "mean_tokens": 167.23333333333332
+      }
+    },
+    "primary": {
+      "pair": "ON-hash - OFF-hash",
+      "n": 150,
+      "acc_x": 0.4533333333333333,
+      "acc_y": 0.94,
+      "diff": -0.4866666666666667,
+      "ci95": [
+        -0.5651775712383984,
+        -0.3988053409509194
+      ],
+      "discordant": [
+        1,
+        74
+      ],
+      "p_exact": 4.0234064994579266e-21,
+      "p": 4.0234064994579266e-21,
+      "supported_x_gt_y": false
+    },
+    "descriptive": [
+      {
+        "pair": "OFF-hash - OFF-struct",
+        "n": 150,
+        "acc_x": 0.94,
+        "acc_y": 0.08666666666666667,
+        "diff": 0.8533333333333334,
+        "ci95": [
+          0.7792789061504478,
+          0.8978584634069479
+        ],
+        "discordant": [
+          128,
+          0
+        ],
+        "p_exact": 5.877471754111438e-39
+      }
+    ]
+  },
+  "pair_checks": {
+    "all_consistent": true,
+    "n_pairs": 2,
+    "pairs": [
+      {
+        "pair": "ON-hash - OFF-hash",
+        "n10": 1,
+        "n01": 74,
+        "n": 150,
+        "acc_x": 0.4533333333333333,
+        "acc_y": 0.94,
+        "consistent": true
+      },
+      {
+        "pair": "OFF-hash - OFF-struct",
+        "n10": 128,
+        "n01": 0,
+        "n": 150,
+        "acc_x": 0.94,
+        "acc_y": 0.08666666666666667,
+        "consistent": true
+      }
+    ]
+  }
+}

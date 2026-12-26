@@ -1,0 +1,169 @@
+{
+ "job": "J-1528",
+ "name": "analysis-tpcb-jobp",
+ "state": "done",
+ "started_at": "2026-12-25T23:37:41+00:00",
+ "ended_at": "2026-12-25T23:38:44+00:00",
+ "command": "python experiments/analysis_tpcA_new.py --job P --out analysis_tpcB_jobP.json",
+ "inputs": [
+  {
+   "job": "J-0325.6",
+   "files": [
+    "out/p1_6.json"
+   ]
+  },
+  {
+   "job": "J-0325.12",
+   "files": [
+    "out/p1_12.json"
+   ]
+  },
+  {
+   "job": "J-0326.2",
+   "files": [
+    "out/p1rep_2.json"
+   ]
+  },
+  {
+   "job": "J-0486.10",
+   "files": [
+    "out/p1ctl_10.json"
+   ]
+  },
+  {
+   "job": "J-0611.1",
+   "files": [
+    "out/p1q_1.json"
+   ]
+  },
+  {
+   "job": "J-0485.5",
+   "files": [
+    "out/p1test_5.json"
+   ]
+  },
+  {
+   "job": "J-0485.6",
+   "files": [
+    "out/p1test_6.json"
+   ]
+  },
+  {
+   "job": "J-0487.0",
+   "files": [
+    "out/p1h256_0.json"
+   ]
+  },
+  {
+   "job": "J-0487.1",
+   "files": [
+    "out/p1h256_1.json"
+   ]
+  },
+  {
+   "job": "J-0487.2",
+   "files": [
+    "out/p1h256_2.json"
+   ]
+  },
+  {
+   "job": "J-0487.3",
+   "files": [
+    "out/p1h256_3.json"
+   ]
+  },
+  {
+   "job": "J-0487.8",
+   "files": [
+    "out/p1h256_8.json"
+   ]
+  },
+  {
+   "job": "J-0487.9",
+   "files": [
+    "out/p1h256_9.json"
+   ]
+  },
+  {
+   "job": "J-0487.10",
+   "files": [
+    "out/p1h256_10.json"
+   ]
+  },
+  {
+   "job": "J-0487.11",
+   "files": [
+    "out/p1h256_11.json"
+   ]
+  },
+  {
+   "job": "J-1368.0",
+   "files": [
+    "out/track4_0.json"
+   ]
+  },
+  {
+   "job": "J-1368.1",
+   "files": [
+    "out/track4_1.json"
+   ]
+  },
+  {
+   "job": "J-1368.2",
+   "files": [
+    "out/track4_2.json"
+   ]
+  },
+  {
+   "job": "J-1368.3",
+   "files": [
+    "out/track4_3.json"
+   ]
+  },
+  {
+   "job": "J-1368.4",
+   "files": [
+    "out/track4_4.json"
+   ]
+  },
+  {
+   "job": "J-1368.5",
+   "files": [
+    "out/track4_5.json"
+   ]
+  },
+  {
+   "job": "J-1368.6",
+   "files": [
+    "out/track4_6.json"
+   ]
+  },
+  {
+   "job": "J-1368.7",
+   "files": [
+    "out/track4_7.json"
+   ]
+  },
+  {
+   "job": "J-1368.8",
+   "files": [
+    "out/track4_8.json"
+   ]
+  },
+  {
+   "job": "J-1368.9",
+   "files": [
+    "out/track4_9.json"
+   ]
+  }
+ ],
+ "array": null,
+ "python": "3.11",
+ "requirements": "# Experiment environment for compute-os jobs (2026-12-21). Pinned to the versions of the old local\n# environment that produced the frozen numbers (envs/py311: torch 2.6.0+cu124, transformers 5.15.0, xgrammar 0.2.3;\n# earlier runs used transformers 5.5.4 / 5.6.0 -- the paper reports the environment of the compute-os runs).\ntorch==2.6.0\ntransformers==5.15.0\naccelerate==1.13.0\ntokenizers==0.22.2\nsafetensors==0.8.0\nhuggingface_hub==1.33.0\nxgrammar==0.2.3\nnumpy==2.4.6\n",
+ "hardware": {
+  "gpu_model": null,
+  "gpus": 0,
+  "gpu_mem_gb": null,
+  "cpu_model": "AMD EPYC 7763 64-Core Processor"
+ }
+}

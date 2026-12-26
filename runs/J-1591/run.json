@@ -1,0 +1,103 @@
+{
+ "job": "J-1591",
+ "name": "analysis-tpcb-jobn",
+ "state": "done",
+ "started_at": "2026-12-26T01:52:54+00:00",
+ "ended_at": "2026-12-26T01:53:50+00:00",
+ "command": "python experiments/analysis_tpcA_new.py --job N --out analysis_tpcB_jobN.json",
+ "inputs": [
+  {
+   "job": "J-1524.0",
+   "files": [
+    "out/density_0.json"
+   ]
+  },
+  {
+   "job": "J-1524.1",
+   "files": [
+    "out/density_1.json"
+   ]
+  },
+  {
+   "job": "J-1524.2",
+   "files": [
+    "out/density_2.json"
+   ]
+  },
+  {
+   "job": "J-1524.3",
+   "files": [
+    "out/density_3.json"
+   ]
+  },
+  {
+   "job": "J-1368.0",
+   "files": [
+    "out/track4_0.json"
+   ]
+  },
+  {
+   "job": "J-1368.1",
+   "files": [
+    "out/track4_1.json"
+   ]
+  },
+  {
+   "job": "J-1368.2",
+   "files": [
+    "out/track4_2.json"
+   ]
+  },
+  {
+   "job": "J-1368.3",
+   "files": [
+    "out/track4_3.json"
+   ]
+  },
+  {
+   "job": "J-1368.4",
+   "files": [
+    "out/track4_4.json"
+   ]
+  },
+  {
+   "job": "J-1368.5",
+   "files": [
+    "out/track4_5.json"
+   ]
+  },
+  {
+   "job": "J-1368.6",
+   "files": [
+    "out/track4_6.json"
+   ]
+  },
+  {
+   "job": "J-1368.7",
+   "files": [
+    "out/track4_7.json"
+   ]
+  },
+  {
+   "job": "J-1368.8",
+   "files": [
+    "out/track4_8.json"
+   ]
+  },
+  {
+   "job": "J-1368.9",
+   "files": [
+    "out/track4_9.json"
+   ]
+  }
+ ],
+ "array": null,
+ "python": "3.11",
+ "requirements": "# Experiment environment for compute-os jobs (2026-12-21). Pinned to the versions of the old local\n# environment that produced the frozen numbers (envs/py311: torch 2.6.0+cu124, transformers 5.15.0, xgrammar 0.2.3;\n# earlier runs used transformers 5.5.4 / 5.6.0 -- the paper reports the environment of the compute-os runs).\ntorch==2.6.0\ntransformers==5.15.0\naccelerate==1.13.0\ntokenizers==0.22.2\nsafetensors==0.8.0\nhuggingface_hub==1.33.0\nxgrammar==0.2.3\nnumpy==2.4.6\n",
+ "hardware": {
+  "gpu_model": null,
+  "gpus": 0,
+  "gpu_mem_gb": null,
+  "cpu_model": "AMD EPYC 7763 64-Core Processor"
+ }
+}

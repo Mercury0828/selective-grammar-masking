@@ -1,0 +1,26 @@
+{
+ "job": "J-0707.3",
+ "name": "p2-cap-grid.3",
+ "state": "done",
+ "started_at": "2026-12-23T09:41:50+00:00",
+ "ended_at": "2026-12-23T09:54:05+00:00",
+ "command": "python experiments/run_p2_grid.py --model Qwen/Qwen3-8B --revision b968826d9c46dd6066d109eabc6255188de91218 --num 150 --shard_index ${COS_ARRAY_INDEX} --out p2grid_${COS_ARRAY_INDEX}.json",
+ "inputs": [
+  {
+   "hf": "Qwen/Qwen3-8B",
+   "revision": "b968826d9c46dd6066d109eabc6255188de91218"
+  }
+ ],
+ "array": {
+  "count": 17,
+  "max_parallel": 4
+ },
+ "python": "3.11",
+ "requirements": "# Experiment environment for compute-os jobs (2026-12-21). Pinned to the versions of the old local\n# environment that produced the frozen numbers (envs/py311: torch 2.6.0+cu124, transformers 5.15.0, xgrammar 0.2.3;\n# earlier runs used transformers 5.5.4 / 5.6.0 -- the paper reports the environment of the compute-os runs).\ntorch==2.6.0\ntransformers==5.15.0\naccelerate==1.13.0\ntokenizers==0.22.2\nsafetensors==0.8.0\nhuggingface_hub==1.33.0\nxgrammar==0.2.3\nnumpy==2.4.6\n",
+ "hardware": {
+  "gpu_model": "NVIDIA RTX A6000",
+  "gpus": 1,
+  "gpu_mem_gb": 48,
+  "cpu_model": "AMD EPYC 7763 64-Core Processor"
+ }
+}

@@ -1,0 +1,5219 @@
+{
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+  "version": "track-v2-2026-12-23",
+  "full_sha256": "324561a83348efa5d7d21653995c0195bdbcdea1966bbf36f034653526124305",
+  "pilot_sha256": "4789696298b8b5ea700445bcc009329f0ee66aa1daf639d6fe14e17413ecac1e",
+  "seeds": [
+    20261223,
+    20261224
+  ],
+  "n_per_m": {
+    "4": 50,
+    "8": 50,
+    "16": 210,
+    "32": 210
+  },
+  "mode": "pilot",
+  "pilot_full_overlap": 0,
+  "rows": [
+    {
+      "kind": "tf",
+      "id": "tf_p1_12",
+      "p": 1,
+      "swaps": [
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "gold": 2,
+      "move": 1,
+      "probe": 2,
+      "ok": 1,
+      "text": "Initial position: 1\n(2,3): 1\n(1,2): 2\n#### 2"
+    },
+    {
+      "kind": "tf",
+      "id": "tf_p1_13",
+      "p": 1,
+      "swaps": [
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "gold": 3,
+      "move": 1,
+      "probe": 3,
+      "ok": 1,
+      "text": "Initial position: 1\n(2,3): 1\n(1,3): 3\n#### 3"
+    },
+    {
+      "kind": "tf",
+      "id": "tf_p1_14",
+      "p": 1,
+      "swaps": [
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "gold": 4,
+      "move": 1,
+      "probe": 4,
+      "ok": 1,
+      "text": "Initial position: 1\n(2,3): 1\n(1,4): 4\n#### 4"
+    },
+    {
+      "kind": "tf",
+      "id": "tf_p1_15",
+      "p": 1,
+      "swaps": [
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "gold": 5,
+      "move": 1,
+      "probe": 5,
+      "ok": 1,
+      "text": "Initial position: 1\n(2,3): 1\n(1,5): 5\n#### 5"
+    },
+    {
+      "kind": "tf",
+      "id": "tf_p1_23",
+      "p": 1,
+      "swaps": [
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "gold": 1,
+      "move": 0,
+      "probe": 3,
+      "ok": 0,
+      "text": "Initial position: 1\n(2,3): 1\n(2,3): 3\n#### 3"
+    },
+    {
+      "kind": "tf",
+      "id": "tf_p1_24",
+      "p": 1,
+      "swaps": [
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "gold": 1,
+      "move": 0,
+      "probe": 2,
+      "ok": 0,
+      "text": "Initial position: 1\n(2,3): 1\n(2,4): 2\n#### 2"
+    },
+    {
+      "kind": "tf",
+      "id": "tf_p1_25",
+      "p": 1,
+      "swaps": [
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "gold": 1,
+      "move": 0,
+      "probe": 5,
+      "ok": 0,
+      "text": "Initial position: 1\n(2,3): 1\n(2,5): 5\n#### 5"
+    },
+    {
+      "kind": "tf",
+      "id": "tf_p1_34",
+      "p": 1,
+      "swaps": [
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "gold": 1,
+      "move": 0,
+      "probe": 4,
+      "ok": 0,
+      "text": "Initial position: 1\n(2,3): 1\n(3,4): 4\n#### 4"
+    },
+    {
+      "kind": "tf",
+      "id": "tf_p1_35",
+      "p": 1,
+      "swaps": [
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "gold": 1,
+      "move": 0,
+      "probe": 3,
+      "ok": 0,
+      "text": "Initial position: 1\n(2,3): 1\n(3,5): 3\n#### 3"
+    },
+    {
+      "kind": "tf",
+      "id": "tf_p1_45",
+      "p": 1,
+      "swaps": [
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "gold": 1,
+      "move": 0,
+      "probe": 1,
+      "ok": 1,
+      "text": "Initial position: 1\n(2,3): 1\n(4,5): 1\n#### 1"
+    },
+    {
+      "kind": "tf",
+      "id": "tf_p2_12",
+      "p": 2,
+      "swaps": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "gold": 1,
+      "move": 1,
+      "probe": 1,
+      "ok": 1,
+      "text": "Initial position: 1\n(1,2): 2\n(1,2): 1\n#### 1"
+    },
+    {
+      "kind": "tf",
+      "id": "tf_p2_13",
+      "p": 2,
+      "swaps": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "gold": 2,
+      "move": 0,
+      "probe": 3,
+      "ok": 0,
+      "text": "Initial position: 1\n(1,2): 2\n(1,3): 3\n#### 3"
+    },
+    {
+      "kind": "tf",
+      "id": "tf_p2_14",
+      "p": 2,
+      "swaps": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "gold": 2,
+      "move": 0,
+      "probe": 4,
+      "ok": 0,
+      "text": "Initial position: 1\n(1,2): 2\n(1,4): 4\n#### 4"
+    },
+    {
+      "kind": "tf",
+      "id": "tf_p2_15",
+      "p": 2,
+      "swaps": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "gold": 2,
+      "move": 0,
+      "probe": 5,
+      "ok": 0,
+      "text": "Initial position: 1\n(1,2): 2\n(1,5): 5\n#### 5"
+    },
+    {
+      "kind": "tf",
+      "id": "tf_p2_23",
+      "p": 2,
+      "swaps": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "gold": 3,
+      "move": 1,
+      "probe": 3,
+      "ok": 1,
+      "text": "Initial position: 1\n(1,2): 2\n(2,3): 3\n#### 3"
+    },
+    {
+      "kind": "tf",
+      "id": "tf_p2_24",
+      "p": 2,
+      "swaps": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "gold": 4,
+      "move": 1,
+      "probe": 4,
+      "ok": 1,
+      "text": "Initial position: 1\n(1,2): 2\n(2,4): 4\n#### 4"
+    },
+    {
+      "kind": "tf",
+      "id": "tf_p2_25",
+      "p": 2,
+      "swaps": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "gold": 5,
+      "move": 1,
+      "probe": 5,
+      "ok": 1,
+      "text": "Initial position: 1\n(1,2): 2\n(2,5): 5\n#### 5"
+    },
+    {
+      "kind": "tf",
+      "id": "tf_p2_34",
+      "p": 2,
+      "swaps": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "gold": 2,
+      "move": 0,
+      "probe": 2,
+      "ok": 1,
+      "text": "Initial position: 1\n(1,2): 2\n(3,4): 2\n#### 2"
+    },
+    {
+      "kind": "tf",
+      "id": "tf_p2_35",
+      "p": 2,
+      "swaps": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "gold": 2,
+      "move": 0,
+      "probe": 2,
+      "ok": 1,
+      "text": "Initial position: 1\n(1,2): 2\n(3,5): 2\n#### 2"
+    },
+    {
+      "kind": "tf",
+      "id": "tf_p2_45",
+      "p": 2,
+      "swaps": [
+        [
+          1,
+          2
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "gold": 2,
+      "move": 0,
+      "probe": 2,
+      "ok": 1,
+      "text": "Initial position: 1\n(1,2): 2\n(4,5): 2\n#### 2"
+    },
+    {
+      "kind": "tf",
+      "id": "tf_p3_12",
+      "p": 3,
+      "swaps": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "gold": 3,
+      "move": 0,
+      "probe": 3,
+      "ok": 1,
+      "text": "Initial position: 1\n(1,3): 3\n(1,2): 3\n#### 3"
+    },
+    {
+      "kind": "tf",
+      "id": "tf_p3_13",
+      "p": 3,
+      "swaps": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "gold": 1,
+      "move": 1,
+      "probe": 1,
+      "ok": 1,
+      "text": "Initial position: 1\n(1,3): 3\n(1,3): 1\n#### 1"
+    },
+    {
+      "kind": "tf",
+      "id": "tf_p3_14",
+      "p": 3,
+      "swaps": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "gold": 3,
+      "move": 0,
+      "probe": 4,
+      "ok": 0,
+      "text": "Initial position: 1\n(1,3): 3\n(1,4): 4\n#### 4"
+    },
+    {
+      "kind": "tf",
+      "id": "tf_p3_15",
+      "p": 3,
+      "swaps": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "gold": 3,
+      "move": 0,
+      "probe": 1,
+      "ok": 0,
+      "text": "Initial position: 1\n(1,3): 3\n(1,5): 1\n#### 1"
+    },
+    {
+      "kind": "tf",
+      "id": "tf_p3_23",
+      "p": 3,
+      "swaps": [
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "gold": 2,
+      "move": 1,
+      "probe": 3,
+      "ok": 0,
+      "text": "Initial position: 1\n(1,3): 3\n(2,3): 3\n#### 3"
+    },
+    {
+      "kind": "tf",
+      "id": "tf_p3_24",
+      "p": 3,
+      "swaps": [
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "gold": 3,
+      "move": 0,
+      "probe": 3,
+      "ok": 1,
+      "text": "Initial position: 1\n(1,3): 3\n(2,4): 3\n#### 3"
+    },
+    {
+      "kind": "tf",
+      "id": "tf_p3_25",
+      "p": 3,
+      "swaps": [
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "gold": 3,
+      "move": 0,
+      "probe": 3,
+      "ok": 1,
+      "text": "Initial position: 1\n(1,3): 3\n(2,5): 3\n#### 3"
+    },
+    {
+      "kind": "tf",
+      "id": "tf_p3_34",
+      "p": 3,
+      "swaps": [
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "gold": 4,
+      "move": 1,
+      "probe": 4,
+      "ok": 1,
+      "text": "Initial position: 1\n(1,3): 3\n(3,4): 4\n#### 4"
+    },
+    {
+      "kind": "tf",
+      "id": "tf_p3_35",
+      "p": 3,
+      "swaps": [
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "gold": 5,
+      "move": 1,
+      "probe": 4,
+      "ok": 0,
+      "text": "Initial position: 1\n(1,3): 3\n(3,5): 4\n#### 4"
+    },
+    {
+      "kind": "tf",
+      "id": "tf_p3_45",
+      "p": 3,
+      "swaps": [
+        [
+          1,
+          3
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "gold": 3,
+      "move": 0,
+      "probe": 3,
+      "ok": 1,
+      "text": "Initial position: 1\n(1,3): 3\n(4,5): 3\n#### 3"
+    },
+    {
+      "kind": "tf",
+      "id": "tf_p4_12",
+      "p": 4,
+      "swaps": [
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "gold": 4,
+      "move": 0,
+      "probe": 1,
+      "ok": 0,
+      "text": "Initial position: 1\n(1,4): 4\n(1,2): 1\n#### 1"
+    },
+    {
+      "kind": "tf",
+      "id": "tf_p4_13",
+      "p": 4,
+      "swaps": [
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "gold": 4,
+      "move": 0,
+      "probe": 3,
+      "ok": 0,
+      "text": "Initial position: 1\n(1,4): 4\n(1,3): 3\n#### 3"
+    },
+    {
+      "kind": "tf",
+      "id": "tf_p4_14",
+      "p": 4,
+      "swaps": [
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "gold": 1,
+      "move": 1,
+      "probe": 1,
+      "ok": 1,
+      "text": "Initial position: 1\n(1,4): 4\n(1,4): 1\n#### 1"
+    },
+    {
+      "kind": "tf",
+      "id": "tf_p4_15",
+      "p": 4,
+      "swaps": [
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "gold": 4,
+      "move": 0,
+      "probe": 5,
+      "ok": 0,
+      "text": "Initial position: 1\n(1,4): 4\n(1,5): 5\n#### 5"
+    },
+    {
+      "kind": "tf",
+      "id": "tf_p4_23",
+      "p": 4,
+      "swaps": [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "gold": 4,
+      "move": 0,
+      "probe": 4,
+      "ok": 1,
+      "text": "Initial position: 1\n(1,4): 4\n(2,3): 4\n#### 4"
+    },
+    {
+      "kind": "tf",
+      "id": "tf_p4_24",
+      "p": 4,
+      "swaps": [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "gold": 2,
+      "move": 1,
+      "probe": 2,
+      "ok": 1,
+      "text": "Initial position: 1\n(1,4): 4\n(2,4): 2\n#### 2"
+    },
+    {
+      "kind": "tf",
+      "id": "tf_p4_25",
+      "p": 4,
+      "swaps": [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "gold": 4,
+      "move": 0,
+      "probe": 4,
+      "ok": 1,
+      "text": "Initial position: 1\n(1,4): 4\n(2,5): 4\n#### 4"
+    },
+    {
+      "kind": "tf",
+      "id": "tf_p4_34",
+      "p": 4,
+      "swaps": [
+        [
+          1,
+          4
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "gold": 3,
+      "move": 1,
+      "probe": 3,
+      "ok": 1,
+      "text": "Initial position: 1\n(1,4): 4\n(3,4): 3\n#### 3"
+    },
+    {
+      "kind": "tf",
+      "id": "tf_p4_35",
+      "p": 4,
+      "swaps": [
+        [
+          1,
+          4
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "gold": 4,
+      "move": 0,
+      "probe": 4,
+      "ok": 1,
+      "text": "Initial position: 1\n(1,4): 4\n(3,5): 4\n#### 4"
+    },
+    {
+      "kind": "tf",
+      "id": "tf_p4_45",
+      "p": 4,
+      "swaps": [
+        [
+          1,
+          4
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "gold": 5,
+      "move": 1,
+      "probe": 5,
+      "ok": 1,
+      "text": "Initial position: 1\n(1,4): 4\n(4,5): 5\n#### 5"
+    },
+    {
+      "kind": "tf",
+      "id": "tf_p5_12",
+      "p": 5,
+      "swaps": [
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "gold": 5,
+      "move": 0,
+      "probe": 2,
+      "ok": 0,
+      "text": "Initial position: 1\n(1,5): 5\n(1,2): 2\n#### 2"
+    },
+    {
+      "kind": "tf",
+      "id": "tf_p5_13",
+      "p": 5,
+      "swaps": [
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "gold": 5,
+      "move": 0,
+      "probe": 3,
+      "ok": 0,
+      "text": "Initial position: 1\n(1,5): 5\n(1,3): 3\n#### 3"
+    },
+    {
+      "kind": "tf",
+      "id": "tf_p5_14",
+      "p": 5,
+      "swaps": [
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "gold": 5,
+      "move": 0,
+      "probe": 4,
+      "ok": 0,
+      "text": "Initial position: 1\n(1,5): 5\n(1,4): 4\n#### 4"
+    },
+    {
+      "kind": "tf",
+      "id": "tf_p5_15",
+      "p": 5,
+      "swaps": [
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "gold": 1,
+      "move": 1,
+      "probe": 1,
+      "ok": 1,
+      "text": "Initial position: 1\n(1,5): 5\n(1,5): 1\n#### 1"
+    },
+    {
+      "kind": "tf",
+      "id": "tf_p5_23",
+      "p": 5,
+      "swaps": [
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "gold": 5,
+      "move": 0,
+      "probe": 5,
+      "ok": 1,
+      "text": "Initial position: 1\n(1,5): 5\n(2,3): 5\n#### 5"
+    },
+    {
+      "kind": "tf",
+      "id": "tf_p5_24",
+      "p": 5,
+      "swaps": [
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "gold": 5,
+      "move": 0,
+      "probe": 5,
+      "ok": 1,
+      "text": "Initial position: 1\n(1,5): 5\n(2,4): 5\n#### 5"
+    },
+    {
+      "kind": "tf",
+      "id": "tf_p5_25",
+      "p": 5,
+      "swaps": [
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "gold": 2,
+      "move": 1,
+      "probe": 2,
+      "ok": 1,
+      "text": "Initial position: 1\n(1,5): 5\n(2,5): 2\n#### 2"
+    },
+    {
+      "kind": "tf",
+      "id": "tf_p5_34",
+      "p": 5,
+      "swaps": [
+        [
+          1,
+          5
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "gold": 5,
+      "move": 0,
+      "probe": 4,
+      "ok": 0,
+      "text": "Initial position: 1\n(1,5): 5\n(3,4): 4\n#### 4"
+    },
+    {
+      "kind": "tf",
+      "id": "tf_p5_35",
+      "p": 5,
+      "swaps": [
+        [
+          1,
+          5
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "gold": 3,
+      "move": 1,
+      "probe": 3,
+      "ok": 1,
+      "text": "Initial position: 1\n(1,5): 5\n(3,5): 3\n#### 3"
+    },
+    {
+      "kind": "tf",
+      "id": "tf_p5_45",
+      "p": 5,
+      "swaps": [
+        [
+          1,
+          5
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "gold": 4,
+      "move": 1,
+      "probe": 4,
+      "ok": 1,
+      "text": "Initial position: 1\n(1,5): 5\n(4,5): 4\n#### 4"
+    },
+    {
+      "kind": "free",
+      "id": "m4_0",
+      "m": 4,
+      "swaps": [
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "gold": 5,
+      "trace": [
+        3,
+        3,
+        4,
+        5
+      ],
+      "pred": 5,
+      "n_tok": 45,
+      "n_silent": 1,
+      "b": 45,
+      "free_steps": 43,
+      "slots": [],
+      "probe": null,
+      "text": "Initial position: 1\n(1, 3): 3\n(2, 5): 3\n(3, 4): 4\n(4, 5): 5\n#### 5",
+      "ok": 1
+    },
+    {
+      "kind": "free",
+      "id": "m4_1",
+      "m": 4,
+      "swaps": [
+        [
+          3,
+          5
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "gold": 4,
+      "trace": [
+        1,
+        1,
+        2,
+        4
+      ],
+      "pred": 4,
+      "n_tok": 45,
+      "n_silent": 1,
+      "b": 45,
+      "free_steps": 43,
+      "slots": [],
+      "probe": null,
+      "text": "Initial position: 1\n(3, 5): 5\n(2, 3): 3\n(1, 2): 2\n(2, 4): 4\n#### 4",
+      "ok": 1
+    },
+    {
+      "kind": "free",
+      "id": "m4_2",
+      "m": 4,
+      "swaps": [
+        [
+          3,
+          5
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "gold": 4,
+      "trace": [
+        1,
+        4,
+        4,
+        4
+      ],
+      "pred": 3,
+      "n_tok": 41,
+      "n_silent": 1,
+      "b": 41,
+      "free_steps": 39,
+      "slots": [],
+      "probe": null,
+      "text": "Initial position: 1\n(3,5): 5\n(1,4): 4\n(1,2): 2\n(3,5): 3\n#### 3",
+      "ok": 0
+    },
+    {
+      "kind": "free",
+      "id": "m4_3",
+      "m": 4,
+      "swaps": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "gold": 2,
+      "trace": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "pred": 4,
+      "n_tok": 41,
+      "n_silent": 1,
+      "b": 41,
+      "free_steps": 39,
+      "slots": [],
+      "probe": null,
+      "text": "Initial position: 1\n(1,2): 2\n(1,5): 5\n(1,3): 3\n(1,5): 4\n#### 4",
+      "ok": 0
+    },
+    {
+      "kind": "free",
+      "id": "m4_4",
+      "m": 4,
+      "swaps": [
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "gold": 5,
+      "trace": [
+        1,
+        1,
+        1,
+        5
+      ],
+      "pred": 5,
+      "n_tok": 33,
+      "n_silent": 1,
+      "b": 33,
+      "free_steps": 31,
+      "slots": [],
+      "probe": null,
+      "text": "Initial position: 1\n(a,b): 2\n(a,b): 3\n(a,b): 3\n(a,b): 5\n#### 5",
+      "ok": 1
+    },
+    {
+      "kind": "free",
+      "id": "m4_5",
+      "m": 4,
+      "swaps": [
+        [
+          4,
+          5
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "gold": 5,
+      "trace": [
+        1,
+        1,
+        5,
+        5
+      ],
+      "pred": 4,
+      "n_tok": 45,
+      "n_silent": 1,
+      "b": 45,
+      "free_steps": 43,
+      "slots": [],
+      "probe": null,
+      "text": "Initial position: 1\n(4, 5): 5\n(3, 5): 3\n(1, 5): 5\n(1, 4): 4\n#### 4",
+      "ok": 0
+    },
+    {
+      "kind": "free",
+      "id": "m4_6",
+      "m": 4,
+      "swaps": [
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "gold": 1,
+      "trace": [
+        1,
+        1,
+        4,
+        1
+      ],
+      "pred": 1,
+      "n_tok": 45,
+      "n_silent": 1,
+      "b": 45,
+      "free_steps": 43,
+      "slots": [],
+      "probe": null,
+      "text": "Initial position: 1\n(2, 5): 5\n(2, 4): 4\n(1, 4): 2\n(1, 4): 1\n#### 1",
+      "ok": 1
+    },
+    {
+      "kind": "free",
+      "id": "m4_7",
+      "m": 4,
+      "swaps": [
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "gold": 1,
+      "trace": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "pred": 4,
+      "n_tok": 45,
+      "n_silent": 1,
+      "b": 45,
+      "free_steps": 43,
+      "slots": [],
+      "probe": null,
+      "text": "Initial position: 1\n(3, 4): 4\n(4, 5): 5\n(3, 5): 3\n(4, 5): 4\n#### 4",
+      "ok": 0
+    },
+    {
+      "kind": "free",
+      "id": "m4_8",
+      "m": 4,
+      "swaps": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "gold": 4,
+      "trace": [
+        2,
+        2,
+        4,
+        4
+      ],
+      "pred": 4,
+      "n_tok": 41,
+      "n_silent": 1,
+      "b": 41,
+      "free_steps": 39,
+      "slots": [],
+      "probe": null,
+      "text": "Initial position: 1\n(1,2): 2\n(1,4): 4\n(2,4): 4\n(3,5): 4\n#### 4",
+      "ok": 1
+    },
+    {
+      "kind": "free",
+      "id": "m4_9",
+      "m": 4,
+      "swaps": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "gold": 2,
+      "trace": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "pred": 5,
+      "n_tok": 40,
+      "n_silent": 1,
+      "b": 40,
+      "free_steps": 38,
+      "slots": [],
+      "probe": null,
+      "text": "Initial position: 1\n(1,2): 2\n(1,5): 5\n(1,4): 4\n(4,5): 5 #### 5",
+      "ok": 0
+    },
+    {
+      "kind": "free",
+      "id": "m4_10",
+      "m": 4,
+      "swaps": [
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "gold": 3,
+      "trace": [
+        1,
+        1,
+        3,
+        3
+      ],
+      "pred": 5,
+      "n_tok": 41,
+      "n_silent": 1,
+      "b": 41,
+      "free_steps": 39,
+      "slots": [],
+      "probe": null,
+      "text": "Initial position: 1\n(2,4): 4\n(2,5): 4\n(1,3): 3\n(1,5): 5\n#### 5",
+      "ok": 0
+    },
+    {
+      "kind": "free",
+      "id": "m4_11",
+      "m": 4,
+      "swaps": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "gold": 1,
+      "trace": [
+        3,
+        3,
+        1,
+        1
+      ],
+      "pred": 4,
+      "n_tok": 41,
+      "n_silent": 1,
+      "b": 41,
+      "free_steps": 39,
+      "slots": [],
+      "probe": null,
+      "text": "Initial position: 1\n(1,3): 3\n(1,5): 5\n(1,3): 3\n(2,5): 4\n#### 4",
+      "ok": 0
+    },
+    {
+      "kind": "free",
+      "id": "m4_12",
+      "m": 4,
+      "swaps": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "gold": 2,
+      "trace": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "pred": 5,
+      "n_tok": 41,
+      "n_silent": 1,
+      "b": 41,
+      "free_steps": 39,
+      "slots": [],
+      "probe": null,
+      "text": "Initial position: 1\n(1,2): 2\n(1,4): 4\n(3,5): 4\n(4,5): 5\n#### 5",
+      "ok": 0
+    },
+    {
+      "kind": "free",
+      "id": "m4_13",
+      "m": 4,
+      "swaps": [
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "gold": 1,
+      "trace": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "pred": 2,
+      "n_tok": 45,
+      "n_silent": 1,
+      "b": 45,
+      "free_steps": 43,
+      "slots": [],
+      "probe": null,
+      "text": "Initial position: 1\n(2, 4): 4\n(3, 4): 3\n(4, 5): 5\n(2, 5): 2\n#### 2",
+      "ok": 0
+    },
+    {
+      "kind": "free",
+      "id": "m4_14",
+      "m": 4,
+      "swaps": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "gold": 2,
+      "trace": [
+        3,
+        3,
+        2,
+        2
+      ],
+      "pred": 5,
+      "n_tok": 40,
+      "n_silent": 1,
+      "b": 40,
+      "free_steps": 38,
+      "slots": [],
+      "probe": null,
+      "text": "Initial position: 1\n(1,3): 3\n(1,4): 4\n(2,3): 3\n(1,5): 5 #### 5",
+      "ok": 0
+    },
+    {
+      "kind": "free",
+      "id": "m4_15",
+      "m": 4,
+      "swaps": [
+        [
+          3,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "gold": 4,
+      "trace": [
+        1,
+        5,
+        2,
+        4
+      ],
+      "pred": 4,
+      "n_tok": 45,
+      "n_silent": 1,
+      "b": 45,
+      "free_steps": 43,
+      "slots": [],
+      "probe": null,
+      "text": "Initial position: 1\n(3, 4): 4\n(1, 5): 5\n(2, 5): 2\n(2, 4): 4\n#### 4",
+      "ok": 1
+    },
+    {
+      "kind": "free",
+      "id": "m4_16",
+      "m": 4,
+      "swaps": [
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "gold": 5,
+      "trace": [
+        4,
+        4,
+        4,
+        5
+      ],
+      "pred": 4,
+      "n_tok": 41,
+      "n_silent": 1,
+      "b": 41,
+      "free_steps": 39,
+      "slots": [],
+      "probe": null,
+      "text": "Initial position: 1\n(1,4): 4\n(1,2): 2\n(2,5): 2\n(4,5): 4\n#### 4",
+      "ok": 0
+    },
+    {
+      "kind": "free",
+      "id": "m4_17",
+      "m": 4,
+      "swaps": [
+        [
+          3,
+          5
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "gold": 3,
+      "trace": [
+        1,
+        1,
+        3,
+        3
+      ],
+      "pred": 4,
+      "n_tok": 45,
+      "n_silent": 1,
+      "b": 45,
+      "free_steps": 43,
+      "slots": [],
+      "probe": null,
+      "text": "Initial position: 1\n(3, 5): 5\n(2, 3): 3\n(1, 3): 1\n(2, 4): 4\n#### 4",
+      "ok": 0
+    },
+    {
+      "kind": "free",
+      "id": "m4_18",
+      "m": 4,
+      "swaps": [
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "gold": 1,
+      "trace": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "pred": 4,
+      "n_tok": 45,
+      "n_silent": 1,
+      "b": 45,
+      "free_steps": 43,
+      "slots": [],
+      "probe": null,
+      "text": "Initial position: 1\n(3, 4): 4\n(3, 4): 3\n(2, 4): 2\n(2, 4): 4\n#### 4",
+      "ok": 0
+    },
+    {
+      "kind": "free",
+      "id": "m4_19",
+      "m": 4,
+      "swaps": [
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "gold": 4,
+      "trace": [
+        1,
+        1,
+        1,
+        4
+      ],
+      "pred": 4,
+      "n_tok": 33,
+      "n_silent": 1,
+      "b": 33,
+      "free_steps": 31,
+      "slots": [],
+      "probe": null,
+      "text": "Initial position: 1\n(a,b): 2\n(a,b): 3\n(a,b): 3\n(a,b): 4\n#### 4",
+      "ok": 1
+    },
+    {
+      "kind": "free",
+      "id": "m4_20",
+      "m": 4,
+      "swaps": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "gold": 5,
+      "trace": [
+        2,
+        3,
+        5,
+        5
+      ],
+      "pred": 4,
+      "n_tok": 41,
+      "n_silent": 1,
+      "b": 41,
+      "free_steps": 39,
+      "slots": [],
+      "probe": null,
+      "text": "Initial position: 1\n(1,2): 2\n(2,3): 3\n(3,5): 3\n(1,3): 4\n#### 4",
+      "ok": 0
+    },
+    {
+      "kind": "free",
+      "id": "m4_21",
+      "m": 4,
+      "swaps": [
+        [
+          3,
+          5
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "gold": 1,
+      "trace": [
+        1,
+        1,
+        5,
+        1
+      ],
+      "pred": 5,
+      "n_tok": 45,
+      "n_silent": 1,
+      "b": 45,
+      "free_steps": 43,
+      "slots": [],
+      "probe": null,
+      "text": "Initial position: 1\n(3, 5): 5\n(2, 4): 5\n(1, 5): 1\n(1, 5): 5\n#### 5",
+      "ok": 0
+    },
+    {
+      "kind": "free",
+      "id": "m4_22",
+      "m": 4,
+      "swaps": [
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "gold": 1,
+      "trace": [
+        1,
+        1,
+        3,
+        1
+      ],
+      "pred": 1,
+      "n_tok": 45,
+      "n_silent": 1,
+      "b": 45,
+      "free_steps": 43,
+      "slots": [],
+      "probe": null,
+      "text": "Initial position: 1\n(2, 3): 3\n(2, 4): 3\n(1, 3): 4\n(1, 3): 1\n#### 1",
+      "ok": 1
+    },
+    {
+      "kind": "free",
+      "id": "m4_23",
+      "m": 4,
+      "swaps": [
+        [
+          1,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "gold": 5,
+      "trace": [
+        4,
+        4,
+        3,
+        5
+      ],
+      "pred": 5,
+      "n_tok": 44,
+      "n_silent": 1,
+      "b": 44,
+      "free_steps": 42,
+      "slots": [],
+      "probe": null,
+      "text": "Initial position: 1\n(1, 4): 4\n(3, 5): 4\n(3, 4): 3\n(3, 5): 5 #### 5",
+      "ok": 1
+    },
+    {
+      "kind": "free",
+      "id": "m4_24",
+      "m": 4,
+      "swaps": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "gold": 2,
+      "trace": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "pred": 4,
+      "n_tok": 41,
+      "n_silent": 1,
+      "b": 41,
+      "free_steps": 39,
+      "slots": [],
+      "probe": null,
+      "text": "Initial position: 1\n(1,2): 2\n(1,5): 5\n(1,3): 3\n(4,5): 4\n#### 4",
+      "ok": 0
+    },
+    {
+      "kind": "free",
+      "id": "m4_25",
+      "m": 4,
+      "swaps": [
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "gold": 1,
+      "trace": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "pred": 3,
+      "n_tok": 45,
+      "n_silent": 1,
+      "b": 45,
+      "free_steps": 43,
+      "slots": [],
+      "probe": null,
+      "text": "Initial position: 1\n(4, 5): 1\n(4, 5): 1\n(3, 4): 4\n(2, 3): 3\n#### 3",
+      "ok": 0
+    },
+    {
+      "kind": "free",
+      "id": "m4_26",
+      "m": 4,
+      "swaps": [
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "gold": 3,
+      "trace": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "pred": 4,
+      "n_tok": 41,
+      "n_silent": 1,
+      "b": 41,
+      "free_steps": 39,
+      "slots": [],
+      "probe": null,
+      "text": "Initial position: 1\n(1,3): 3\n(2,5): 3\n(1,4): 4\n(2,4): 4\n#### 4",
+      "ok": 0
+    },
+    {
+      "kind": "free",
+      "id": "m4_27",
+      "m": 4,
+      "swaps": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "gold": 2,
+      "trace": [
+        2,
+        3,
+        4,
+        2
+      ],
+      "pred": 4,
+      "n_tok": 41,
+      "n_silent": 1,
+      "b": 41,
+      "free_steps": 39,
+      "slots": [],
+      "probe": null,
+      "text": "Initial position: 1\n(1,2): 2\n(2,3): 3\n(3,4): 4\n(2,4): 4\n#### 4",
+      "ok": 0
+    },
+    {
+      "kind": "free",
+      "id": "m4_28",
+      "m": 4,
+      "swaps": [
+        [
+          4,
+          5
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "gold": 1,
+      "trace": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "pred": 4,
+      "n_tok": 45,
+      "n_silent": 1,
+      "b": 45,
+      "free_steps": 43,
+      "slots": [],
+      "probe": null,
+      "text": "Initial position: 1\n(4, 5): 5\n(3, 5): 3\n(2, 5): 2\n(3, 5): 4\n#### 4",
+      "ok": 0
+    },
+    {
+      "kind": "free",
+      "id": "m4_29",
+      "m": 4,
+      "swaps": [
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "gold": 1,
+      "trace": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "pred": 3,
+      "n_tok": 45,
+      "n_silent": 1,
+      "b": 45,
+      "free_steps": 43,
+      "slots": [],
+      "probe": null,
+      "text": "Initial position: 1\n(2, 3): 3\n(2, 5): 5\n(2, 4): 4\n(4, 5): 3\n#### 3",
+      "ok": 0
+    },
+    {
+      "kind": "free",
+      "id": "m4_30",
+      "m": 4,
+      "swaps": [
+        [
+          2,
+          5
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "gold": 5,
+      "trace": [
+        1,
+        5,
+        5,
+        5
+      ],
+      "pred": 4,
+      "n_tok": 45,
+      "n_silent": 1,
+      "b": 45,
+      "free_steps": 43,
+      "slots": [],
+      "probe": null,
+      "text": "Initial position: 1\n(2, 5): 5\n(1, 5): 1\n(1, 3): 3\n(3, 4): 4\n#### 4",
+      "ok": 0
+    },
+    {
+      "kind": "free",
+      "id": "m4_31",
+      "m": 4,
+      "swaps": [
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "gold": 1,
+      "trace": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "pred": 5,
+      "n_tok": 36,
+      "n_silent": 1,
+      "b": 36,
+      "free_steps": 34,
+      "slots": [],
+      "probe": null,
+      "text": "Initial position: 1\n(a, b): 3\n(a, b): 4\n(a, b): 5\n(a, b): 5 #### 5",
+      "ok": 0
+    },
+    {
+      "kind": "free",
+      "id": "m4_32",
+      "m": 4,
+      "swaps": [
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "gold": 1,
+      "trace": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "pred": 2,
+      "n_tok": 45,
+      "n_silent": 1,
+      "b": 45,
+      "free_steps": 43,
+      "slots": [],
+      "probe": null,
+      "text": "Initial position: 1\n(3, 5): 5\n(3, 5): 5\n(4, 5): 4\n(2, 5): 2\n#### 2",
+      "ok": 0
+    },
+    {
+      "kind": "free",
+      "id": "m4_33",
+      "m": 4,
+      "swaps": [
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "gold": 1,
+      "trace": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "pred": 4,
+      "n_tok": 37,
+      "n_silent": 1,
+      "b": 37,
+      "free_steps": 35,
+      "slots": [],
+      "probe": null,
+      "text": "Initial position: 1\n(a, b): 4\n(a, b): 5\n(a, b): 4\n(a, b): 4\n#### 4",
+      "ok": 0
+    },
+    {
+      "kind": "free",
+      "id": "m4_34",
+      "m": 4,
+      "swaps": [
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "gold": 3,
+      "trace": [
+        4,
+        1,
+        3,
+        3
+      ],
+      "pred": 3,
+      "n_tok": 41,
+      "n_silent": 1,
+      "b": 41,
+      "free_steps": 39,
+      "slots": [],
+      "probe": null,
+      "text": "Initial position: 1\n(1,4): 4\n(1,4): 1\n(1,3): 3\n(2,5): 3\n#### 3",
+      "ok": 1
+    },
+    {
+      "kind": "free",
+      "id": "m4_35",
+      "m": 4,
+      "swaps": [
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "gold": 2,
+      "trace": [
+        5,
+        2,
+        2,
+        2
+      ],
+      "pred": 1,
+      "n_tok": 41,
+      "n_silent": 1,
+      "b": 41,
+      "free_steps": 39,
+      "slots": [],
+      "probe": null,
+      "text": "Initial position: 1\n(1,5): 5\n(2,5): 5\n(1,3): 3\n(1,3): 1\n#### 1",
+      "ok": 0
+    },
+    {
+      "kind": "free",
+      "id": "m4_36",
+      "m": 4,
+      "swaps": [
+        [
+          2,
+          4
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "gold": 4,
+      "trace": [
+        1,
+        4,
+        4,
+        4
+      ],
+      "pred": 3,
+      "n_tok": 45,
+      "n_silent": 1,
+      "b": 45,
+      "free_steps": 43,
+      "slots": [],
+      "probe": null,
+      "text": "Initial position: 1\n(2, 4): 4\n(1, 4): 1\n(1, 5): 5\n(2, 3): 3\n#### 3",
+      "ok": 0
+    },
+    {
+      "kind": "free",
+      "id": "m4_37",
+      "m": 4,
+      "swaps": [
+        [
+          2,
+          5
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "gold": 5,
+      "trace": [
+        1,
+        5,
+        5,
+        5
+      ],
+      "pred": 4,
+      "n_tok": 45,
+      "n_silent": 1,
+      "b": 45,
+      "free_steps": 43,
+      "slots": [],
+      "probe": null,
+      "text": "Initial position: 1\n(2, 5): 5\n(1, 5): 1\n(1, 3): 3\n(3, 4): 4\n#### 4",
+      "ok": 0
+    },
+    {
+      "kind": "free",
+      "id": "m4_38",
+      "m": 4,
+      "swaps": [
+        [
+          3,
+          4
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "gold": 5,
+      "trace": [
+        1,
+        2,
+        2,
+        5
+      ],
+      "pred": 5,
+      "n_tok": 44,
+      "n_silent": 1,
+      "b": 44,
+      "free_steps": 42,
+      "slots": [],
+      "probe": null,
+      "text": "Initial position: 1\n(3, 4): 4\n(1, 2): 2\n(1, 5): 5\n(2, 5): 5 #### 5",
+      "ok": 1
+    },
+    {
+      "kind": "free",
+      "id": "m4_39",
+      "m": 4,
+      "swaps": [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "gold": 5,
+      "trace": [
+        4,
+        4,
+        5,
+        5
+      ],
+      "pred": 2,
+      "n_tok": 41,
+      "n_silent": 1,
+      "b": 41,
+      "free_steps": 39,
+      "slots": [],
+      "probe": null,
+      "text": "Initial position: 1\n(1,4): 4\n(2,5): 4\n(4,5): 5\n(2,4): 2\n#### 2",
+      "ok": 0
+    },
+    {
+      "kind": "free",
+      "id": "m4_40",
+      "m": 4,
+      "swaps": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "gold": 1,
+      "trace": [
+        3,
+        3,
+        1,
+        1
+      ],
+      "pred": 4,
+      "n_tok": 41,
+      "n_silent": 1,
+      "b": 41,
+      "free_steps": 39,
+      "slots": [],
+      "probe": null,
+      "text": "Initial position: 1\n(1,3): 3\n(1,5): 5\n(1,3): 3\n(3,4): 4\n#### 4",
+      "ok": 0
+    },
+    {
+      "kind": "free",
+      "id": "m4_41",
+      "m": 4,
+      "swaps": [
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "gold": 3,
+      "trace": [
+        5,
+        5,
+        2,
+        3
+      ],
+      "pred": 3,
+      "n_tok": 45,
+      "n_silent": 1,
+      "b": 45,
+      "free_steps": 43,
+      "slots": [],
+      "probe": null,
+      "text": "Initial position: 1\n(1, 5): 5\n(1, 2): 2\n(2, 5): 5\n(2, 3): 3\n#### 3",
+      "ok": 1
+    },
+    {
+      "kind": "free",
+      "id": "m4_42",
+      "m": 4,
+      "swaps": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "gold": 4,
+      "trace": [
+        2,
+        2,
+        4,
+        4
+      ],
+      "pred": 5,
+      "n_tok": 41,
+      "n_silent": 1,
+      "b": 41,
+      "free_steps": 39,
+      "slots": [],
+      "probe": null,
+      "text": "Initial position: 1\n(1,2): 2\n(1,3): 3\n(2,4): 4\n(1,5): 5\n#### 5",
+      "ok": 0
+    },
+    {
+      "kind": "free",
+      "id": "m4_43",
+      "m": 4,
+      "swaps": [
+        [
+          1,
+          5
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "gold": 2,
+      "trace": [
+        5,
+        3,
+        4,
+        2
+      ],
+      "pred": 2,
+      "n_tok": 45,
+      "n_silent": 1,
+      "b": 45,
+      "free_steps": 43,
+      "slots": [],
+      "probe": null,
+      "text": "Initial position: 1\n(1, 5): 5\n(3, 5): 5\n(3, 4): 4\n(2, 4): 2\n#### 2",
+      "ok": 1
+    },
+    {
+      "kind": "free",
+      "id": "m4_44",
+      "m": 4,
+      "swaps": [
+        [
+          2,
+          4
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "gold": 2,
+      "trace": [
+        1,
+        3,
+        2,
+        2
+      ],
+      "pred": 5,
+      "n_tok": 41,
+      "n_silent": 1,
+      "b": 41,
+      "free_steps": 39,
+      "slots": [],
+      "probe": null,
+      "text": "Initial position: 1\n(2,4): 4\n(1,3): 3\n(2,3): 3\n(1,5): 5\n#### 5",
+      "ok": 0
+    },
+    {
+      "kind": "free",
+      "id": "m4_45",
+      "m": 4,
+      "swaps": [
+        [
+          2,
+          4
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "gold": 4,
+      "trace": [
+        1,
+        4,
+        4,
+        4
+      ],
+      "pred": 3,
+      "n_tok": 45,
+      "n_silent": 1,
+      "b": 45,
+      "free_steps": 43,
+      "slots": [],
+      "probe": null,
+      "text": "Initial position: 1\n(2, 4): 4\n(1, 4): 1\n(2, 5): 5\n(2, 3): 3\n#### 3",
+      "ok": 0
+    },
+    {
+      "kind": "free",
+      "id": "m4_46",
+      "m": 4,
+      "swaps": [
+        [
+          1,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "gold": 3,
+      "trace": [
+        4,
+        4,
+        3,
+        3
+      ],
+      "pred": 3,
+      "n_tok": 45,
+      "n_silent": 1,
+      "b": 45,
+      "free_steps": 43,
+      "slots": [],
+      "probe": null,
+      "text": "Initial position: 1\n(1, 4): 4\n(3, 5): 4\n(3, 4): 3\n(2, 5): 3\n#### 3",
+      "ok": 1
+    },
+    {
+      "kind": "free",
+      "id": "m4_47",
+      "m": 4,
+      "swaps": [
+        [
+          4,
+          5
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "gold": 2,
+      "trace": [
+        1,
+        1,
+        4,
+        2
+      ],
+      "pred": 2,
+      "n_tok": 45,
+      "n_silent": 1,
+      "b": 45,
+      "free_steps": 43,
+      "slots": [],
+      "probe": null,
+      "text": "Initial position: 1\n(4, 5): 5\n(3, 5): 3\n(1, 4): 4\n(2, 4): 2\n#### 2",
+      "ok": 1
+    },
+    {
+      "kind": "free",
+      "id": "m4_48",
+      "m": 4,
+      "swaps": [
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "gold": 3,
+      "trace": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "pred": 3,
+      "n_tok": 45,
+      "n_silent": 1,
+      "b": 45,
+      "free_steps": 43,
+      "slots": [],
+      "probe": null,
+      "text": "Initial position: 1\n(4, 5): 1\n(4, 5): 1\n(1, 4): 4\n(3, 4): 3\n#### 3",
+      "ok": 1
+    },
+    {
+      "kind": "free",
+      "id": "m4_49",
+      "m": 4,
+      "swaps": [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "gold": 3,
+      "trace": [
+        4,
+        2,
+        2,
+        3
+      ],
+      "pred": 5,
+      "n_tok": 41,
+      "n_silent": 1,
+      "b": 41,
+      "free_steps": 39,
+      "slots": [],
+      "probe": null,
+      "text": "Initial position: 1\n(1,4): 4\n(2,4): 4\n(4,5): 5\n(2,3): 5\n#### 5",
+      "ok": 0
+    },
+    {
+      "kind": "slots",
+      "id": "m4_0",
+      "m": 4,
+      "swaps": [
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "gold": 5,
+      "trace": [
+        3,
+        3,
+        4,
+        5
+      ],
+      "pred": 5,
+      "n_tok": 41,
+      "n_silent": 36,
+      "b": 6,
+      "free_steps": 0,
+      "slots": [
+        3,
+        3,
+        4,
+        5
+      ],
+      "probe": null,
+      "text": "Initial position: 1\n(1,3): 3\n(2,5): 3\n(3,4): 4\n(4,5): 5\n#### 5",
+      "ok": 1
+    },
+    {
+      "kind": "slots",
+      "id": "m4_1",
+      "m": 4,
+      "swaps": [
+        [
+          3,
+          5
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "gold": 4,
+      "trace": [
+        1,
+        1,
+        2,
+        4
+      ],
+      "pred": 4,
+      "n_tok": 41,
+      "n_silent": 36,
+      "b": 6,
+      "free_steps": 0,
+      "slots": [
+        5,
+        3,
+        2,
+        4
+      ],
+      "probe": null,
+      "text": "Initial position: 1\n(3,5): 5\n(2,3): 3\n(1,2): 2\n(2,4): 4\n#### 4",
+      "ok": 1
+    },
+    {
+      "kind": "slots",
+      "id": "m4_2",
+      "m": 4,
+      "swaps": [
+        [
+          3,
+          5
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "gold": 4,
+      "trace": [
+        1,
+        4,
+        4,
+        4
+      ],
+      "pred": 3,
+      "n_tok": 41,
+      "n_silent": 36,
+      "b": 6,
+      "free_steps": 0,
+      "slots": [
+        5,
+        4,
+        2,
+        3
+      ],
+      "probe": null,
+      "text": "Initial position: 1\n(3,5): 5\n(1,4): 4\n(1,2): 2\n(3,5): 3\n#### 3",
+      "ok": 0
+    },
+    {
+      "kind": "slots",
+      "id": "m4_3",
+      "m": 4,
+      "swaps": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "gold": 2,
+      "trace": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "pred": 4,
+      "n_tok": 41,
+      "n_silent": 36,
+      "b": 6,
+      "free_steps": 0,
+      "slots": [
+        2,
+        5,
+        3,
+        4
+      ],
+      "probe": null,
+      "text": "Initial position: 1\n(1,2): 2\n(1,5): 5\n(1,3): 3\n(1,5): 4\n#### 4",
+      "ok": 0
+    },
+    {
+      "kind": "slots",
+      "id": "m4_4",
+      "m": 4,
+      "swaps": [
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "gold": 5,
+      "trace": [
+        1,
+        1,
+        1,
+        5
+      ],
+      "pred": 1,
+      "n_tok": 41,
+      "n_silent": 36,
+      "b": 6,
+      "free_steps": 0,
+      "slots": [
+        3,
+        3,
+        5,
+        1
+      ],
+      "probe": null,
+      "text": "Initial position: 1\n(2,3): 3\n(2,3): 3\n(3,5): 5\n(1,5): 1\n#### 1",
+      "ok": 0
+    },
+    {
+      "kind": "slots",
+      "id": "m4_5",
+      "m": 4,
+      "swaps": [
+        [
+          4,
+          5
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "gold": 5,
+      "trace": [
+        1,
+        1,
+        5,
+        5
+      ],
+      "pred": 4,
+      "n_tok": 41,
+      "n_silent": 36,
+      "b": 6,
+      "free_steps": 0,
+      "slots": [
+        4,
+        4,
+        5,
+        4
+      ],
+      "probe": null,
+      "text": "Initial position: 1\n(4,5): 4\n(3,5): 4\n(1,5): 5\n(1,4): 4\n#### 4",
+      "ok": 0
+    },
+    {
+      "kind": "slots",
+      "id": "m4_6",
+      "m": 4,
+      "swaps": [
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "gold": 1,
+      "trace": [
+        1,
+        1,
+        4,
+        1
+      ],
+      "pred": 1,
+      "n_tok": 41,
+      "n_silent": 36,
+      "b": 6,
+      "free_steps": 0,
+      "slots": [
+        5,
+        4,
+        2,
+        1
+      ],
+      "probe": null,
+      "text": "Initial position: 1\n(2,5): 5\n(2,4): 4\n(1,4): 2\n(1,4): 1\n#### 1",
+      "ok": 1
+    },
+    {
+      "kind": "slots",
+      "id": "m4_7",
+      "m": 4,
+      "swaps": [
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "gold": 1,
+      "trace": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "pred": 4,
+      "n_tok": 41,
+      "n_silent": 36,
+      "b": 6,
+      "free_steps": 0,
+      "slots": [
+        4,
+        5,
+        3,
+        4
+      ],
+      "probe": null,
+      "text": "Initial position: 1\n(3,4): 4\n(4,5): 5\n(3,5): 3\n(4,5): 4\n#### 4",
+      "ok": 0
+    },
+    {
+      "kind": "slots",
+      "id": "m4_8",
+      "m": 4,
+      "swaps": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "gold": 4,
+      "trace": [
+        2,
+        2,
+        4,
+        4
+      ],
+      "pred": 4,
+      "n_tok": 41,
+      "n_silent": 36,
+      "b": 6,
+      "free_steps": 0,
+      "slots": [
+        2,
+        4,
+        4,
+        4
+      ],
+      "probe": null,
+      "text": "Initial position: 1\n(1,2): 2\n(1,4): 4\n(2,4): 4\n(3,5): 4\n#### 4",
+      "ok": 1
+    },
+    {
+      "kind": "slots",
+      "id": "m4_9",
+      "m": 4,
+      "swaps": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "gold": 2,
+      "trace": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "pred": 5,
+      "n_tok": 41,
+      "n_silent": 36,
+      "b": 6,
+      "free_steps": 0,
+      "slots": [
+        2,
+        5,
+        4,
+        5
+      ],
+      "probe": null,
+      "text": "Initial position: 1\n(1,2): 2\n(1,5): 5\n(1,4): 4\n(4,5): 5\n#### 5",
+      "ok": 0
+    },
+    {
+      "kind": "slots",
+      "id": "m4_10",
+      "m": 4,
+      "swaps": [
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "gold": 3,
+      "trace": [
+        1,
+        1,
+        3,
+        3
+      ],
+      "pred": 5,
+      "n_tok": 41,
+      "n_silent": 36,
+      "b": 6,
+      "free_steps": 0,
+      "slots": [
+        4,
+        4,
+        3,
+        5
+      ],
+      "probe": null,
+      "text": "Initial position: 1\n(2,4): 4\n(2,5): 4\n(1,3): 3\n(1,5): 5\n#### 5",
+      "ok": 0
+    },
+    {
+      "kind": "slots",
+      "id": "m4_11",
+      "m": 4,
+      "swaps": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "gold": 1,
+      "trace": [
+        3,
+        3,
+        1,
+        1
+      ],
+      "pred": 4,
+      "n_tok": 41,
+      "n_silent": 36,
+      "b": 6,
+      "free_steps": 0,
+      "slots": [
+        3,
+        5,
+        3,
+        4
+      ],
+      "probe": null,
+      "text": "Initial position: 1\n(1,3): 3\n(1,5): 5\n(1,3): 3\n(2,5): 4\n#### 4",
+      "ok": 0
+    },
+    {
+      "kind": "slots",
+      "id": "m4_12",
+      "m": 4,
+      "swaps": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "gold": 2,
+      "trace": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "pred": 5,
+      "n_tok": 41,
+      "n_silent": 36,
+      "b": 6,
+      "free_steps": 0,
+      "slots": [
+        2,
+        4,
+        4,
+        5
+      ],
+      "probe": null,
+      "text": "Initial position: 1\n(1,2): 2\n(1,4): 4\n(3,5): 4\n(4,5): 5\n#### 5",
+      "ok": 0
+    },
+    {
+      "kind": "slots",
+      "id": "m4_13",
+      "m": 4,
+      "swaps": [
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "gold": 1,
+      "trace": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "pred": 2,
+      "n_tok": 41,
+      "n_silent": 36,
+      "b": 6,
+      "free_steps": 0,
+      "slots": [
+        4,
+        3,
+        4,
+        2
+      ],
+      "probe": null,
+      "text": "Initial position: 1\n(2,4): 4\n(3,4): 3\n(4,5): 4\n(2,5): 2\n#### 2",
+      "ok": 0
+    },
+    {
+      "kind": "slots",
+      "id": "m4_14",
+      "m": 4,
+      "swaps": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "gold": 2,
+      "trace": [
+        3,
+        3,
+        2,
+        2
+      ],
+      "pred": 5,
+      "n_tok": 41,
+      "n_silent": 36,
+      "b": 6,
+      "free_steps": 0,
+      "slots": [
+        3,
+        4,
+        3,
+        5
+      ],
+      "probe": null,
+      "text": "Initial position: 1\n(1,3): 3\n(1,4): 4\n(2,3): 3\n(1,5): 5\n#### 5",
+      "ok": 0
+    },
+    {
+      "kind": "slots",
+      "id": "m4_15",
+      "m": 4,
+      "swaps": [
+        [
+          3,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "gold": 4,
+      "trace": [
+        1,
+        5,
+        2,
+        4
+      ],
+      "pred": 4,
+      "n_tok": 41,
+      "n_silent": 36,
+      "b": 6,
+      "free_steps": 0,
+      "slots": [
+        4,
+        5,
+        5,
+        4
+      ],
+      "probe": null,
+      "text": "Initial position: 1\n(3,4): 4\n(1,5): 5\n(2,5): 5\n(2,4): 4\n#### 4",
+      "ok": 1
+    },
+    {
+      "kind": "slots",
+      "id": "m4_16",
+      "m": 4,
+      "swaps": [
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "gold": 5,
+      "trace": [
+        4,
+        4,
+        4,
+        5
+      ],
+      "pred": 4,
+      "n_tok": 41,
+      "n_silent": 36,
+      "b": 6,
+      "free_steps": 0,
+      "slots": [
+        4,
+        2,
+        2,
+        4
+      ],
+      "probe": null,
+      "text": "Initial position: 1\n(1,4): 4\n(1,2): 2\n(2,5): 2\n(4,5): 4\n#### 4",
+      "ok": 0
+    },
+    {
+      "kind": "slots",
+      "id": "m4_17",
+      "m": 4,
+      "swaps": [
+        [
+          3,
+          5
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "gold": 3,
+      "trace": [
+        1,
+        1,
+        3,
+        3
+      ],
+      "pred": 4,
+      "n_tok": 41,
+      "n_silent": 36,
+      "b": 6,
+      "free_steps": 0,
+      "slots": [
+        5,
+        3,
+        1,
+        4
+      ],
+      "probe": null,
+      "text": "Initial position: 1\n(3,5): 5\n(2,3): 3\n(1,3): 1\n(2,4): 4\n#### 4",
+      "ok": 0
+    },
+    {
+      "kind": "slots",
+      "id": "m4_18",
+      "m": 4,
+      "swaps": [
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "gold": 1,
+      "trace": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "pred": 4,
+      "n_tok": 41,
+      "n_silent": 36,
+      "b": 6,
+      "free_steps": 0,
+      "slots": [
+        4,
+        3,
+        2,
+        4
+      ],
+      "probe": null,
+      "text": "Initial position: 1\n(3,4): 4\n(3,4): 3\n(2,4): 2\n(2,4): 4\n#### 4",
+      "ok": 0
+    },
+    {
+      "kind": "slots",
+      "id": "m4_19",
+      "m": 4,
+      "swaps": [
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "gold": 4,
+      "trace": [
+        1,
+        1,
+        1,
+        4
+      ],
+      "pred": 4,
+      "n_tok": 41,
+      "n_silent": 36,
+      "b": 6,
+      "free_steps": 0,
+      "slots": [
+        3,
+        3,
+        4,
+        4
+      ],
+      "probe": null,
+      "text": "Initial position: 1\n(2,3): 3\n(2,3): 3\n(2,4): 4\n(1,4): 4\n#### 4",
+      "ok": 1
+    },
+    {
+      "kind": "slots",
+      "id": "m4_20",
+      "m": 4,
+      "swaps": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "gold": 5,
+      "trace": [
+        2,
+        3,
+        5,
+        5
+      ],
+      "pred": 4,
+      "n_tok": 41,
+      "n_silent": 36,
+      "b": 6,
+      "free_steps": 0,
+      "slots": [
+        2,
+        3,
+        3,
+        4
+      ],
+      "probe": null,
+      "text": "Initial position: 1\n(1,2): 2\n(2,3): 3\n(3,5): 3\n(1,3): 4\n#### 4",
+      "ok": 0
+    },
+    {
+      "kind": "slots",
+      "id": "m4_21",
+      "m": 4,
+      "swaps": [
+        [
+          3,
+          5
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "gold": 1,
+      "trace": [
+        1,
+        1,
+        5,
+        1
+      ],
+      "pred": 5,
+      "n_tok": 41,
+      "n_silent": 36,
+      "b": 6,
+      "free_steps": 0,
+      "slots": [
+        5,
+        5,
+        1,
+        5
+      ],
+      "probe": null,
+      "text": "Initial position: 1\n(3,5): 5\n(2,4): 5\n(1,5): 1\n(1,5): 5\n#### 5",
+      "ok": 0
+    },
+    {
+      "kind": "slots",
+      "id": "m4_22",
+      "m": 4,
+      "swaps": [
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "gold": 1,
+      "trace": [
+        1,
+        1,
+        3,
+        1
+      ],
+      "pred": 1,
+      "n_tok": 41,
+      "n_silent": 36,
+      "b": 6,
+      "free_steps": 0,
+      "slots": [
+        3,
+        3,
+        4,
+        1
+      ],
+      "probe": null,
+      "text": "Initial position: 1\n(2,3): 3\n(2,4): 3\n(1,3): 4\n(1,3): 1\n#### 1",
+      "ok": 1
+    },
+    {
+      "kind": "slots",
+      "id": "m4_23",
+      "m": 4,
+      "swaps": [
+        [
+          1,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "gold": 5,
+      "trace": [
+        4,
+        4,
+        3,
+        5
+      ],
+      "pred": 3,
+      "n_tok": 41,
+      "n_silent": 36,
+      "b": 6,
+      "free_steps": 0,
+      "slots": [
+        4,
+        4,
+        3,
+        3
+      ],
+      "probe": null,
+      "text": "Initial position: 1\n(1,4): 4\n(3,5): 4\n(3,4): 3\n(3,5): 3\n#### 3",
+      "ok": 0
+    },
+    {
+      "kind": "slots",
+      "id": "m4_24",
+      "m": 4,
+      "swaps": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "gold": 2,
+      "trace": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "pred": 4,
+      "n_tok": 41,
+      "n_silent": 36,
+      "b": 6,
+      "free_steps": 0,
+      "slots": [
+        2,
+        5,
+        3,
+        4
+      ],
+      "probe": null,
+      "text": "Initial position: 1\n(1,2): 2\n(1,5): 5\n(1,3): 3\n(4,5): 4\n#### 4",
+      "ok": 0
+    },
+    {
+      "kind": "slots",
+      "id": "m4_25",
+      "m": 4,
+      "swaps": [
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "gold": 1,
+      "trace": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "pred": 3,
+      "n_tok": 41,
+      "n_silent": 36,
+      "b": 6,
+      "free_steps": 0,
+      "slots": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "probe": null,
+      "text": "Initial position: 1\n(4,5): 1\n(4,5): 1\n(3,4): 4\n(2,3): 3\n#### 3",
+      "ok": 0
+    },
+    {
+      "kind": "slots",
+      "id": "m4_26",
+      "m": 4,
+      "swaps": [
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "gold": 3,
+      "trace": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "pred": 4,
+      "n_tok": 41,
+      "n_silent": 36,
+      "b": 6,
+      "free_steps": 0,
+      "slots": [
+        3,
+        3,
+        4,
+        4
+      ],
+      "probe": null,
+      "text": "Initial position: 1\n(1,3): 3\n(2,5): 3\n(1,4): 4\n(2,4): 4\n#### 4",
+      "ok": 0
+    },
+    {
+      "kind": "slots",
+      "id": "m4_27",
+      "m": 4,
+      "swaps": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "gold": 2,
+      "trace": [
+        2,
+        3,
+        4,
+        2
+      ],
+      "pred": 4,
+      "n_tok": 41,
+      "n_silent": 36,
+      "b": 6,
+      "free_steps": 0,
+      "slots": [
+        2,
+        3,
+        4,
+        4
+      ],
+      "probe": null,
+      "text": "Initial position: 1\n(1,2): 2\n(2,3): 3\n(3,4): 4\n(2,4): 4\n#### 4",
+      "ok": 0
+    },
+    {
+      "kind": "slots",
+      "id": "m4_28",
+      "m": 4,
+      "swaps": [
+        [
+          4,
+          5
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "gold": 1,
+      "trace": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "pred": 5,
+      "n_tok": 41,
+      "n_silent": 36,
+      "b": 6,
+      "free_steps": 0,
+      "slots": [
+        4,
+        4,
+        4,
+        5
+      ],
+      "probe": null,
+      "text": "Initial position: 1\n(4,5): 4\n(3,5): 4\n(2,5): 4\n(3,5): 5\n#### 5",
+      "ok": 0
+    },
+    {
+      "kind": "slots",
+      "id": "m4_29",
+      "m": 4,
+      "swaps": [
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "gold": 1,
+      "trace": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "pred": 4,
+      "n_tok": 41,
+      "n_silent": 36,
+      "b": 6,
+      "free_steps": 0,
+      "slots": [
+        3,
+        3,
+        4,
+        4
+      ],
+      "probe": null,
+      "text": "Initial position: 1\n(2,3): 3\n(2,5): 3\n(2,4): 4\n(4,5): 4\n#### 4",
+      "ok": 0
+    },
+    {
+      "kind": "slots",
+      "id": "m4_30",
+      "m": 4,
+      "swaps": [
+        [
+          2,
+          5
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "gold": 5,
+      "trace": [
+        1,
+        5,
+        5,
+        5
+      ],
+      "pred": 4,
+      "n_tok": 41,
+      "n_silent": 36,
+      "b": 6,
+      "free_steps": 0,
+      "slots": [
+        5,
+        1,
+        3,
+        4
+      ],
+      "probe": null,
+      "text": "Initial position: 1\n(2,5): 5\n(1,5): 1\n(1,3): 3\n(3,4): 4\n#### 4",
+      "ok": 0
+    },
+    {
+      "kind": "slots",
+      "id": "m4_31",
+      "m": 4,
+      "swaps": [
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "gold": 1,
+      "trace": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "pred": 5,
+      "n_tok": 41,
+      "n_silent": 36,
+      "b": 6,
+      "free_steps": 0,
+      "slots": [
+        3,
+        4,
+        5,
+        5
+      ],
+      "probe": null,
+      "text": "Initial position: 1\n(2,3): 3\n(3,4): 4\n(3,5): 5\n(3,5): 5\n#### 5",
+      "ok": 0
+    },
+    {
+      "kind": "slots",
+      "id": "m4_32",
+      "m": 4,
+      "swaps": [
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "gold": 1,
+      "trace": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "pred": 2,
+      "n_tok": 41,
+      "n_silent": 36,
+      "b": 6,
+      "free_steps": 0,
+      "slots": [
+        5,
+        5,
+        4,
+        2
+      ],
+      "probe": null,
+      "text": "Initial position: 1\n(3,5): 5\n(3,5): 5\n(4,5): 4\n(2,5): 2\n#### 2",
+      "ok": 0
+    },
+    {
+      "kind": "slots",
+      "id": "m4_33",
+      "m": 4,
+      "swaps": [
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "gold": 1,
+      "trace": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "pred": 2,
+      "n_tok": 41,
+      "n_silent": 36,
+      "b": 6,
+      "free_steps": 0,
+      "slots": [
+        4,
+        4,
+        3,
+        2
+      ],
+      "probe": null,
+      "text": "Initial position: 1\n(3,4): 4\n(3,5): 4\n(3,4): 3\n(2,4): 2\n#### 2",
+      "ok": 0
+    },
+    {
+      "kind": "slots",
+      "id": "m4_34",
+      "m": 4,
+      "swaps": [
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "gold": 3,
+      "trace": [
+        4,
+        1,
+        3,
+        3
+      ],
+      "pred": 3,
+      "n_tok": 41,
+      "n_silent": 36,
+      "b": 6,
+      "free_steps": 0,
+      "slots": [
+        4,
+        1,
+        3,
+        3
+      ],
+      "probe": null,
+      "text": "Initial position: 1\n(1,4): 4\n(1,4): 1\n(1,3): 3\n(2,5): 3\n#### 3",
+      "ok": 1
+    },
+    {
+      "kind": "slots",
+      "id": "m4_35",
+      "m": 4,
+      "swaps": [
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "gold": 2,
+      "trace": [
+        5,
+        2,
+        2,
+        2
+      ],
+      "pred": 1,
+      "n_tok": 41,
+      "n_silent": 36,
+      "b": 6,
+      "free_steps": 0,
+      "slots": [
+        5,
+        5,
+        3,
+        1
+      ],
+      "probe": null,
+      "text": "Initial position: 1\n(1,5): 5\n(2,5): 5\n(1,3): 3\n(1,3): 1\n#### 1",
+      "ok": 0
+    },
+    {
+      "kind": "slots",
+      "id": "m4_36",
+      "m": 4,
+      "swaps": [
+        [
+          2,
+          4
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "gold": 4,
+      "trace": [
+        1,
+        4,
+        4,
+        4
+      ],
+      "pred": 3,
+      "n_tok": 41,
+      "n_silent": 36,
+      "b": 6,
+      "free_steps": 0,
+      "slots": [
+        4,
+        1,
+        5,
+        3
+      ],
+      "probe": null,
+      "text": "Initial position: 1\n(2,4): 4\n(1,4): 1\n(1,5): 5\n(2,3): 3\n#### 3",
+      "ok": 0
+    },
+    {
+      "kind": "slots",
+      "id": "m4_37",
+      "m": 4,
+      "swaps": [
+        [
+          2,
+          5
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "gold": 5,
+      "trace": [
+        1,
+        5,
+        5,
+        5
+      ],
+      "pred": 4,
+      "n_tok": 41,
+      "n_silent": 36,
+      "b": 6,
+      "free_steps": 0,
+      "slots": [
+        5,
+        1,
+        3,
+        4
+      ],
+      "probe": null,
+      "text": "Initial position: 1\n(2,5): 5\n(1,5): 1\n(1,3): 3\n(3,4): 4\n#### 4",
+      "ok": 0
+    },
+    {
+      "kind": "slots",
+      "id": "m4_38",
+      "m": 4,
+      "swaps": [
+        [
+          3,
+          4
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "gold": 5,
+      "trace": [
+        1,
+        2,
+        2,
+        5
+      ],
+      "pred": 3,
+      "n_tok": 41,
+      "n_silent": 36,
+      "b": 6,
+      "free_steps": 0,
+      "slots": [
+        4,
+        2,
+        5,
+        3
+      ],
+      "probe": null,
+      "text": "Initial position: 1\n(3,4): 4\n(1,2): 2\n(1,5): 5\n(2,5): 3\n#### 3",
+      "ok": 0
+    },
+    {
+      "kind": "slots",
+      "id": "m4_39",
+      "m": 4,
+      "swaps": [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "gold": 5,
+      "trace": [
+        4,
+        4,
+        5,
+        5
+      ],
+      "pred": 2,
+      "n_tok": 41,
+      "n_silent": 36,
+      "b": 6,
+      "free_steps": 0,
+      "slots": [
+        4,
+        4,
+        5,
+        2
+      ],
+      "probe": null,
+      "text": "Initial position: 1\n(1,4): 4\n(2,5): 4\n(4,5): 5\n(2,4): 2\n#### 2",
+      "ok": 0
+    },
+    {
+      "kind": "slots",
+      "id": "m4_40",
+      "m": 4,
+      "swaps": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "gold": 1,
+      "trace": [
+        3,
+        3,
+        1,
+        1
+      ],
+      "pred": 4,
+      "n_tok": 41,
+      "n_silent": 36,
+      "b": 6,
+      "free_steps": 0,
+      "slots": [
+        3,
+        5,
+        3,
+        4
+      ],
+      "probe": null,
+      "text": "Initial position: 1\n(1,3): 3\n(1,5): 5\n(1,3): 3\n(3,4): 4\n#### 4",
+      "ok": 0
+    },
+    {
+      "kind": "slots",
+      "id": "m4_41",
+      "m": 4,
+      "swaps": [
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "gold": 3,
+      "trace": [
+        5,
+        5,
+        2,
+        3
+      ],
+      "pred": 3,
+      "n_tok": 41,
+      "n_silent": 36,
+      "b": 6,
+      "free_steps": 0,
+      "slots": [
+        5,
+        2,
+        5,
+        3
+      ],
+      "probe": null,
+      "text": "Initial position: 1\n(1,5): 5\n(1,2): 2\n(2,5): 5\n(2,3): 3\n#### 3",
+      "ok": 1
+    },
+    {
+      "kind": "slots",
+      "id": "m4_42",
+      "m": 4,
+      "swaps": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "gold": 4,
+      "trace": [
+        2,
+        2,
+        4,
+        4
+      ],
+      "pred": 5,
+      "n_tok": 41,
+      "n_silent": 36,
+      "b": 6,
+      "free_steps": 0,
+      "slots": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "probe": null,
+      "text": "Initial position: 1\n(1,2): 2\n(1,3): 3\n(2,4): 4\n(1,5): 5\n#### 5",
+      "ok": 0
+    },
+    {
+      "kind": "slots",
+      "id": "m4_43",
+      "m": 4,
+      "swaps": [
+        [
+          1,
+          5
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "gold": 2,
+      "trace": [
+        5,
+        3,
+        4,
+        2
+      ],
+      "pred": 4,
+      "n_tok": 41,
+      "n_silent": 36,
+      "b": 6,
+      "free_steps": 0,
+      "slots": [
+        5,
+        5,
+        4,
+        4
+      ],
+      "probe": null,
+      "text": "Initial position: 1\n(1,5): 5\n(3,5): 5\n(3,4): 4\n(2,4): 4\n#### 4",
+      "ok": 0
+    },
+    {
+      "kind": "slots",
+      "id": "m4_44",
+      "m": 4,
+      "swaps": [
+        [
+          2,
+          4
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "gold": 2,
+      "trace": [
+        1,
+        3,
+        2,
+        2
+      ],
+      "pred": 5,
+      "n_tok": 41,
+      "n_silent": 36,
+      "b": 6,
+      "free_steps": 0,
+      "slots": [
+        4,
+        3,
+        3,
+        5
+      ],
+      "probe": null,
+      "text": "Initial position: 1\n(2,4): 4\n(1,3): 3\n(2,3): 3\n(1,5): 5\n#### 5",
+      "ok": 0
+    },
+    {
+      "kind": "slots",
+      "id": "m4_45",
+      "m": 4,
+      "swaps": [
+        [
+          2,
+          4
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "gold": 4,
+      "trace": [
+        1,
+        4,
+        4,
+        4
+      ],
+      "pred": 3,
+      "n_tok": 41,
+      "n_silent": 36,
+      "b": 6,
+      "free_steps": 0,
+      "slots": [
+        4,
+        1,
+        5,
+        3
+      ],
+      "probe": null,
+      "text": "Initial position: 1\n(2,4): 4\n(1,4): 1\n(2,5): 5\n(2,3): 3\n#### 3",
+      "ok": 0
+    },
+    {
+      "kind": "slots",
+      "id": "m4_46",
+      "m": 4,
+      "swaps": [
+        [
+          1,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "gold": 3,
+      "trace": [
+        4,
+        4,
+        3,
+        3
+      ],
+      "pred": 3,
+      "n_tok": 41,
+      "n_silent": 36,
+      "b": 6,
+      "free_steps": 0,
+      "slots": [
+        4,
+        4,
+        3,
+        3
+      ],
+      "probe": null,
+      "text": "Initial position: 1\n(1,4): 4\n(3,5): 4\n(3,4): 3\n(2,5): 3\n#### 3",
+      "ok": 1
+    },
+    {
+      "kind": "slots",
+      "id": "m4_47",
+      "m": 4,
+      "swaps": [
+        [
+          4,
+          5
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "gold": 2,
+      "trace": [
+        1,
+        1,
+        4,
+        2
+      ],
+      "pred": 2,
+      "n_tok": 41,
+      "n_silent": 36,
+      "b": 6,
+      "free_steps": 0,
+      "slots": [
+        4,
+        4,
+        1,
+        2
+      ],
+      "probe": null,
+      "text": "Initial position: 1\n(4,5): 4\n(3,5): 4\n(1,4): 1\n(2,4): 2\n#### 2",
+      "ok": 1
+    },
+    {
+      "kind": "slots",
+      "id": "m4_48",
+      "m": 4,
+      "swaps": [
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "gold": 3,
+      "trace": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "pred": 3,
+      "n_tok": 41,
+      "n_silent": 36,
+      "b": 6,
+      "free_steps": 0,
+      "slots": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "probe": null,
+      "text": "Initial position: 1\n(4,5): 1\n(4,5): 1\n(1,4): 4\n(3,4): 3\n#### 3",
+      "ok": 1
+    },
+    {
+      "kind": "slots",
+      "id": "m4_49",
+      "m": 4,
+      "swaps": [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "gold": 3,
+      "trace": [
+        4,
+        2,
+        2,
+        3
+      ],
+      "pred": 5,
+      "n_tok": 41,
+      "n_silent": 36,
+      "b": 6,
+      "free_steps": 0,
+      "slots": [
+        4,
+        4,
+        5,
+        5
+      ],
+      "probe": null,
+      "text": "Initial position: 1\n(1,4): 4\n(2,4): 4\n(4,5): 5\n(2,3): 5\n#### 5",
+      "ok": 0
+    }
+  ],
+  "wall_s": 156.9,
+  "gate": {
+    "moves_correct": 18,
+    "moves": 20,
+    "stays_correct": 13,
+    "stays": 30,
+    "free_m4_accuracy": 0.32,
+    "slots_answer_last_slot_agreement": 1.0,
+    "slots_m4_accuracy": 0.24,
+    "errors": 0,
+    "pass": false
+  },
+  "run_sig": {
+    "model": "Qwen/Qwen2.5-7B-Instruct",
+    "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+    "version": "track-v2-2026-12-23",
+    "full_sha256": "324561a83348efa5d7d21653995c0195bdbcdea1966bbf36f034653526124305",
+    "pilot_sha256": "4789696298b8b5ea700445bcc009329f0ee66aa1daf639d6fe14e17413ecac1e",
+    "seeds": [
+      20261223,
+      20261224
+    ],
+    "n_per_m": {
+      "4": 50,
+      "8": 50,
+      "16": 210,
+      "32": 210
+    },
+    "mode": "pilot"
+  },
+  "env": {
+    "python": "3.11.18",
+    "torch": "2.6.0",
+    "transformers": "5.15.0",
+    "xgrammar": "0.2.3",
+    "tokenizers": "0.22.2",
+    "accelerate": "1.13.0",
+    "safetensors": "0.8.0",
+    "huggingface_hub": "1.33.0",
+    "numpy": "2.4.6",
+    "cuda": "12.4",
+    "gpu": "NVIDIA RTX A6000"
+  },
+  "resolved_revisions": {
+    "Qwen/Qwen2.5-7B-Instruct": "a09a35458c702b33eeacc393d103063234e8bc28"
+  },
+  "unit_seconds_total": 156.9,
+  "timing_note": "wall_s / unit_seconds_total = decode seconds summed over units across all attempts (model loading and setup excluded)"
+}

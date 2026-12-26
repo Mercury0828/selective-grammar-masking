@@ -1,0 +1,6718 @@
+{
+  "model": "NousResearch/Meta-Llama-3.1-8B-Instruct",
+  "revision": "d10aef7999a2b5ba950ab3974312feeedbfe0b77",
+  "n": 150,
+  "data_sha256": "caaf60f5e4f65196b5c53fc97a6a0fdd5325816a315f0e80e2261b273c076bd7",
+  "R_default": 160,
+  "filler": " .",
+  "filler2": " -",
+  "version": "p1-v2-2026-10-10",
+  "expr_no_bold": true,
+  "configs_run": [
+    "F0"
+  ],
+  "data": {
+    "source": "github:openai/grade-school-math@b0bb162abedc65e1fdd8e93ed090fd7598ee68bc:grade_school_math/data/test.jsonl",
+    "git_blob_sha1": "e4c2ff4942b9a78bd74f04141224c11e28d12dc9",
+    "split_size": 1319,
+    "selection": "first 150 problems in file order"
+  },
+  "single_digit_answer": true,
+  "log_steps": true,
+  "save_text": true,
+  "configs": {
+    "F0": {
+      "arm": "F",
+      "k": 0,
+      "R": 160,
+      "filler_id": 662,
+      "items": [
+        0,
+        150
+      ],
+      "accuracy": 0.0,
+      "validity": 1.0,
+      "errors": 0,
+      "mean_b": 3.2533333333333334,
+      "mean_b_scratch": 0.0,
+      "mean_answer_steps": 2.2533333333333334,
+      "mean_resid": 0.0,
+      "mean_tokens": 2.2533333333333334,
+      "mean_free": 0.0,
+      "mean_silent": 0.0,
+      "intervention_rate": 1.0,
+      "mean_mask_cost": 9.98232782627792,
+      "mean_pathwise": 9.98232782627792,
+      "wall_s": 12.3,
+      "examples": [
+        {
+          "id": 0,
+          "pred": 1,
+          "gold": 18,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 10.5906,
+          "pathwise": 10.5906,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 0.7871,
+              "sum_removed": 1.9999,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 1,
+          "pred": 1,
+          "gold": 3,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 9.4297,
+          "pathwise": 9.4297,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 1.3305,
+              "sum_removed": 1.999,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 2,
+          "pred": 1,
+          "gold": 70000,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 9.6484,
+          "pathwise": 9.6484,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 1.0888,
+              "sum_removed": 1.9993,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 3,
+          "pred": 10000,
+          "gold": 540,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 6,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 6,
+          "n_silent": 0,
+          "b": 7,
+          "b_scratch": 0,
+          "n_mask": 6,
+          "mask_cost": 8.7393,
+          "pathwise": 8.7393,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 6,
+              "n_multi": 6,
+              "sum_logL": 14.2921,
+              "sum_H": 17.907,
+              "sum_removed": 5.8028,
+              "n_changed": 6
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 4,
+          "pred": 1,
+          "gold": 20,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 10.7563,
+          "pathwise": 10.7563,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 0.5834,
+              "sum_removed": 1.9999,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 5,
+          "pred": 1,
+          "gold": 64,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 9.4725,
+          "pathwise": 9.4725,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 0.97,
+              "sum_removed": 1.999,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 6,
+          "pred": 1,
+          "gold": 260,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 9.5345,
+          "pathwise": 9.5345,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 0.8306,
+              "sum_removed": 1.9991,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 7,
+          "pred": 1,
+          "gold": 160,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 10.1539,
+          "pathwise": 10.1539,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 0.644,
+              "sum_removed": 1.9998,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 8,
+          "pred": 1,
+          "gold": 45,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 9.8073,
+          "pathwise": 9.8073,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 1.419,
+              "sum_removed": 1.9995,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 9,
+          "pred": 1,
+          "gold": 460,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 10.1273,
+          "pathwise": 10.1273,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 0.3599,
+              "sum_removed": 1.9997,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 10,
+          "pred": 11,
+          "gold": 366,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 3,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 3,
+          "n_silent": 0,
+          "b": 4,
+          "b_scratch": 0,
+          "n_mask": 3,
+          "mask_cost": 10.8343,
+          "pathwise": 10.8343,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 3,
+              "n_multi": 3,
+              "sum_logL": 7.0984,
+              "sum_H": 1.2302,
+              "sum_removed": 2.9998,
+              "n_changed": 3
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 11,
+          "pred": 1,
+          "gold": 694,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 9.3588,
+          "pathwise": 9.3588,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 0.713,
+              "sum_removed": 1.9988,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 12,
+          "pred": 1,
+          "gold": 13,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 9.4831,
+          "pathwise": 9.4831,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 1.0528,
+              "sum_removed": 1.9991,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 13,
+          "pred": 1,
+          "gold": 18,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 9.7333,
+          "pathwise": 9.7333,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 1.2345,
+              "sum_removed": 1.9994,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 14,
+          "pred": 1,
+          "gold": 60,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 10.3356,
+          "pathwise": 10.3356,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 0.4419,
+              "sum_removed": 1.9998,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 15,
+          "pred": 1,
+          "gold": 125,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 9.6006,
+          "pathwise": 9.6006,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 1.3627,
+              "sum_removed": 1.9993,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 16,
+          "pred": 1,
+          "gold": 230,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 9.0993,
+          "pathwise": 9.0993,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 1.3722,
+              "sum_removed": 1.998,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 17,
+          "pred": 1,
+          "gold": 57500,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 9.4706,
+          "pathwise": 9.4706,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 0.8562,
+              "sum_removed": 1.999,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 18,
+          "pred": 100000,
+          "gold": 7,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 7,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 7,
+          "n_silent": 0,
+          "b": 8,
+          "b_scratch": 0,
+          "n_mask": 7,
+          "mask_cost": 9.4713,
+          "pathwise": 9.4713,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 7,
+              "n_multi": 7,
+              "sum_logL": 16.69,
+              "sum_H": 25.6941,
+              "sum_removed": 6.8987,
+              "n_changed": 7
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 19,
+          "pred": 1,
+          "gold": 6,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 10.0343,
+          "pathwise": 10.0343,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 1.1715,
+              "sum_removed": 1.9997,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 20,
+          "pred": 1,
+          "gold": 15,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 9.9392,
+          "pathwise": 9.9392,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 0.9106,
+              "sum_removed": 1.9996,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 21,
+          "pred": 1,
+          "gold": 14,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 10.1515,
+          "pathwise": 10.1515,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 0.5374,
+              "sum_removed": 1.9998,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 22,
+          "pred": 1,
+          "gold": 7,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 9.9312,
+          "pathwise": 9.9312,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 0.6948,
+              "sum_removed": 1.9996,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 23,
+          "pred": 10,
+          "gold": 8,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 3,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 3,
+          "n_silent": 0,
+          "b": 4,
+          "b_scratch": 0,
+          "n_mask": 3,
+          "mask_cost": 10.9798,
+          "pathwise": 10.9798,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 3,
+              "n_multi": 3,
+              "sum_logL": 7.0984,
+              "sum_H": 4.146,
+              "sum_removed": 2.9999,
+              "n_changed": 3
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 24,
+          "pred": 11,
+          "gold": 26,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 3,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 3,
+          "n_silent": 0,
+          "b": 4,
+          "b_scratch": 0,
+          "n_mask": 3,
+          "mask_cost": 10.8632,
+          "pathwise": 10.8632,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 3,
+              "n_multi": 3,
+              "sum_logL": 7.0984,
+              "sum_H": 1.8663,
+              "sum_removed": 2.9998,
+              "n_changed": 3
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 25,
+          "pred": 1,
+          "gold": 2,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 10.3297,
+          "pathwise": 10.3297,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 0.6573,
+              "sum_removed": 1.9998,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 26,
+          "pred": 1,
+          "gold": 243,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 9.7448,
+          "pathwise": 9.7448,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 0.7011,
+              "sum_removed": 1.9994,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 27,
+          "pred": 1,
+          "gold": 16,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 9.9048,
+          "pathwise": 9.9048,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 0.6785,
+              "sum_removed": 1.9996,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 28,
+          "pred": 1,
+          "gold": 25,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 9.6628,
+          "pathwise": 9.6628,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 0.9872,
+              "sum_removed": 1.9993,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 29,
+          "pred": 1,
+          "gold": 104,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 10.3284,
+          "pathwise": 10.3284,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 0.79,
+              "sum_removed": 1.9998,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 30,
+          "pred": 1,
+          "gold": 109,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 10.1221,
+          "pathwise": 10.1221,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 0.9564,
+              "sum_removed": 1.9997,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 31,
+          "pred": 1,
+          "gold": 80,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 9.2319,
+          "pathwise": 9.2319,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 1.2525,
+              "sum_removed": 1.9984,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 32,
+          "pred": 10000,
+          "gold": 35,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 6,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 6,
+          "n_silent": 0,
+          "b": 7,
+          "b_scratch": 0,
+          "n_mask": 6,
+          "mask_cost": 9.8883,
+          "pathwise": 9.8883,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 6,
+              "n_multi": 6,
+              "sum_logL": 14.2921,
+              "sum_H": 17.952,
+              "sum_removed": 5.9698,
+              "n_changed": 6
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 33,
+          "pred": 1,
+          "gold": 70,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 9.8907,
+          "pathwise": 9.8907,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 0.8412,
+              "sum_removed": 1.9996,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 34,
+          "pred": 11,
+          "gold": 23,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 3,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 3,
+          "n_silent": 0,
+          "b": 4,
+          "b_scratch": 0,
+          "n_mask": 3,
+          "mask_cost": 10.5834,
+          "pathwise": 10.5834,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 3,
+              "n_multi": 3,
+              "sum_logL": 7.0984,
+              "sum_H": 1.136,
+              "sum_removed": 2.9996,
+              "n_changed": 3
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 35,
+          "pred": 1,
+          "gold": 9,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 9.6564,
+          "pathwise": 9.6564,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 0.8382,
+              "sum_removed": 1.9993,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 36,
+          "pred": 1,
+          "gold": 75,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 9.6177,
+          "pathwise": 9.6177,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 1.1437,
+              "sum_removed": 1.9993,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 37,
+          "pred": 1,
+          "gold": 2,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 9.0564,
+          "pathwise": 9.0564,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 1.4291,
+              "sum_removed": 1.9978,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 38,
+          "pred": 1,
+          "gold": 10,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 9.7149,
+          "pathwise": 9.7149,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 1.5216,
+              "sum_removed": 1.9994,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 39,
+          "pred": 1,
+          "gold": 18,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 11.282,
+          "pathwise": 11.282,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 0.4069,
+              "sum_removed": 2.0,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 40,
+          "pred": 1,
+          "gold": 8,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 10.5033,
+          "pathwise": 10.5033,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 1.1135,
+              "sum_removed": 1.9999,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 41,
+          "pred": 1,
+          "gold": 200,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 10.9321,
+          "pathwise": 10.9321,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 1.2967,
+              "sum_removed": 1.9999,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 42,
+          "pred": 1,
+          "gold": 26,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 9.8949,
+          "pathwise": 9.8949,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 0.9424,
+              "sum_removed": 1.9996,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 43,
+          "pred": 1,
+          "gold": 48,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 9.5669,
+          "pathwise": 9.5669,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 0.7443,
+              "sum_removed": 1.9992,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 44,
+          "pred": 1,
+          "gold": 20,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 9.2918,
+          "pathwise": 9.2918,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 1.0341,
+              "sum_removed": 1.9986,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 45,
+          "pred": 10,
+          "gold": 104,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 3,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 3,
+          "n_silent": 0,
+          "b": 4,
+          "b_scratch": 0,
+          "n_mask": 3,
+          "mask_cost": 11.2233,
+          "pathwise": 11.2233,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 3,
+              "n_multi": 3,
+              "sum_logL": 7.0984,
+              "sum_H": 3.9064,
+              "sum_removed": 2.9999,
+              "n_changed": 3
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 46,
+          "pred": 1,
+          "gold": 163,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 11.6068,
+          "pathwise": 11.6068,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 0.9317,
+              "sum_removed": 2.0,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 47,
+          "pred": 1,
+          "gold": 800,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 9.7162,
+          "pathwise": 9.7162,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 1.0371,
+              "sum_removed": 1.9994,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 48,
+          "pred": 10,
+          "gold": 8,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 3,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 3,
+          "n_silent": 0,
+          "b": 4,
+          "b_scratch": 0,
+          "n_mask": 3,
+          "mask_cost": 9.8391,
+          "pathwise": 9.8391,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 3,
+              "n_multi": 3,
+              "sum_logL": 7.0984,
+              "sum_H": 4.6349,
+              "sum_removed": 2.9984,
+              "n_changed": 3
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 49,
+          "pred": 1,
+          "gold": 30,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 9.8723,
+          "pathwise": 9.8723,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 0.4617,
+              "sum_removed": 1.9996,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 50,
+          "pred": 1,
+          "gold": 294,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 9.299,
+          "pathwise": 9.299,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 0.9583,
+              "sum_removed": 1.9986,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 51,
+          "pred": 1,
+          "gold": 5,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 9.1318,
+          "pathwise": 9.1318,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 1.2642,
+              "sum_removed": 1.9981,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 52,
+          "pred": 1,
+          "gold": 15,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 9.6152,
+          "pathwise": 9.6152,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 1.4709,
+              "sum_removed": 1.9993,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 53,
+          "pred": 1,
+          "gold": 40,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 11.455,
+          "pathwise": 11.455,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 0.4456,
+              "sum_removed": 2.0,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 54,
+          "pred": 1,
+          "gold": 40,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 9.9022,
+          "pathwise": 9.9022,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 0.5918,
+              "sum_removed": 1.9996,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 55,
+          "pred": 1,
+          "gold": 14,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 9.8855,
+          "pathwise": 9.8855,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 0.9746,
+              "sum_removed": 1.9996,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 56,
+          "pred": 1,
+          "gold": 3,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 9.5251,
+          "pathwise": 9.5251,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 1.2313,
+              "sum_removed": 1.9991,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 57,
+          "pred": 1,
+          "gold": 83,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 10.5207,
+          "pathwise": 10.5207,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 0.6494,
+              "sum_removed": 1.9999,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 58,
+          "pred": 1,
+          "gold": 57,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 9.7045,
+          "pathwise": 9.7045,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 1.2481,
+              "sum_removed": 1.9994,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 59,
+          "pred": 1,
+          "gold": 187,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 9.8158,
+          "pathwise": 9.8158,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 0.6215,
+              "sum_removed": 1.9995,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 60,
+          "pred": 10000,
+          "gold": 17,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 6,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 6,
+          "n_silent": 0,
+          "b": 7,
+          "b_scratch": 0,
+          "n_mask": 6,
+          "mask_cost": 9.9191,
+          "pathwise": 9.9191,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 6,
+              "n_multi": 6,
+              "sum_logL": 14.2921,
+              "sum_H": 18.024,
+              "sum_removed": 5.9881,
+              "n_changed": 6
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 61,
+          "pred": 1,
+          "gold": 1430,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 9.568,
+          "pathwise": 9.568,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 0.7962,
+              "sum_removed": 1.9992,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 62,
+          "pred": 1,
+          "gold": 25000,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 9.6678,
+          "pathwise": 9.6678,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 0.8334,
+              "sum_removed": 1.9993,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 63,
+          "pred": 1,
+          "gold": 1596,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 9.9323,
+          "pathwise": 9.9323,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 0.6166,
+              "sum_removed": 1.9996,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 64,
+          "pred": 1,
+          "gold": 300,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 10.0753,
+          "pathwise": 10.0753,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 1.1039,
+              "sum_removed": 1.9997,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 65,
+          "pred": 1,
+          "gold": 36,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 9.6877,
+          "pathwise": 9.6877,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 0.8682,
+              "sum_removed": 1.9994,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 66,
+          "pred": 1,
+          "gold": 48,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 9.7274,
+          "pathwise": 9.7274,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 0.8891,
+              "sum_removed": 1.9994,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 67,
+          "pred": 1,
+          "gold": 595,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 10.0381,
+          "pathwise": 10.0381,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 0.8299,
+              "sum_removed": 1.9997,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 68,
+          "pred": 1,
+          "gold": 36,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 10.0146,
+          "pathwise": 10.0146,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 0.4419,
+              "sum_removed": 1.9997,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 69,
+          "pred": 1,
+          "gold": 60,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 10.0704,
+          "pathwise": 10.0704,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 0.9466,
+              "sum_removed": 1.9997,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 70,
+          "pred": 1,
+          "gold": 7425,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 8.9778,
+          "pathwise": 8.9778,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 0.6861,
+              "sum_removed": 1.9974,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 71,
+          "pred": 1,
+          "gold": 60,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 10.6322,
+          "pathwise": 10.6322,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 0.8832,
+              "sum_removed": 1.9999,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 72,
+          "pred": 1,
+          "gold": 221,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 9.3877,
+          "pathwise": 9.3877,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 0.8336,
+              "sum_removed": 1.9989,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 73,
+          "pred": 1000,
+          "gold": 255,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 5,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 5,
+          "n_silent": 0,
+          "b": 6,
+          "b_scratch": 0,
+          "n_mask": 5,
+          "mask_cost": 9.1356,
+          "pathwise": 9.1356,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 5,
+              "n_multi": 5,
+              "sum_logL": 11.8942,
+              "sum_H": 12.5342,
+              "sum_removed": 4.9007,
+              "n_changed": 5
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 74,
+          "pred": 1,
+          "gold": 88,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 9.6664,
+          "pathwise": 9.6664,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 0.9457,
+              "sum_removed": 1.9993,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 75,
+          "pred": 1,
+          "gold": 60,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 10.3296,
+          "pathwise": 10.3296,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 1.3026,
+              "sum_removed": 1.9998,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 76,
+          "pred": 1,
+          "gold": 5,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 10.6362,
+          "pathwise": 10.6362,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 0.8664,
+              "sum_removed": 1.9999,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 77,
+          "pred": 1,
+          "gold": 100,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 9.4767,
+          "pathwise": 9.4767,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 1.0288,
+              "sum_removed": 1.999,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 78,
+          "pred": 1,
+          "gold": 6,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 10.2234,
+          "pathwise": 10.2234,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 0.9269,
+              "sum_removed": 1.9998,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 79,
+          "pred": 1,
+          "gold": 70,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 9.8898,
+          "pathwise": 9.8898,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 1.3869,
+              "sum_removed": 1.9996,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 80,
+          "pred": 1,
+          "gold": 10,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 9.511,
+          "pathwise": 9.511,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 0.4541,
+              "sum_removed": 1.9991,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 81,
+          "pred": 1,
+          "gold": 17,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 9.8493,
+          "pathwise": 9.8493,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 0.6959,
+              "sum_removed": 1.9995,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 82,
+          "pred": 1,
+          "gold": 623,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 9.7878,
+          "pathwise": 9.7878,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 1.0834,
+              "sum_removed": 1.9995,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 83,
+          "pred": 1,
+          "gold": 600,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 9.2918,
+          "pathwise": 9.2918,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 0.8172,
+              "sum_removed": 1.9986,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 84,
+          "pred": 1,
+          "gold": 15,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 9.7099,
+          "pathwise": 9.7099,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 0.9211,
+              "sum_removed": 1.9994,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 85,
+          "pred": 1,
+          "gold": 44,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 10.0782,
+          "pathwise": 10.0782,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 0.6617,
+              "sum_removed": 1.9997,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 86,
+          "pred": 1,
+          "gold": 22,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 10.1715,
+          "pathwise": 10.1715,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 0.6424,
+              "sum_removed": 1.9998,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 87,
+          "pred": 1,
+          "gold": 9360,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 10.1587,
+          "pathwise": 10.1587,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 0.3702,
+              "sum_removed": 1.9998,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 88,
+          "pred": 1,
+          "gold": 8000,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 9.9427,
+          "pathwise": 9.9427,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 0.9248,
+              "sum_removed": 1.9996,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 89,
+          "pred": 1,
+          "gold": 24,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 9.6347,
+          "pathwise": 9.6347,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 1.1429,
+              "sum_removed": 1.9993,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 90,
+          "pred": 1,
+          "gold": 225,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 9.7781,
+          "pathwise": 9.7781,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 0.8656,
+              "sum_removed": 1.9995,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 91,
+          "pred": 1,
+          "gold": 28,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 9.8115,
+          "pathwise": 9.8115,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 0.852,
+              "sum_removed": 1.9995,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 92,
+          "pred": 1,
+          "gold": 4,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 9.6396,
+          "pathwise": 9.6396,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 0.8959,
+              "sum_removed": 1.9993,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 93,
+          "pred": 1,
+          "gold": 36,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 10.5351,
+          "pathwise": 10.5351,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 0.3756,
+              "sum_removed": 1.9999,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 94,
+          "pred": 10,
+          "gold": 348,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 3,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 3,
+          "n_silent": 0,
+          "b": 4,
+          "b_scratch": 0,
+          "n_mask": 3,
+          "mask_cost": 10.7255,
+          "pathwise": 10.7255,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 3,
+              "n_multi": 3,
+              "sum_logL": 7.0984,
+              "sum_H": 3.2657,
+              "sum_removed": 2.9997,
+              "n_changed": 3
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 95,
+          "pred": 11,
+          "gold": 40,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 3,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 3,
+          "n_silent": 0,
+          "b": 4,
+          "b_scratch": 0,
+          "n_mask": 3,
+          "mask_cost": 10.9408,
+          "pathwise": 10.9408,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 3,
+              "n_multi": 3,
+              "sum_logL": 7.0984,
+              "sum_H": 1.1096,
+              "sum_removed": 2.9999,
+              "n_changed": 3
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 96,
+          "pred": 1,
+          "gold": 3,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 9.8019,
+          "pathwise": 9.8019,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 1.3416,
+              "sum_removed": 1.9995,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 97,
+          "pred": 1,
+          "gold": 12,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 10.2998,
+          "pathwise": 10.2998,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 0.8154,
+              "sum_removed": 1.9998,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 98,
+          "pred": 1,
+          "gold": 5,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 10.7413,
+          "pathwise": 10.7413,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 0.7388,
+              "sum_removed": 1.9999,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 99,
+          "pred": 1,
+          "gold": 58,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 9.7658,
+          "pathwise": 9.7658,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 0.9165,
+              "sum_removed": 1.9995,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 100,
+          "pred": 1,
+          "gold": 175,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 11.428,
+          "pathwise": 11.428,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 0.2848,
+              "sum_removed": 2.0,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 101,
+          "pred": 1,
+          "gold": 6,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 10.4397,
+          "pathwise": 10.4397,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 0.9575,
+              "sum_removed": 1.9999,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 102,
+          "pred": 1,
+          "gold": 26,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 9.3154,
+          "pathwise": 9.3154,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 0.9998,
+              "sum_removed": 1.9987,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 103,
+          "pred": 1,
+          "gold": 140,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 10.5867,
+          "pathwise": 10.5867,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 0.5251,
+              "sum_removed": 1.9999,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 104,
+          "pred": 1,
+          "gold": 500,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 9.4317,
+          "pathwise": 9.4317,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 1.1423,
+              "sum_removed": 1.999,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 105,
+          "pred": 1,
+          "gold": 20,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 10.0533,
+          "pathwise": 10.0533,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 0.8066,
+              "sum_removed": 1.9997,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 106,
+          "pred": 10,
+          "gold": 72,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 3,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 3,
+          "n_silent": 0,
+          "b": 4,
+          "b_scratch": 0,
+          "n_mask": 3,
+          "mask_cost": 10.6337,
+          "pathwise": 10.6337,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 3,
+              "n_multi": 3,
+              "sum_logL": 7.0984,
+              "sum_H": 3.4573,
+              "sum_removed": 2.9996,
+              "n_changed": 3
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 107,
+          "pred": 1,
+          "gold": 3,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 10.8088,
+          "pathwise": 10.8088,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 0.8164,
+              "sum_removed": 1.9999,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 108,
+          "pred": 1,
+          "gold": 50,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 10.4644,
+          "pathwise": 10.4644,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 1.1595,
+              "sum_removed": 1.9999,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 109,
+          "pred": 1,
+          "gold": 28,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 9.9604,
+          "pathwise": 9.9604,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 1.0131,
+              "sum_removed": 1.9996,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 110,
+          "pred": 1,
+          "gold": 45,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 9.8627,
+          "pathwise": 9.8627,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 0.6968,
+              "sum_removed": 1.9996,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 111,
+          "pred": 1,
+          "gold": 16,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 9.8779,
+          "pathwise": 9.8779,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 0.9543,
+              "sum_removed": 1.9996,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 112,
+          "pred": 1,
+          "gold": 24,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 10.2997,
+          "pathwise": 10.2997,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 0.5257,
+              "sum_removed": 1.9998,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 113,
+          "pred": 1,
+          "gold": 25,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 9.8668,
+          "pathwise": 9.8668,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 1.3355,
+              "sum_removed": 1.9996,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 114,
+          "pred": 1,
+          "gold": 6,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 11.3831,
+          "pathwise": 11.3831,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 0.4244,
+              "sum_removed": 2.0,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 115,
+          "pred": 1,
+          "gold": 90,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 9.6938,
+          "pathwise": 9.6938,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 0.7694,
+              "sum_removed": 1.9994,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 116,
+          "pred": 1,
+          "gold": 42,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 10.1785,
+          "pathwise": 10.1785,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 0.732,
+              "sum_removed": 1.9998,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 117,
+          "pred": 1,
+          "gold": 360,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 9.3057,
+          "pathwise": 9.3057,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 1.1485,
+              "sum_removed": 1.9987,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 118,
+          "pred": 1,
+          "gold": 4,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 11.2555,
+          "pathwise": 11.2555,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 0.5036,
+              "sum_removed": 2.0,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 119,
+          "pred": 11,
+          "gold": 95200,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 3,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 3,
+          "n_silent": 0,
+          "b": 4,
+          "b_scratch": 0,
+          "n_mask": 3,
+          "mask_cost": 11.5276,
+          "pathwise": 11.5276,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 3,
+              "n_multi": 3,
+              "sum_logL": 7.0984,
+              "sum_H": 1.4926,
+              "sum_removed": 3.0,
+              "n_changed": 3
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 120,
+          "pred": 1,
+          "gold": 240,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 9.8888,
+          "pathwise": 9.8888,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 0.5163,
+              "sum_removed": 1.9996,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 121,
+          "pred": 1,
+          "gold": 27,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 9.5003,
+          "pathwise": 9.5003,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 0.8324,
+              "sum_removed": 1.9991,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 122,
+          "pred": 1,
+          "gold": 48,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 9.8717,
+          "pathwise": 9.8717,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 0.8483,
+              "sum_removed": 1.9996,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 123,
+          "pred": 1,
+          "gold": 50,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 9.1664,
+          "pathwise": 9.1664,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 1.2124,
+              "sum_removed": 1.9982,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 124,
+          "pred": 1,
+          "gold": 10,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 9.9773,
+          "pathwise": 9.9773,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 0.9469,
+              "sum_removed": 1.9996,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 125,
+          "pred": 1,
+          "gold": 10,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 11.6621,
+          "pathwise": 11.6621,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 0.8163,
+              "sum_removed": 2.0,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 126,
+          "pred": 1,
+          "gold": 82,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 10.376,
+          "pathwise": 10.376,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 0.8777,
+              "sum_removed": 1.9998,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 127,
+          "pred": 1,
+          "gold": 120,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 9.5647,
+          "pathwise": 9.5647,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 0.9428,
+              "sum_removed": 1.9992,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 128,
+          "pred": 1,
+          "gold": 880,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 10.2417,
+          "pathwise": 10.2417,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 0.5079,
+              "sum_removed": 1.9998,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 129,
+          "pred": 1,
+          "gold": 10000,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 10.2902,
+          "pathwise": 10.2902,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 0.503,
+              "sum_removed": 1.9998,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 130,
+          "pred": 1,
+          "gold": 30,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 9.8233,
+          "pathwise": 9.8233,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 0.4086,
+              "sum_removed": 1.9995,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 131,
+          "pred": 1,
+          "gold": 940,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 10.4114,
+          "pathwise": 10.4114,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 0.5706,
+              "sum_removed": 1.9999,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 132,
+          "pred": 1,
+          "gold": 60,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 9.6376,
+          "pathwise": 9.6376,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 0.641,
+              "sum_removed": 1.9993,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 133,
+          "pred": 1,
+          "gold": 13,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 10.1547,
+          "pathwise": 10.1547,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 0.8993,
+              "sum_removed": 1.9998,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 134,
+          "pred": 1,
+          "gold": 720,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 9.7564,
+          "pathwise": 9.7564,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 1.285,
+              "sum_removed": 1.9995,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 135,
+          "pred": 11,
+          "gold": 40,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 3,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 3,
+          "n_silent": 0,
+          "b": 4,
+          "b_scratch": 0,
+          "n_mask": 3,
+          "mask_cost": 10.3618,
+          "pathwise": 10.3618,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 3,
+              "n_multi": 3,
+              "sum_logL": 7.0984,
+              "sum_H": 1.7191,
+              "sum_removed": 2.9992,
+              "n_changed": 3
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 136,
+          "pred": 1,
+          "gold": 6,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 9.5593,
+          "pathwise": 9.5593,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 0.5811,
+              "sum_removed": 1.9992,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 137,
+          "pred": 1,
+          "gold": 29,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 9.9017,
+          "pathwise": 9.9017,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 0.8502,
+              "sum_removed": 1.9996,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 138,
+          "pred": 1,
+          "gold": 105,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 10.0702,
+          "pathwise": 10.0702,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 0.6376,
+              "sum_removed": 1.9997,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 139,
+          "pred": 1,
+          "gold": 70,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 9.9563,
+          "pathwise": 9.9563,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 1.0116,
+              "sum_removed": 1.9996,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 140,
+          "pred": 1,
+          "gold": 20,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 10.5965,
+          "pathwise": 10.5965,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 0.406,
+              "sum_removed": 1.9999,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 141,
+          "pred": 1,
+          "gold": 400,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 9.598,
+          "pathwise": 9.598,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 0.8549,
+              "sum_removed": 1.9993,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 142,
+          "pred": 1,
+          "gold": 140,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 8.8947,
+          "pathwise": 8.8947,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 1.3989,
+              "sum_removed": 1.9969,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 143,
+          "pred": 1,
+          "gold": 16,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 8.9715,
+          "pathwise": 8.9715,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 1.4417,
+              "sum_removed": 1.9974,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 144,
+          "pred": 1,
+          "gold": 20,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 9.4614,
+          "pathwise": 9.4614,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 2.2349,
+              "sum_removed": 1.999,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 145,
+          "pred": 1,
+          "gold": 4000,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 9.0545,
+          "pathwise": 9.0545,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 1.1659,
+              "sum_removed": 1.9978,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 146,
+          "pred": 1,
+          "gold": 2125,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 10.2619,
+          "pathwise": 10.2619,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 0.7773,
+              "sum_removed": 1.9998,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 147,
+          "pred": 1,
+          "gold": 75,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 10.7379,
+          "pathwise": 10.7379,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 0.7014,
+              "sum_removed": 1.9999,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 148,
+          "pred": 11111111,
+          "gold": 30,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 9,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 9,
+          "n_silent": 0,
+          "b": 10,
+          "b_scratch": 0,
+          "n_mask": 9,
+          "mask_cost": 8.0587,
+          "pathwise": 8.0587,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 9,
+              "n_multi": 9,
+              "sum_logL": 21.4857,
+              "sum_H": 18.3806,
+              "sum_removed": 8.9682,
+              "n_changed": 9
+            }
+          },
+          "text": ""
+        },
+        {
+          "id": 149,
+          "pred": 1,
+          "gold": 16,
+          "ok": 0,
+          "valid": 1,
+          "n_tok": 2,
+          "n_free": 0,
+          "n_resid": 0,
+          "n_ans": 2,
+          "n_silent": 0,
+          "b": 3,
+          "b_scratch": 0,
+          "n_mask": 2,
+          "mask_cost": 10.076,
+          "pathwise": 10.076,
+          "steps": {
+            "free": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "mask": {
+              "n": 0,
+              "n_multi": 0,
+              "sum_logL": 0.0,
+              "sum_H": 0.0,
+              "sum_removed": 0.0,
+              "n_changed": 0
+            },
+            "ans": {
+              "n": 2,
+              "n_multi": 2,
+              "sum_logL": 4.7005,
+              "sum_H": 0.7517,
+              "sum_removed": 1.9997,
+              "n_changed": 2
+            }
+          },
+          "text": ""
+        }
+      ],
+      "mean_steps": {
+        "free": {
+          "n": 0.0,
+          "n_multi": 0.0,
+          "sum_logL": 0.0,
+          "sum_H": 0.0,
+          "sum_removed": 0.0,
+          "n_changed": 0.0
+        },
+        "mask": {
+          "n": 0.0,
+          "n_multi": 0.0,
+          "sum_logL": 0.0,
+          "sum_H": 0.0,
+          "sum_removed": 0.0,
+          "n_changed": 0.0
+        },
+        "ans": {
+          "n": 2.2533333333333334,
+          "n_multi": 2.2533333333333334,
+          "sum_logL": 5.307967333333338,
+          "sum_H": 1.707706000000001,
+          "sum_removed": 2.2496413333333325,
+          "n_changed": 2.2533333333333334
+        }
+      }
+    }
+  },
+  "run_sig": {
+    "model": "NousResearch/Meta-Llama-3.1-8B-Instruct",
+    "revision": "d10aef7999a2b5ba950ab3974312feeedbfe0b77",
+    "n": 150,
+    "data_sha256": "caaf60f5e4f65196b5c53fc97a6a0fdd5325816a315f0e80e2261b273c076bd7",
+    "R_default": 160,
+    "filler": " .",
+    "filler2": " -",
+    "version": "p1-v2-2026-10-10",
+    "expr_no_bold": true,
+    "configs_run": [
+      "F0"
+    ],
+    "data": {
+      "source": "github:openai/grade-school-math@b0bb162abedc65e1fdd8e93ed090fd7598ee68bc:grade_school_math/data/test.jsonl",
+      "git_blob_sha1": "e4c2ff4942b9a78bd74f04141224c11e28d12dc9",
+      "split_size": 1319,
+      "selection": "first 150 problems in file order"
+    },
+    "single_digit_answer": true,
+    "log_steps": true,
+    "save_text": true
+  },
+  "env": {
+    "python": "3.11.18",
+    "torch": "2.6.0",
+    "transformers": "5.15.0",
+    "xgrammar": "0.2.3",
+    "tokenizers": "0.22.2",
+    "accelerate": "1.13.0",
+    "safetensors": "0.8.0",
+    "huggingface_hub": "1.33.0",
+    "numpy": "2.4.6",
+    "cuda": "12.4",
+    "gpu": "NVIDIA RTX A6000"
+  },
+  "resolved_revisions": {
+    "NousResearch/Meta-Llama-3.1-8B-Instruct": "d10aef7999a2b5ba950ab3974312feeedbfe0b77"
+  },
+  "unit_seconds_total": 12.3,
+  "timing_note": "wall_s / unit_seconds_total = decode seconds summed over units across all attempts (model loading and setup excluded)"
+}

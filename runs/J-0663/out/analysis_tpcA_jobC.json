@@ -1,0 +1,157 @@
+{
+  "job": "C",
+  "sources": [
+    "J-0325",
+    "J-0487"
+  ],
+  "result": {
+    "model": [
+      "Qwen/Qwen2.5-7B-Instruct",
+      "a09a35458c702b33eeacc393d103063234e8bc28"
+    ],
+    "data": "frozen 150 training problems, region 256",
+    "configs": {
+      "F192L256": {
+        "n": 150,
+        "errors": 0,
+        "accuracy": 0.43333333333333335,
+        "mean_b": 179.24666666666667,
+        "mean_tokens": 178.24666666666667
+      },
+      "R192L256": {
+        "n": 150,
+        "errors": 0,
+        "accuracy": 0.54,
+        "mean_b": 213.66666666666666,
+        "mean_tokens": 212.66666666666666
+      },
+      "F256L256": {
+        "n": 150,
+        "errors": 0,
+        "accuracy": 0.7333333333333333,
+        "mean_b": 203.31333333333333,
+        "mean_tokens": 202.31333333333333
+      },
+      "S128L256": {
+        "n": 150,
+        "errors": 0,
+        "accuracy": 0.13333333333333333,
+        "mean_b": 133.95333333333335,
+        "mean_tokens": 246.44666666666666
+      },
+      "R128L256": {
+        "n": 150,
+        "errors": 0,
+        "accuracy": 0.23333333333333334,
+        "mean_b": 246.26666666666668,
+        "mean_tokens": 245.26666666666668
+      },
+      "S192L256": {
+        "n": 150,
+        "errors": 0,
+        "accuracy": 0.44666666666666666,
+        "mean_b": 178.93333333333334,
+        "mean_tokens": 213.34666666666666
+      },
+      "F128 (J-0325, region-independent)": {
+        "n": 150,
+        "errors": 0,
+        "accuracy": 0.10666666666666667,
+        "mean_b": 134.44,
+        "mean_tokens": 133.44
+      }
+    },
+    "primary_holm2": [
+      {
+        "pair": "R128L256 - S128L256",
+        "n": 150,
+        "acc_x": 0.23333333333333334,
+        "acc_y": 0.13333333333333333,
+        "diff": 0.1,
+        "ci95": [
+          0.040958451977547675,
+          0.161907655204756
+        ],
+        "discordant": [
+          18,
+          3
+        ],
+        "p_exact": 0.0014896392822265625,
+        "p_holm": 0.00262451171875,
+        "supported_x_gt_y": true
+      },
+      {
+        "pair": "R192L256 - S192L256",
+        "n": 150,
+        "acc_x": 0.54,
+        "acc_y": 0.44666666666666666,
+        "diff": 0.09333333333333334,
+        "ci95": [
+          0.03825206801201578,
+          0.14680871832246076
+        ],
+        "discordant": [
+          16,
+          2
+        ],
+        "p_exact": 0.001312255859375,
+        "p_holm": 0.00262451171875,
+        "supported_x_gt_y": true
+      }
+    ],
+    "decomposition": {
+      "R128L256 - S128L256": {
+        "x_only_correct": {
+          "finished_in_free_prefix": 0,
+          "reached_designated": 18,
+          "reach_differs": 0,
+          "reach_unknown_error": 0
+        },
+        "y_only_correct": {
+          "finished_in_free_prefix": 0,
+          "reached_designated": 3,
+          "reach_differs": 0,
+          "reach_unknown_error": 0
+        }
+      },
+      "R192L256 - S192L256": {
+        "x_only_correct": {
+          "finished_in_free_prefix": 0,
+          "reached_designated": 16,
+          "reach_differs": 0,
+          "reach_unknown_error": 0
+        },
+        "y_only_correct": {
+          "finished_in_free_prefix": 0,
+          "reached_designated": 2,
+          "reach_differs": 0,
+          "reach_unknown_error": 0
+        }
+      }
+    }
+  },
+  "pair_checks": {
+    "all_consistent": true,
+    "n_pairs": 2,
+    "pairs": [
+      {
+        "pair": "R128L256 - S128L256",
+        "n10": 18,
+        "n01": 3,
+        "n": 150,
+        "acc_x": 0.23333333333333334,
+        "acc_y": 0.13333333333333333,
+        "consistent": true
+      },
+      {
+        "pair": "R192L256 - S192L256",
+        "n10": 16,
+        "n01": 2,
+        "n": 150,
+        "acc_x": 0.54,
+        "acc_y": 0.44666666666666666,
+        "consistent": true
+      }
+    ]
+  }
+}

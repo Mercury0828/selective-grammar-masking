@@ -1,0 +1,61 @@
+{
+ "job": "J-0534",
+ "name": "analysis-tpca-joba",
+ "state": "done",
+ "started_at": "2026-12-22T13:01:37+00:00",
+ "ended_at": "2026-12-22T13:02:54+00:00",
+ "command": "python experiments/analysis_tpcA_new.py --job A",
+ "inputs": [
+  {
+   "job": "J-0485.0",
+   "files": [
+    "out/p1test_0.json"
+   ]
+  },
+  {
+   "job": "J-0485.1",
+   "files": [
+    "out/p1test_1.json"
+   ]
+  },
+  {
+   "job": "J-0485.2",
+   "files": [
+    "out/p1test_2.json"
+   ]
+  },
+  {
+   "job": "J-0485.3",
+   "files": [
+    "out/p1test_3.json"
+   ]
+  },
+  {
+   "job": "J-0485.4",
+   "files": [
+    "out/p1test_4.json"
+   ]
+  },
+  {
+   "job": "J-0485.5",
+   "files": [
+    "out/p1test_5.json"
+   ]
+  },
+  {
+   "job": "J-0485.6",
+   "files": [
+    "out/p1test_6.json"
+   ]
+  }
+ ],
+ "array": null,
+ "python": "3.11",
+ "requirements": "# Experiment environment for compute-os jobs (2026-12-21). Pinned to the versions of the old local\n# environment that produced the frozen numbers (envs/py311: torch 2.6.0+cu124, transformers 5.15.0, xgrammar 0.2.3;\n# earlier runs used transformers 5.5.4 / 5.6.0 -- the paper reports the environment of the compute-os runs).\ntorch==2.6.0\ntransformers==5.15.0\naccelerate==1.13.0\ntokenizers==0.22.2\nsafetensors==0.8.0\nhuggingface_hub==1.33.0\nxgrammar==0.2.3\nnumpy==2.4.6\n",
+ "hardware": {
+  "gpu_model": null,
+  "gpus": 0,
+  "gpu_mem_gb": null,
+  "cpu_model": "AMD EPYC 7763 64-Core Processor"
+ }
+}
