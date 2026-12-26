@@ -51,11 +51,15 @@ Details that the code fixes and the article states in its appendices:
 - The text-to-SQL generator (`make_data` in `experiments/run_sql.py`, seed 0) draws each of the 60 pairs
   independently, so pairs repeat; the family that selects all columns has a single question.
 
-Per-problem outputs: the GSM8K, tracking, reasoning-model and text-to-SQL runs save one record per problem. The
-certificate stress test (J-0332), the switch rules (J-0334, J-0335) and JSON extraction (J-0336, J-0337) save the
-aggregates the article reports. The decoded texts of the budget family are saved by J-0486 (repaired expression set
+Per-problem outputs: the switch rules (J-0334), JSON extraction (J-0336, J-0337), the certificate's stress run (J-0332)
+and its per-region comparison (J-0335) save the aggregates the article reports; every other decoding run saves one
+record per problem (a result for each problem; decoded texts where listed below). The decoded texts of the budget family are saved by J-0486 (repaired expression set
 and the controls) and J-1648 (first expression set, every reasoning step masked); J-0325 and J-0326 save per-problem
 counts.
+
+Medians of an even number of values: `analyze_p1.py` reports the upper of the two middle values (139, the median
+free chain of the problems that F160 solves) and `analysis_tpcA_new.py` the lower one (the median free lengths 1,163
+with thinking on and 259 with thinking off).
 
 ## Runs
 
